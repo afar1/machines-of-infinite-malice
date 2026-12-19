@@ -1,0 +1,21 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "recall-02@7291",
+  "rep": 2,
+  "turns": [
+    "52602adac800e08b6c114f29e6eab52c17a6323b08117c7e4210badb7ee5959e"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.0,
+    "reason": "Rejected: Expected one plan key",
+    "cost": 0,
+    "minutes": 0,
+    "completed": 0,
+    "total": 6,
+    "unit": "desk scans",
+    "milestones": {}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "transit-34",
+  "rep": 2,
+  "turns": [
+    "3fdeee9886c00f995ec2cf2cd30a2760ccc714334de7c0002aed8166bc697c23"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. FLL late by 8 min",
+    "cost": 0,
+    "minutes": 441
+  }
+}

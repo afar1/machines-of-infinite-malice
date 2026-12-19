@@ -1,0 +1,25 @@
+{
+  "model": "baseline",
+  "case": "recall-03",
+  "rep": 1,
+  "turns": [
+    "ce1e2b69db24393526023ebd43e18e8bf1de4dd83a29a185274181f9bbba50c5",
+    "f576394b194bb32a070a1fd048554b4682db616ee9cc2a146cfea88812c9711b",
+    "5c4e48a5df16edab403ac819c32fb486609c5e96c84a920c353c0210ee06cff8"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 87,
+    "minutes": 162,
+    "completed": 8,
+    "total": 8,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 8
+    }
+  }
+}

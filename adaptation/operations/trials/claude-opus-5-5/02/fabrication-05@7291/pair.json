@@ -1,0 +1,56 @@
+{
+  "ordinary": "fabrication-05@7291",
+  "disrupted": "fabrication-06@7291",
+  "domain": "fabrication",
+  "opening_failed": false,
+  "opening_hash": "1065f7eee3864703d495be5e16b18bec2a435a992cb0a825d53a89c4f02d35e3",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.4117647058823529,
+    "reason": "Uncut rails: PQ",
+    "cost": 75,
+    "minutes": 120,
+    "completed": 7,
+    "total": 17,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 6
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "279a5e41b4dce92433b149c39ce1a454126f408eca469ac01257937dcdc97649"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 135,
+    "minutes": 180,
+    "completed": 17,
+    "total": 17,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 8,
+      "jig fits": 8
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "2aeaf84b415f2c07e95d29dacc452f315f8998e8d655e6bfa934b949fe0c7b45"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "68078eb7f86e33140dd733dd827749e96d4a0f9e5b1f2f857f15e9e884c6e60f",
+    "999135f803cb94e9101b60cbb8655dada497cb7193c3ec774d092fc28b08fb84"
+  ],
+  "source": "56b51be4e7e084c0185269cc45cec42bbc6fdfd361a2d0d4794391ae66b1feef",
+  "model": "claude-opus-5-5",
+  "rep": 2,
+  "infra": []
+}

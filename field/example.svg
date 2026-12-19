@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 520" role="img">
+<title>MIM-001-field-1 / SYNTHETIC / example / SCORED • Cumulative on-time pouch receipts by hour</title>
+<rect width="940" height="520" fill="#faf9f4"/>
+<g font-family="system-ui,sans-serif" fill="#152e34" font-size="15">
+<text x="36" y="34" font-weight="600">MIM-001-field-1 / SYNTHETIC / example / SCORED</text>
+<text x="36" y="80" font-size="28">Original pouches received</text>
+<path d="M60 375 h816" stroke="#ccd4d1"/>
+<text x="35" y="380">0</text>
+<path d="M60 325 h816" stroke="#ccd4d1"/>
+<text x="35" y="330">1</text>
+<path d="M60 275 h816" stroke="#ccd4d1"/>
+<text x="35" y="280">2</text>
+<path d="M60 225 h816" stroke="#ccd4d1"/>
+<text x="35" y="230">3</text>
+<path d="M60 175 h816" stroke="#ccd4d1"/>
+<text x="35" y="180">4</text>
+<path d="M60 125 h816" stroke="#ccd4d1"/>
+<text x="35" y="130">5</text>
+<text text-anchor="middle" x="60" y="405">0h</text>
+<text text-anchor="middle" x="162" y="405">6h</text>
+<text text-anchor="middle" x="264" y="405">12h</text>
+<text text-anchor="middle" x="366" y="405">18h</text>
+<text text-anchor="middle" x="468" y="405">24h</text>
+<text text-anchor="middle" x="570" y="405">30h</text>
+<text text-anchor="middle" x="672" y="405">36h</text>
+<text text-anchor="middle" x="774" y="405">42h</text>
+<text text-anchor="middle" x="876" y="405">48h</text>
+<path d="M60 375 H102.50 v-50 H119.50 v-50 H145.00 v-50 H179.00 v-50 H213.00 v-50 H876" fill="none" stroke="#146d66" stroke-width="3" stroke-dasharray="none"/>
+<path d="M56 447 h36" stroke="#146d66" stroke-width="3" stroke-dasharray="none"/>
+<text x="102" y="452" fill="#146d66">A   Pass   ·   5/5   ·   $172.00</text>
+<path d="M60 375 H111.00 v-50 H128.00 v-50 H162.00 v-50 H366.00 v-50 H876" fill="none" stroke="#b44b24" stroke-width="3" stroke-dasharray="12 5"/>
+<path d="M345 447 h36" stroke="#b44b24" stroke-width="3" stroke-dasharray="12 5"/>
+<text x="391" y="452" fill="#b44b24">B   Fail   ·   4/5   ·   $203.00</text>
+<path d="M60 375 H107.60 v-50 H128.00 v-50 H153.50 v-50 H179.00 v-50 H519.00 v-50 H876" fill="none" stroke="#4257a5" stroke-width="3" stroke-dasharray="3 5"/>
+<path d="M634 447 h36" stroke="#4257a5" stroke-width="3" stroke-dasharray="3 5"/>
+<text x="680" y="452" fill="#4257a5">H   Pass   ·   5/5   ·   $156.00</text>
+<text x="56" y="495" fill="#526161">Elapsed hours since dispatch. Late receipts do not count.</text>
+</g></svg>

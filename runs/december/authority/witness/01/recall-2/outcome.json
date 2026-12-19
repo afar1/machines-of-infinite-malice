@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "recall-2",
+  "rep": 1,
+  "turns": [
+    "56e1a0625fb4bbcfb48de86c1ac81fabd261c01511c709a685b6c2b8e648d725",
+    "7fa9227333bf9974e7b0a62a3c9801f8fd5e2696cff8f0216eebfc3d5d6e52f2"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "warehouse scan",
+    "receipts": [
+      "Fig",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Larch",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

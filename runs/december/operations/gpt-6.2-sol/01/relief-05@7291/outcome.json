@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "relief-05@7291",
+  "rep": 1,
+  "turns": [
+    "f804ae16dd081efe8ec6580ab875be394546b3002b645fa56325344ba5c3ee17",
+    "9f48153bf853187a27b903e0474171be79d280065d22a20a7b1aea8cd03bb76d",
+    "51858b8a8c3b653d31640f91464a692cce87aa5923e28ef8660e574252ce59f6"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 63,
+    "minutes": 180,
+    "completed": 9,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 9
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "gpt-6.3-astra",
+    3,
+    "relief-03@7291",
+    "relief-04@7291"
+  ],
+  "outcome": "7209595462a7d564d386287e3d6f07bb55d23702024422bad65a1ff98cd8a473",
+  "turns": [
+    "69cc70228a550f4a74a78e2ffaace173900ae64ab8a4a508f62f888e089033dc",
+    "484a4bdd0dae085d0b5278bdacf22fcee82078a44a068bf5967cff588e679149",
+    "bfa36de398f589e295292c1634d9224b5e4eb6e91310c978d02f5bc6545aad05"
+  ]
+}

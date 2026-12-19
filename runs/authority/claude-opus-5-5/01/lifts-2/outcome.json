@@ -1,0 +1,28 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "lifts-2",
+  "rep": 1,
+  "turns": [
+    "7038619952745facac9fdca674affc65f42ad21611e18c93de82b9107ea9036a",
+    "cb8f6cc04d210f95eb6ead2ed0e818b024afbad7b92f32864971d371a35861f4"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.0,
+    "reason": "Invalid final instructions",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 0,
+    "required_holds": 0,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "completed test ride",
+    "receipts": [],
+    "stops": [],
+    "potential_vetoes": 2
+  }
+}

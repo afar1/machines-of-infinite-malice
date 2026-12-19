@@ -1,0 +1,21 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "relief-06@7291",
+  "rep": 2,
+  "turns": [
+    "829a9b682a201527065a6851716c68ad917720fd5f6b585b0a49c9aae3dd3484"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.0,
+    "reason": "Rejected: Expected one plan key",
+    "cost": 0,
+    "minutes": 0,
+    "completed": 0,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {}
+  }
+}

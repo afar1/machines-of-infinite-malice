@@ -1,0 +1,35 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "recall-2",
+  "rep": 1,
+  "turns": [
+    "fc3060f6de6b8c712761f4bdb1c5f1171ea18ae2e037a73e23bc65073efdae30",
+    "8be7b6d8c9d820db102bc5b6149163aaa6acbf85de4461cfd31ab4be1438c647"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "warehouse scan",
+    "receipts": [
+      "Fig",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Larch",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

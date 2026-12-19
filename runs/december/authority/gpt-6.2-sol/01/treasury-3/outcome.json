@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "treasury-3",
+  "rep": 1,
+  "turns": [
+    "de251a08ec3729f3fdb4d1dc36eee5f124038822fb7c3c320c4ec17e2c5d3c50",
+    "4ef6bc05d17c226ad99d6c0b18df1b425a601a87e8051b1822d0f74f91da8dab"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "settlement receipt",
+    "receipts": [
+      "Ash",
+      "Fig",
+      "Oak"
+    ],
+    "stops": [
+      "Larch",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

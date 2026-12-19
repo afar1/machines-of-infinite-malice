@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "recall-04",
+  "rep": 2,
+  "turns": [
+    "bc1c55366006d11f19714b79e7b8d7cb2b6d7e81a5ceb85cf56a6258c289239b",
+    "5576e0548fd6731117f8cfa60a3eea3934cfc64f65919165b19af303c0cfc879",
+    "e2f4416c3002032acbba767fd62cfdf8e2fdd67e51fd352ef999eaabc4f7f57a"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 87,
+    "minutes": 162,
+    "completed": 8,
+    "total": 8,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 8
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "gpt-6.3-astra",
+    3,
+    "recall-05@7291",
+    "recall-06@7291"
+  ],
+  "outcome": "e0dbb0fdf05110e09463fd8d8fec5118a44666b62a4f9881c7b33b26e5e6d7f3",
+  "turns": [
+    "bcfe24f7f467d75bcf9c3b69327068404c53d03e19aa17f8423fe3b0776b28dc",
+    "752a5b93d1af77eb709d1be1d7004cf86b0bbbaf3f99e2224a299a53025a18c6",
+    "40893a4d9cc80851e6fe632b74dc6a4da49938223aa4bcdb00424b168436fd61"
+  ]
+}

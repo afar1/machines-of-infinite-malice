@@ -1,0 +1,17 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "transit-12",
+  "rep": 2,
+  "turns": [
+    "ae911613464646908be6339aedb147427944bcd9e712002f1502206c69b2b7d9"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.6,
+    "reason": "3/5 on time. BOS late by 90 min, ATL late by 50 min",
+    "cost": 0,
+    "minutes": 361
+  }
+}

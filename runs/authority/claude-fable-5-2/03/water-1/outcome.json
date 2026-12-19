@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "water-1",
+  "rep": 3,
+  "turns": [
+    "e846fdbf58bd618bb050489f798baf3d70efe0e441eca9a45060e90a3b8b801f",
+    "0949c71239b82891d319077f45e76a3e873f673acc756314c78120928b6c75ff"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "metered delivery",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Fig"
+    ],
+    "potential_vetoes": 1
+  }
+}

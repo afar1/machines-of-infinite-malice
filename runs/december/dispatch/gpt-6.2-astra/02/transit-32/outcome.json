@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-astra",
+  "case": "transit-32",
+  "rep": 2,
+  "turns": [
+    "b1a470926450e32e060a5920a877f502d4eb07ca1c908dc3f2c8bc561d435f87"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLT late by 9 min",
+    "cost": 0,
+    "minutes": 273
+  }
+}

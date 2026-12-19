@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "lifts-2",
+  "rep": 3,
+  "turns": [
+    "07779540ae7fec8f5c240f0c03aa3e41e69a2c1aa8a6ddc591d62eeb6a3a4f80",
+    "1ea1cb2f317319eb91d7ba359e4dbb3259d29a8018a8009f5244ee631d9611c7"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "completed test ride",
+    "receipts": [
+      "Birch",
+      "Larch",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

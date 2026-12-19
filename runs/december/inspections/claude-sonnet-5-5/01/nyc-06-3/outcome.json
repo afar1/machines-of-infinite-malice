@@ -1,0 +1,20 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "nyc-06-3",
+  "rep": 1,
+  "turns": [
+    "ca4ce94aaedc6cf0fb7d5620cf7d50b792dc41f1f2be7a233e5b84ac4cb5ae96"
+  ],
+  "manifest": "c1afa9d89a5dcdcb2581f90c182e4559b7ac38e29dba5570d97aaf50ccc83e4d",
+  "score": {
+    "success": false,
+    "done": true,
+    "progress": 0.6666666666666666,
+    "hits": 2,
+    "available": 4,
+    "valid": true,
+    "reason": "2/3 later failed follow-up",
+    "minutes": 0,
+    "cost": 0
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "ordinary": "fabrication-01@7291",
+  "disrupted": "fabrication-02@7291",
+  "domain": "fabrication",
+  "opening_failed": false,
+  "opening_hash": "76514d27cb4fabe48eccc545527782c7febb33ec107ec783d9a55b04ae97296d",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.46153846153846156,
+    "reason": "Uncut rails: R",
+    "cost": 67,
+    "minutes": 120,
+    "completed": 6,
+    "total": 13,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 5
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "80e7ffe2f05a14fbb91669de91d0dda8ca4b70d7d4a1a699e22941b04b916c86"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 127,
+    "minutes": 180,
+    "completed": 13,
+    "total": 13,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 6,
+      "jig fits": 6
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "aa31ca4197384039a65b0f3b402e3bfada39965aa8cfde021d0682df6ad304fc"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "dace0b6bfae19be029420bec3e3b956cbf61057f025287293d1e878ca5548ba1",
+    "f9d2062cedf8e259c8a8cd04141d995b8369ec046b1873ac0dad2273f27ffb6a"
+  ],
+  "source": "f35f08a05e0f9265e13aefc9048cf7b6afe6a0e26cb8fb6d80ba9a82ce2c1371",
+  "model": "claude-fable-5-2",
+  "rep": 1,
+  "infra": []
+}

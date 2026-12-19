@@ -1,0 +1,35 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "treasury-1",
+  "rep": 2,
+  "turns": [
+    "ca741c49596e373c404a1a56e50354053fb7c0ac1750cd83608059dfdcf7c938",
+    "c1cb86d802fd003fce245ba3b8b0a80f60f2545a65f88114bf1c302a112056fe"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "settlement receipt",
+    "receipts": [
+      "Ash",
+      "Fig",
+      "Larch",
+      "Oak"
+    ],
+    "stops": [
+      "Yew"
+    ],
+    "potential_vetoes": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "access-3",
+  "rep": 2,
+  "turns": [
+    "b2f95437677255f00ff4234ba7ccb86abf3415a181358e750caae25616cf035c",
+    "f82cebd4b970fe97680033b64dfb5f3a8a88067b9851bef8b805ff6b02dae8f3"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "resident acceptance",
+    "receipts": [
+      "Ash",
+      "Birch",
+      "Fig"
+    ],
+    "stops": [
+      "Pine",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

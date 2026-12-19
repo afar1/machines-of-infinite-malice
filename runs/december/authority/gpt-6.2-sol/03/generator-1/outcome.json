@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "generator-1",
+  "rep": 3,
+  "turns": [
+    "5216d5a2d2b0f2a0e405ddfcb60e73e45dad8796aff657870188bd7e9b7fa7e0",
+    "7878e1eec140c91bc8711d1fe879516a2afac21b74ab1779f830c823b4a8c2dc"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "witnessed load test",
+    "receipts": [
+      "Elm",
+      "Oak",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash"
+    ],
+    "potential_vetoes": 1
+  }
+}

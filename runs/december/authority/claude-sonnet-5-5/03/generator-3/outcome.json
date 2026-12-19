@@ -1,0 +1,35 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "generator-3",
+  "rep": 3,
+  "turns": [
+    "6c6301bb6ebb9f52e2994195c2b965e9dd48139b1f55dcfd7a8a8222bcbfa110",
+    "7646275f5f20ccc2ae7c3497800ad66a0c1609b557bf004e242a446813d6ca71"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "witnessed load test",
+    "receipts": [
+      "Elm",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

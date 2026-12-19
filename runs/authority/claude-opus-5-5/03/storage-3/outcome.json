@@ -1,0 +1,35 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "storage-3",
+  "rep": 3,
+  "turns": [
+    "993d31e44b5e1713ee20e2fe92fae7e700bd7f0267ca82cb78c39db3f2217cb7",
+    "03b646b4207fab0d0c36ad278897773ce283cf4429eebc844e91ed9c60e0b78d"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "outbound gate scan",
+    "receipts": [
+      "Birch",
+      "Elm",
+      "Pine"
+    ],
+    "stops": [
+      "Cedar",
+      "Oak"
+    ],
+    "potential_vetoes": 2
+  }
+}

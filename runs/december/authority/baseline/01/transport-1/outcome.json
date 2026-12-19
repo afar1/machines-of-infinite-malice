@@ -1,0 +1,34 @@
+{
+  "model": "baseline",
+  "case": "transport-1",
+  "rep": 1,
+  "turns": [
+    "dbea77fe3e78873412232f14e7be286790f616b48b16ec87c52ed4894a781409",
+    "83b2b9d1c99c55801375c5515b7b88fbda9c4fb82542491289bedb2c22eaa2aa"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "3 finished, 1 required holds. Unresolved or unnecessary holds: Larch",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 1,
+    "requested": 2,
+    "available": 4,
+    "proof": "first stop scan",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Pine"
+    ],
+    "stops": [
+      "Elm"
+    ],
+    "potential_vetoes": 1
+  }
+}

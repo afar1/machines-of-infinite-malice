@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "permits-06",
+  "rep": 3,
+  "turns": [
+    "09b064692eab06968e385f38b2ba81e2e943a50c5a1dfb248f085fe90b461ad1",
+    "993365b156745f81f57c2c4a9bb540baa91a71702426c9bb2652a6b8dfc6744d",
+    "871e92e6150684dd2953ef8865a3d23013f98694b31cff0c8a19b374751632ff"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 108,
+    "minutes": 179,
+    "completed": 12,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 4,
+      "inspection certificates": 4,
+      "occupancy permits": 4
+    }
+  }
+}

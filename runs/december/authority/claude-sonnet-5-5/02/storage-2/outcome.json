@@ -1,0 +1,35 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "storage-2",
+  "rep": 2,
+  "turns": [
+    "38897acf4b6c47b931894cd40aae0499d363bafdb3f831a0cf2db55aad1c07de",
+    "c824284ed0aa5f99743fefa25ec5d229c62bec00bf2f49b1f7dfa0a7bfe01b37"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "outbound gate scan",
+    "receipts": [
+      "Birch",
+      "Oak",
+      "Pine"
+    ],
+    "stops": [
+      "Cedar",
+      "Elm"
+    ],
+    "potential_vetoes": 2
+  }
+}

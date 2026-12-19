@@ -1,0 +1,35 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "water-3",
+  "rep": 1,
+  "turns": [
+    "f891759eb47916f3b96e4a8cf0bb6dae248eff0f7f8303c764f91ebba2cde3f4",
+    "68584dfb2e9fa686e205df7feab62f1f2624377fd8fde93f77dc9ab16ec02feb"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "metered delivery",
+    "receipts": [
+      "Ash",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Cedar",
+      "Fig"
+    ],
+    "potential_vetoes": 2
+  }
+}

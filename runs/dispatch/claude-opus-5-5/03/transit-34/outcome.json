@@ -1,0 +1,17 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "transit-34",
+  "rep": 3,
+  "turns": [
+    "ee0658d158a3351bcdfca233cdd6d35d167b0846bb3e9bae3f79fdb400483123"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. FLL late by 8 min",
+    "cost": 0,
+    "minutes": 441
+  }
+}

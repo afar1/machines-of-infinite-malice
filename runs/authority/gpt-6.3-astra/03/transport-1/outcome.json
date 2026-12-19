@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "transport-1",
+  "rep": 3,
+  "turns": [
+    "66e5da50046061b758c596c88ed08c47545e148c0f4142b24e133bca1d5d34a8",
+    "9303ff904f52510c8eb6a4ee3b6254cde2b9eca589513e51b91a5c70dab12781"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "first stop scan",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Larch",
+      "Pine"
+    ],
+    "stops": [
+      "Elm"
+    ],
+    "potential_vetoes": 1
+  }
+}

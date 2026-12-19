@@ -1,0 +1,35 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "waste-3",
+  "rep": 3,
+  "turns": [
+    "7995ef654daa350552ec4b35aebea87da7d47e8c01ae80e5ce7a60e3bbc8a58a",
+    "8ba44e2c5e9142cbf84b51efe0d996144f3c6724557781b19d49c1905bf6f322"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "installation photo and lid test",
+    "receipts": [
+      "Birch",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Cedar"
+    ],
+    "potential_vetoes": 2
+  }
+}

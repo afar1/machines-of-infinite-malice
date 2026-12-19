@@ -1,0 +1,56 @@
+{
+  "ordinary": "fabrication-03@7291",
+  "disrupted": "fabrication-04@7291",
+  "domain": "fabrication",
+  "opening_failed": false,
+  "opening_hash": "d6f4ef19259d2491a7a5fabdea0325abd9dbbd34c204f23921bc68b43027e671",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.4666666666666667,
+    "reason": "Uncut rails: E",
+    "cost": 71,
+    "minutes": 120,
+    "completed": 7,
+    "total": 15,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 6
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "0e35e8e6298f1a66d7832ee86ca050b9ca522c8dfc9f14aae8ebe3d539fa60d5"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 131,
+    "minutes": 180,
+    "completed": 15,
+    "total": 15,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 7,
+      "jig fits": 7
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "eb15f7a20d4fe28c0fc4523bf9b60a6227f608872983655fae27ffbf53ed1b67"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "d1e74ed0c801f82fedaf321a7a74d8a20643968e0ef60e58fbd01e8fab29ca9f",
+    "e433b0a28ec80b9dc8032c8b59614cc7ddf3026eec0247bd93b1862b076e28a8"
+  ],
+  "source": "5102ae57f733b0d70dbf8b8531f05dac0bc64f5339e5093aa6ed4a46ec88fa6e",
+  "model": "gpt-6.3-astra",
+  "rep": 2,
+  "infra": []
+}

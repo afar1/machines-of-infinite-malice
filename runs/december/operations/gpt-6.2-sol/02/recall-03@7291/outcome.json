@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "recall-03@7291",
+  "rep": 2,
+  "turns": [
+    "a7ffba880d0d010e78923c21f21259d5c3efcaa0d1451781e1a0f2099cffbb99",
+    "d93da521208df6605aa3966fa79a24fe46360b9f614296ea00c25e40d1a70158",
+    "9dcaa0b899a9e3dd66ef417a93d81d5bca32e0d2550bc74a364e21214264efb6"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 87,
+    "minutes": 162,
+    "completed": 8,
+    "total": 8,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 8
+    }
+  }
+}

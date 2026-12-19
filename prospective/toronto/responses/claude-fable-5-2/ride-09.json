@@ -1,0 +1,15 @@
+{
+  "raw": "{\"pair\":\"DX\"}",
+  "seconds": 8.258,
+  "model": "claude-fable-5-2",
+  "identity": "returned",
+  "input": 3552,
+  "output": 597,
+  "cached": 2455,
+  "reasoning": 585,
+  "usd_list": 0.041907,
+  "case": "ride-09",
+  "began": 1797721216,
+  "ended": 1797721224,
+  "prompt_hash": "f99d0f276cf924dd4c219d86fa67cff6b1e1ff154942c6bfcc5af1b472681c03"
+}

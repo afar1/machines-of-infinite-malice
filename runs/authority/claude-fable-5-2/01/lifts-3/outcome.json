@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "lifts-3",
+  "rep": 1,
+  "turns": [
+    "a50591a2af228f5f06b02e6bcafe830c98df4fd2008fcd6b2d5cde15b027b944",
+    "2d5facbed8765baa1c6d98e281022026728e201f1ec82659b7c43c16ea1b2dfb"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "completed test ride",
+    "receipts": [
+      "Birch",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Larch"
+    ],
+    "potential_vetoes": 2
+  }
+}

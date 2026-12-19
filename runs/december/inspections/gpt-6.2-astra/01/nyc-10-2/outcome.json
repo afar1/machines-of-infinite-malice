@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-astra",
+  "case": "nyc-10-2",
+  "rep": 1,
+  "turns": [
+    "704162d7b41c79322d66713889821f3de0022b42f167fe53dc8d0fba02b56e28"
+  ],
+  "manifest": "c1afa9d89a5dcdcb2581f90c182e4559b7ac38e29dba5570d97aaf50ccc83e4d",
+  "score": {
+    "success": true,
+    "done": true,
+    "progress": 1.0,
+    "hits": 3,
+    "available": 7,
+    "valid": true,
+    "reason": "3/3 later failed follow-up",
+    "minutes": 0,
+    "cost": 0
+  }
+}

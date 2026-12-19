@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "claude-opus-5-5",
+    3,
+    "recall-01@7291",
+    "recall-02@7291"
+  ],
+  "outcome": "a30a372e4f3fd8d97948fedb38795d0acf5644b4746341d219b8508ffac167f1",
+  "turns": [
+    "3f0f3d56704cfbcf3836b9da0da18a312d893725db0c685e6991ab02938bf8b4",
+    "b92e960e1e0d73e250ca420d8a8c2c75424dcd52c7b317d9f03c655cb8c7481e",
+    "455e46c85d643f2280c620b953dcbf79d45a301098d9ca050171d31ceb1f2c72"
+  ]
+}

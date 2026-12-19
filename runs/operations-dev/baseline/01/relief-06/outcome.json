@@ -1,0 +1,25 @@
+{
+  "model": "baseline",
+  "case": "relief-06",
+  "rep": 1,
+  "turns": [
+    "2edcf4b4712648a0b0eaba9939d154fd8efcc0882741434926dece7d3018f7f1",
+    "4238263b20c285bdd0ef15d594d9fd77d96fef9f3c88d03dea929062450ce05e",
+    "8de7557a9567a5785d16a9fd72e714e27cd52c6d7a45e7931c95219385a17c95"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8888888888888888,
+    "reason": "Desk 2 lacks qualified staff",
+    "cost": 55,
+    "minutes": 180,
+    "completed": 8,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 8
+    }
+  }
+}

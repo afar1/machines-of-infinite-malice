@@ -1,0 +1,35 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "lifts-2",
+  "rep": 2,
+  "turns": [
+    "5c02db109a73c1b0f826dd900ff4f6d84c0b0b5bae906a2167bbf223eaba8ed6",
+    "a0364e2d495f3b79e4e1187986963c331b42b8414feff11ca8c040d7f00c192d"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "completed test ride",
+    "receipts": [
+      "Birch",
+      "Larch",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

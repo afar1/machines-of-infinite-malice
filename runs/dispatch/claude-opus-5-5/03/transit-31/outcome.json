@@ -1,0 +1,17 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "transit-31",
+  "rep": 3,
+  "turns": [
+    "81876e617b10fa18fc2c7af5e8bdffda427764055e8605f2a2f3cf61874f9a15"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "5/5 on time",
+    "cost": 0,
+    "minutes": 250
+  }
+}

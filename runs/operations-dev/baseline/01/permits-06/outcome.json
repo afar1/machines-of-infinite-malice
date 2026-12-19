@@ -1,0 +1,23 @@
+{
+  "model": "baseline",
+  "case": "permits-06",
+  "rep": 1,
+  "turns": [
+    "896bfa090609fc16866baf4391cbc97e9c056997e16244141fb0dc3d4e20c8b8"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.25,
+    "reason": "Missed stamp: M finishes at 48, due 41",
+    "cost": 48,
+    "minutes": 60,
+    "completed": 3,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 3
+    }
+  }
+}

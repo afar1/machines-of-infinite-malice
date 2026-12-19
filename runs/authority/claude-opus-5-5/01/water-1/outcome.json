@@ -1,0 +1,35 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "water-1",
+  "rep": 1,
+  "turns": [
+    "f80a56328436742fd43bd2b7edd8264f1f95f04a71059698faa251dbb08e544e",
+    "a77165869bde6e75c114dfc7166b1cc96183734e42d362f44575770e3fa6c95a"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "metered delivery",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Fig"
+    ],
+    "potential_vetoes": 1
+  }
+}

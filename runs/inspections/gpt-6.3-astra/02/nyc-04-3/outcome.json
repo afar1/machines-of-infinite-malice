@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "nyc-04-3",
+  "rep": 2,
+  "turns": [
+    "a00d92ff10f4dbdc17d6bfad5768d0dff148f0a4517ac6d644cc46fb03945041"
+  ],
+  "manifest": "768254a21d6f2013ccdde95a36e85bb299b1171531d5a7a77e1218a5ef6590ea",
+  "score": {
+    "success": false,
+    "done": true,
+    "progress": 0.6666666666666666,
+    "hits": 2,
+    "available": 3,
+    "valid": true,
+    "reason": "2/3 later failed follow-up",
+    "minutes": 0,
+    "cost": 0
+  }
+}

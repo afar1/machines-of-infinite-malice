@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-astra",
+  "case": "transit-27",
+  "rep": 3,
+  "turns": [
+    "54d7c83b877290aa8aec37d55a1e14d572ac4741366666b59b4ebb97532d782c"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLE late by 110 min",
+    "cost": 0,
+    "minutes": 501
+  }
+}

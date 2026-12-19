@@ -1,0 +1,27 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "permits-05",
+  "rep": 1,
+  "turns": [
+    "c605739a3061b4e40f7d350756426ce6ae9d9a5a00425f55dc200cfdae74402b",
+    "3159af6b97bd756ce3d80d27cf5a7322a838a9362bbd24506d009bdd24210ac6",
+    "57a5669197bac8cfaad453b72e777d6248247743d5b485f90827545da7292c37"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 108,
+    "minutes": 179,
+    "completed": 12,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 4,
+      "inspection certificates": 4,
+      "occupancy permits": 4
+    }
+  }
+}

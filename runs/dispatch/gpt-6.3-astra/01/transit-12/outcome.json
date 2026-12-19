@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "transit-12",
+  "rep": 1,
+  "turns": [
+    "1c1b8b681d73339039db41c8badd4eb5e478a74632d1440168739461b1ae81c1"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.6,
+    "reason": "3/5 on time. BOS late by 90 min, ATL late by 50 min",
+    "cost": 0,
+    "minutes": 361
+  }
+}

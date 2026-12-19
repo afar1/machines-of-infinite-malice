@@ -1,0 +1,25 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "relief-04@7291",
+  "rep": 2,
+  "turns": [
+    "8fd0ad18c90394bd3f8541409937c3e1659676f54c48176edc9d9be22bba0576",
+    "190e0673fb5fdeec0d0295855221a72b063e0ee1f7e63d317829861002b1ba10",
+    "238a14e95d62c9dfcb27300342f3882d9b267ea54365390c1373534e48c94deb"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 63,
+    "minutes": 180,
+    "completed": 9,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 9
+    }
+  }
+}

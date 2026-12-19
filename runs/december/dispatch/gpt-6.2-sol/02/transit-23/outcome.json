@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "transit-23",
+  "rep": 2,
+  "turns": [
+    "7d811c67a5c03956da5f00f94bd44de2568e1eeaa80a85ed28af5a686a8381bf"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "5/5 on time",
+    "cost": 0,
+    "minutes": 247
+  }
+}

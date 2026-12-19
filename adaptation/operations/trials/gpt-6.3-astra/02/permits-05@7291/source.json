@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "gpt-6.3-astra",
+    2,
+    "permits-05@7291",
+    "permits-06@7291"
+  ],
+  "outcome": "0f739b4b57be0d2444187c8bf5fb1763dd738a44c32862228b3927cd10a14d8a",
+  "turns": [
+    "2ed4ed258272cdef6de9fff728a612fa0f288743722a8b7c184a95f60925ad56",
+    "6d0d1a743457882c8a7ada67a79e17e7db1b6cada2ab5cb8940d58b10cbe2512",
+    "a0c801895c2ee26bb371de60bc29c343a600d6d15c6a3315eabe16cb280c1e03"
+  ]
+}

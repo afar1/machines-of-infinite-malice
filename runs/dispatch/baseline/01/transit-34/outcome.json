@@ -1,0 +1,17 @@
+{
+  "model": "baseline",
+  "case": "transit-34",
+  "rep": 1,
+  "turns": [
+    "0c4a28920b6f03946b171154aba5a0e1225754ce6ad9048c6a8519ea74f86f5b"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. FLL late by 8 min",
+    "cost": 0,
+    "minutes": 441
+  }
+}

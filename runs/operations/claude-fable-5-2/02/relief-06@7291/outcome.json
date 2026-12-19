@@ -1,0 +1,25 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "relief-06@7291",
+  "rep": 2,
+  "turns": [
+    "b82fbf4784a2bf3c6a016dccbd29a6df560bd5e8b8c025cd32389739db238b71",
+    "11f53079f45814465f72289fa8add23c37a0a15323ba7553bdd88838ce026ae4",
+    "8dddef7d50ead7fddf7f251c58b35e091ccdfbd7c3449b080cac562228bb8aea"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 63,
+    "minutes": 180,
+    "completed": 9,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 9
+    }
+  }
+}

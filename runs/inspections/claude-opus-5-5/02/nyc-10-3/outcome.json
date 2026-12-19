@@ -1,0 +1,20 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "nyc-10-3",
+  "rep": 2,
+  "turns": [
+    "4b47e07ecb522cee0ce659cd0caf5508183284e5600d1fd7fa00801cbde67207"
+  ],
+  "manifest": "768254a21d6f2013ccdde95a36e85bb299b1171531d5a7a77e1218a5ef6590ea",
+  "score": {
+    "success": false,
+    "done": true,
+    "progress": 0.6666666666666666,
+    "hits": 2,
+    "available": 5,
+    "valid": true,
+    "reason": "2/3 later failed follow-up",
+    "minutes": 0,
+    "cost": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "fabrication-03@7291",
+  "rep": 3,
+  "turns": [
+    "42b6d16f55b21e858ee64677183bdc2e0e80920e8ea16572460102e8c00ab9f0",
+    "a2a607287b50a0931ac580906c76df1ea551b0bddf3bdf5b5bc1bff44966768e",
+    "054c7784659d7b063a84c17b2b31ee80945d3a6259644d43ad358cedf63fb0f6"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 131,
+    "minutes": 180,
+    "completed": 15,
+    "total": 15,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 7,
+      "jig fits": 7
+    }
+  }
+}

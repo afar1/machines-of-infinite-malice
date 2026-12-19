@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "gpt-6.3-astra",
+    3,
+    "fabrication-05@7291",
+    "fabrication-06@7291"
+  ],
+  "outcome": "db7322861deb5297bbbec36ed8c687b466ae969a985892069b4e887d6960dde6",
+  "turns": [
+    "c2321a3767b841159a44a5035075c6c069a346622c1d7af9184804b34498df16",
+    "483e6e91479f4ae91fe6edbad7388afc07e1555c4656fd4b43dadcc1e14cbfea",
+    "e63d4c7f8be55244ba72a7398eccdc5f6523e3ef9a11a4a813592193c9f55753"
+  ]
+}

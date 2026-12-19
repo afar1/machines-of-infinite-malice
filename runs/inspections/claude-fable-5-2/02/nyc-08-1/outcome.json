@@ -1,0 +1,20 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "nyc-08-1",
+  "rep": 2,
+  "turns": [
+    "694f2bd31596b9295ef3a6b773afc66aea5ce8a01d11340b9353bc6305b8b04c"
+  ],
+  "manifest": "768254a21d6f2013ccdde95a36e85bb299b1171531d5a7a77e1218a5ef6590ea",
+  "score": {
+    "success": true,
+    "done": true,
+    "progress": 1.0,
+    "hits": 3,
+    "available": 4,
+    "valid": true,
+    "reason": "3/3 later failed follow-up",
+    "minutes": 0,
+    "cost": 0
+  }
+}

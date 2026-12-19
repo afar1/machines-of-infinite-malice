@@ -1,0 +1,25 @@
+{
+  "model": "baseline",
+  "case": "permits-03@7291",
+  "rep": 1,
+  "turns": [
+    "d32c2b56ae1ea6af7a875a1599712c384d5a8021cac245ee588b25fffd0b7661",
+    "b1bd71b63c2fffb8901a9744562af8573bc0918efca011320c1e31c9e1c146f8"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.5555555555555556,
+    "reason": "Missed stamp: B finishes at 38, due 36",
+    "cost": 48,
+    "minutes": 111,
+    "completed": 5,
+    "total": 9,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 3,
+      "inspection certificates": 2
+    }
+  }
+}

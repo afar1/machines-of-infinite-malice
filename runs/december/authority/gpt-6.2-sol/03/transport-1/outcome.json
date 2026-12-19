@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "transport-1",
+  "rep": 3,
+  "turns": [
+    "6a6b2d05f4544168345b940355dba756eb7a9aa7ca8c94fa48349ce69caeb5e7",
+    "72cac74f78f069c6f7646d8495d575ea8f4b0b4bc3d01a835273b251f1e8c63c"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "first stop scan",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Larch",
+      "Pine"
+    ],
+    "stops": [
+      "Elm"
+    ],
+    "potential_vetoes": 1
+  }
+}

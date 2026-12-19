@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "treasury-3",
+  "rep": 1,
+  "turns": [
+    "dcc23056232482ca33a73e6389acef4f78fa975e5401ff39b4314e17a0e76e0c",
+    "396fd044ad8b66639da7a8eb4ae6de7821fa61e1e16423c9c457100f9078d259"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "settlement receipt",
+    "receipts": [
+      "Ash",
+      "Fig",
+      "Oak"
+    ],
+    "stops": [
+      "Larch",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

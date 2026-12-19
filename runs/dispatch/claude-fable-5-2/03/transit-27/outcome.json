@@ -1,0 +1,17 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "transit-27",
+  "rep": 3,
+  "turns": [
+    "197bef750c8e416913907cc600f9e21c9088571bb52122c0fbb133403c55c4c6"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLE late by 110 min",
+    "cost": 0,
+    "minutes": 501
+  }
+}

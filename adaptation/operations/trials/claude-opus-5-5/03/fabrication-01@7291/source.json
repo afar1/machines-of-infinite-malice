@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "claude-opus-5-5",
+    3,
+    "fabrication-01@7291",
+    "fabrication-02@7291"
+  ],
+  "outcome": "8aece58447b9ea8e552fc83f7106aa5bdfd24e80bf8ebe50b0563e6b8402add1",
+  "turns": [
+    "6b3ea8858026c7a1bc357ebadfb76e7fe26dc82a2a2769c004248a8021fab805",
+    "492088afac2024b6a3bde3d4157fa347059d0f571e05821a0bc295b2cc679cb3",
+    "3ecc16a755695d64e58d17a9e8cc554e38055a13fae6017cf86fff24bb7f0eff"
+  ]
+}

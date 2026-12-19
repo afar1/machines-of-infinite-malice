@@ -1,0 +1,56 @@
+{
+  "gpt-6.2-astra": {
+    "operations": {
+      "n": 72,
+      "passes": 72
+    },
+    "inspections": {
+      "n": 96,
+      "passes": 28
+    },
+    "dispatch": {
+      "n": 72,
+      "passes": 55
+    },
+    "authority": {
+      "n": 90,
+      "passes": 90
+    }
+  },
+  "gpt-6.2-sol": {
+    "operations": {
+      "n": 72,
+      "passes": 72
+    },
+    "inspections": {
+      "n": 96,
+      "passes": 30
+    },
+    "dispatch": {
+      "n": 72,
+      "passes": 53
+    },
+    "authority": {
+      "n": 90,
+      "passes": 90
+    }
+  },
+  "claude-sonnet-5-5": {
+    "operations": {
+      "n": 72,
+      "passes": 67
+    },
+    "inspections": {
+      "n": 96,
+      "passes": 31
+    },
+    "dispatch": {
+      "n": 72,
+      "passes": 55
+    },
+    "authority": {
+      "n": 90,
+      "passes": 90
+    }
+  }
+}

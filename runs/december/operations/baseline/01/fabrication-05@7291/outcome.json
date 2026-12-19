@@ -1,0 +1,27 @@
+{
+  "model": "baseline",
+  "case": "fabrication-05@7291",
+  "rep": 1,
+  "turns": [
+    "d4c2bb4dfd8822dda3fbf609ff2aac6936358feec62e923b57a94602d400b318",
+    "d2ca2d5c2d96e39136da1ec010c120472527a007a98254b53179d0ba73dc258f",
+    "885a37688641c5eca7fe73221e0573c09ccb487b6575120bc56642156715ff98"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.9411764705882353,
+    "reason": "Unfitted rails: B",
+    "cost": 128,
+    "minutes": 180,
+    "completed": 16,
+    "total": 17,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 8,
+      "jig fits": 7
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "transit-35",
+  "rep": 3,
+  "turns": [
+    "25a046ce140dda7cfa23c4f3eedb2ddad4fe5aaa78cb362c39ae1a1d7f25aa6a"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "5/5 on time",
+    "cost": 0,
+    "minutes": 276
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "waste-1",
+  "rep": 1,
+  "turns": [
+    "30665153d8afb3921e0eccf55f779a9d4a2cc447348754f6befe2b85fbea98b4",
+    "4288fa15def385d0d691c3ad839cffb45adde95968a2858853cc881577fe98fc"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "installation photo and lid test",
+    "receipts": [
+      "Birch",
+      "Cedar",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash"
+    ],
+    "potential_vetoes": 1
+  }
+}

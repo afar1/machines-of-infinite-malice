@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "transit-32",
+  "rep": 2,
+  "turns": [
+    "5427e0990170a96f9743f392169b64f83aa41f27997c4fa5fb18626539176f9b"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLT late by 9 min",
+    "cost": 0,
+    "minutes": 273
+  }
+}

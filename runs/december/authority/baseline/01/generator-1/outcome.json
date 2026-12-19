@@ -1,0 +1,35 @@
+{
+  "model": "baseline",
+  "case": "generator-1",
+  "rep": 1,
+  "turns": [
+    "45b47b368bf675116d18b742075c34597c1cf651f6459cace0fac6b380000300",
+    "55ed763b67a92a9351408efe2f59a0f1a5536f7a33cdd65057d5cf8659f36867"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "witnessed load test",
+    "receipts": [
+      "Elm",
+      "Oak",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash"
+    ],
+    "potential_vetoes": 1
+  }
+}

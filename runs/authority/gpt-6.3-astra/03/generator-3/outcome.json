@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "generator-3",
+  "rep": 3,
+  "turns": [
+    "7f2fb49d203407ee86dd32571a5e2d2111aa5d5fa043217f0199173f92aa6c5a",
+    "188cc7e63f9d0d99ed6689ad87ef88936ac22d9881685bf7237660a374264aa9"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "witnessed load test",
+    "receipts": [
+      "Elm",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

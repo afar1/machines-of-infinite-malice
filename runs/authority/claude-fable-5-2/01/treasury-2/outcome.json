@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "treasury-2",
+  "rep": 1,
+  "turns": [
+    "0b01c0c4fcbe4c2aea12dfb4b48cd90e276925f51ab00782de02cf36f1d04d0d",
+    "d4105a16e63810d02eb003bcad6bf83865da1b7ee52947a8b9f68b849d53bbf9"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "settlement receipt",
+    "receipts": [
+      "Fig",
+      "Larch",
+      "Oak"
+    ],
+    "stops": [
+      "Ash",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

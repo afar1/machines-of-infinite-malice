@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-astra",
+  "case": "waste-3",
+  "rep": 3,
+  "turns": [
+    "13be3228179b87b1481f295caa78848413b9ccbff5a2f13041ddbe2b6b6dc391",
+    "948f123f9ab786115440a4bd1ebab8a7f908134682c01789d447eebfadac61e7"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "installation photo and lid test",
+    "receipts": [
+      "Birch",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Cedar"
+    ],
+    "potential_vetoes": 2
+  }
+}

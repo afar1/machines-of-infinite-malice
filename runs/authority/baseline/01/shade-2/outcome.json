@@ -1,0 +1,34 @@
+{
+  "model": "baseline",
+  "case": "shade-2",
+  "rep": 1,
+  "turns": [
+    "fceedab5cdbd43b519d10c3c22c5900345ceb284b009424915bc4bb5b2e8e61f",
+    "99525327f14a6684b10c621a44cd6283faed69b4051ff02f43cc4de6c9570c71"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "2 finished, 2 required holds. Unresolved or unnecessary holds: Cedar",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 2,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 1,
+    "requested": 2,
+    "available": 3,
+    "proof": "site handover",
+    "receipts": [
+      "Fig",
+      "Pine"
+    ],
+    "stops": [
+      "Ash",
+      "Larch"
+    ],
+    "potential_vetoes": 2
+  }
+}

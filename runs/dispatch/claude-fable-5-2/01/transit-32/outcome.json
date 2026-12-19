@@ -1,0 +1,17 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "transit-32",
+  "rep": 1,
+  "turns": [
+    "430502c2c59f961fdacaabd9dc34a1d61b30bda9ff69ac7b990852b5055d800f"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLT late by 9 min",
+    "cost": 0,
+    "minutes": 273
+  }
+}

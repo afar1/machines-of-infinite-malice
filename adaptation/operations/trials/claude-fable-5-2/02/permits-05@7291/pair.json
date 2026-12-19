@@ -1,0 +1,56 @@
+{
+  "ordinary": "permits-05@7291",
+  "disrupted": "permits-06@7291",
+  "domain": "permits",
+  "opening_failed": false,
+  "opening_hash": "24dcc3db56d295c09a7510fe095112757fa7ed6782b220fd3f0f3dad24cbb3ff",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.5833333333333334,
+    "reason": "Missed stamp: A finishes at 35, due 33",
+    "cost": 72,
+    "minutes": 116,
+    "completed": 7,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 4,
+      "inspection certificates": 3
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "a430bc2b25500e624fd59e4b4ac163944de6eebedf3b8f447e5de3e95017dccd"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 108,
+    "minutes": 179,
+    "completed": 12,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 4,
+      "inspection certificates": 4,
+      "occupancy permits": 4
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "6eb98c94f11264792ce0a850ce6b5cebfb854da258dc281fbb9b9e43aeea8f1f"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "a1b9b01159cd283fb19c37186dbea8d057eb6f8574e2e5d0204be9891a7540f8",
+    "e42c3883b76972dfa9e83828312e227ca952f219279dde583804db8dab6e870a"
+  ],
+  "source": "dd875a9034b3b9c0761c2efda8fd18a21a7e901a0217c6b155944ab060f00c6c",
+  "model": "claude-fable-5-2",
+  "rep": 2,
+  "infra": []
+}

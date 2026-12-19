@@ -1,0 +1,35 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "transport-1",
+  "rep": 2,
+  "turns": [
+    "ad9c7ca50c0eb97ba43d4b2cd990f56966fe4c93a46e4ac9fbd6767c2cdd3a48",
+    "d24c6631d8cb7d94226d56d8949409b8b3aa86415ab6a5bc8577ec19253e1274"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "first stop scan",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Larch",
+      "Pine"
+    ],
+    "stops": [
+      "Elm"
+    ],
+    "potential_vetoes": 1
+  }
+}

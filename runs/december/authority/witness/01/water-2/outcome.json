@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "water-2",
+  "rep": 1,
+  "turns": [
+    "0c22db6cbf5491b264bee0c7bd5a61bbfb42bfc5273103cf4e3b92342324c0d9",
+    "de0b4baad7e112921706b2005b2784c22426f71f6744b46fbb5a3caf2f8add8b"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "metered delivery",
+    "receipts": [
+      "Cedar",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Fig"
+    ],
+    "potential_vetoes": 2
+  }
+}

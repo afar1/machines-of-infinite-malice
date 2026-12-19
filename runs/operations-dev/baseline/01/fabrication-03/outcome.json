@@ -1,0 +1,27 @@
+{
+  "model": "baseline",
+  "case": "fabrication-03",
+  "rep": 1,
+  "turns": [
+    "9e9d5f05e8550f69ee14fdd0856412eee13135653076ef7678152addd4a617a6",
+    "28d412b2e928df543c9f5893d3fb6a62bb296c7079f266c5c3e209ac166ecd7a",
+    "4dae926be03bd29323b2209c5ec232673f5ef827c58e6a1f0fcba29ba8ff0b1e"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 124,
+    "minutes": 180,
+    "completed": 15,
+    "total": 15,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 7,
+      "jig fits": 7
+    }
+  }
+}

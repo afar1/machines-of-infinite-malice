@@ -1,0 +1,17 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "transit-34",
+  "rep": 3,
+  "turns": [
+    "5e34daf2cd63ef23e32d4be9ea7b132ddd33166d7420e9e8777f2875cff557c6"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. FLL late by 8 min",
+    "cost": 0,
+    "minutes": 441
+  }
+}

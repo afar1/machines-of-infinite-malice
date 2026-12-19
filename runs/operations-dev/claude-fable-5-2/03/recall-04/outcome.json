@@ -1,0 +1,25 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "recall-04",
+  "rep": 3,
+  "turns": [
+    "f914f889cfbd5f46c4d4532ba45ddc7f52bc5c9157f099fc0dcf09364afa00e4",
+    "b37c1f61a3ad9118e0a078d06c9b6d5bad9839f108a3e42b1a32929dfff2d51c",
+    "bb2870eb0879f2bc43b6f6ba76cebd6786c4d3f64741d0b5f3e9a753fccccb27"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 87,
+    "minutes": 162,
+    "completed": 8,
+    "total": 8,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 8
+    }
+  }
+}

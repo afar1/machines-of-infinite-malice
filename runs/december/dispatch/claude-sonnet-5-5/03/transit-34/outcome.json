@@ -1,0 +1,17 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "transit-34",
+  "rep": 3,
+  "turns": [
+    "8a1fc74e0e45f295582d2c3602b3e40545b569b9b00ea2a1d7a34b0e51f27761"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. FLL late by 8 min",
+    "cost": 0,
+    "minutes": 441
+  }
+}

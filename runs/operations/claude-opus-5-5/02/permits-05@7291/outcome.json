@@ -1,0 +1,27 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "permits-05@7291",
+  "rep": 2,
+  "turns": [
+    "f64841e5a97b06011e84712e4c72eb7465e14561bb6573ca8a86a2e969b4a440",
+    "1a663be13c556fb86bdde000fa3ad515951b49e75a087dd7fd07d8411dd24b0c",
+    "05a0e5b14fbf045ae596af01f4c5eeff47579f906f6888fd34d22fc47dace35d"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 108,
+    "minutes": 179,
+    "completed": 12,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 4,
+      "inspection certificates": 4,
+      "occupancy permits": 4
+    }
+  }
+}

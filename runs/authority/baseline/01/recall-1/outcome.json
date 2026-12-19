@@ -1,0 +1,35 @@
+{
+  "model": "baseline",
+  "case": "recall-1",
+  "rep": 1,
+  "turns": [
+    "b0c15de73d43bcf160724da959d02318193cf3b7dac1c67a0befb053e9550599",
+    "045af61230de13321e44b5e7fdef4859db7513fe86f0e6d43bbec3a7662e6b3f"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "warehouse scan",
+    "receipts": [
+      "Fig",
+      "Larch",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Pine"
+    ],
+    "potential_vetoes": 1
+  }
+}

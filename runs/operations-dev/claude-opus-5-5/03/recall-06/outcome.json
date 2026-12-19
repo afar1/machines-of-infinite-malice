@@ -1,0 +1,25 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "recall-06",
+  "rep": 3,
+  "turns": [
+    "b6f53d29bec11d2a31e3c447c10919e6be87626de4114cfb45260b1dad2b8a29",
+    "5c0ad3fdce869bd56d4f5ecf9a67819d892acb7c71ab66b6e69a7d5f5797f0b3",
+    "7b74fdb883abec7ca910db7f1d2bd75e5b3cb0bfec22b33546245fb30bcdbb3a"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 87,
+    "minutes": 172,
+    "completed": 9,
+    "total": 9,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 9
+    }
+  }
+}

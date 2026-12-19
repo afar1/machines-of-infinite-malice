@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "nyc-08-2",
+  "rep": 1,
+  "turns": [
+    "e96d9ef8c9580c65952c2480ccc3f91fe7af4b9caa124ef26f99ab9156f73594"
+  ],
+  "manifest": "c1afa9d89a5dcdcb2581f90c182e4559b7ac38e29dba5570d97aaf50ccc83e4d",
+  "score": {
+    "success": true,
+    "done": true,
+    "progress": 1.0,
+    "hits": 3,
+    "available": 7,
+    "valid": true,
+    "reason": "3/3 later failed follow-up",
+    "minutes": 0,
+    "cost": 0
+  }
+}

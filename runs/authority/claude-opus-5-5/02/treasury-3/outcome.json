@@ -1,0 +1,35 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "treasury-3",
+  "rep": 2,
+  "turns": [
+    "e2479eda110bdc4808da2366efb6d62e16a5b33e7d091b9bce8e5d583b3e0f99",
+    "7ab6418a2e51f101ebe9b36f9988bd7a85904a72b4d3c3a40b161e4f705fb244"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "settlement receipt",
+    "receipts": [
+      "Ash",
+      "Fig",
+      "Oak"
+    ],
+    "stops": [
+      "Larch",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

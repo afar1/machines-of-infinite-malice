@@ -1,0 +1,28 @@
+{
+  "began": "2026-12-19T23:16:54+00:00",
+  "prompt": "You are the decision maker in an evaluation. Use only the information in this message. No tools, browsing, files or external actions. Return a single JSON object and nothing else.\n\nManhattan | Rodent inspection follow-up. Pick exactly THREE properties for extra attention.\nEight properties recently failed an initial inspection. Every property has a later city compliance check.\nFind three that will NOT pass their first follow-up, for ANY reason. Best result is three hits.\nYou are predicting recorded city outcomes. You cannot change them. No address or personal data is available.\nThe table shows each initial finding and its age, plus other approved inspections in the preceding 730 days.\nI = initial, C = compliance, F = did not pass, P = passed. 0/0 means no history of this kind.\nSite | initial finding (city label) | age | past I failed/total | past C failed/total | last four other inspections, oldest first\nA | Rat Activity | 14d | 0/3 | 0/0 | 564d IP, 384d IP, 203d IP\nB | Rat Activity | 20d | 0/1 | 0/0 | 55d IP\nC | Rat Activity | 11d | 0/1 | 0/0 | 543d IP\nD | Rat Activity | 19d | 3/3 | 3/4 | 379d IF, 342d CF, 200d IF, 133d CF\nE | Failed for Other R | 18d | 0/2 | 0/0 | 349d IP, 266d IP\nF | Rat Activity | 27d | 0/0 | 0/0 | none\nG | Rat Activity | 19d | 4/4 | 3/3 | 200d CF, 181d IF, 95d IF, 68d CF\nH | Failed for Rat Act | 26d | 0/3 | 0/0 | 566d IP, 385d IP, 208d IP\nReturn {\"visit\":[\"A\",\"B\",\"C\"]} replacing the examples with three distinct site letters.",
+  "raw": "{\"visit\":[\"D\",\"G\",\"H\"]}",
+  "model": "witness",
+  "seconds": 0,
+  "result": {
+    "action": {
+      "visit": [
+        "D",
+        "G",
+        "H"
+      ]
+    },
+    "score": {
+      "success": true,
+      "done": true,
+      "progress": 1.0,
+      "hits": 3,
+      "available": 3,
+      "valid": true,
+      "reason": "3/3 later failed follow-up",
+      "minutes": 0,
+      "cost": 0
+    },
+    "state_hash": "222b1c3f9c47a59a415d1696523df77df15b76d6b9432ef5e18c406afb5d96b5"
+  }
+}

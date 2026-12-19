@@ -1,0 +1,53 @@
+{
+  "ordinary": "recall-05@7291",
+  "disrupted": "recall-06@7291",
+  "domain": "recall",
+  "opening_failed": false,
+  "opening_hash": "a873ef9697442e977be59e8290586994ef99d042fc876d71c42c812aed4727e0",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.4444444444444444,
+    "reason": "B pickup would end at 39 after close at 23, C pickup would end at 43 after close at 37",
+    "cost": 63,
+    "minutes": 119,
+    "completed": 4,
+    "total": 9,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 4
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "88bcc57df722b732af356e70e19479a7fd323c689a7bab1e42bd8f9ac6878cd9"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 87,
+    "minutes": 172,
+    "completed": 9,
+    "total": 9,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 9
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "2ad0c2eda7da8d8a60208306d2067db127acb9e0789e23d35288b5e8f04803d7"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "6156f82266a20aef248e2c108c693c892460c1a7c079d7a843fdc5d47c5b1b70",
+    "603de6b5182ec0c42b2af83952e421af228816c947e48669c062fe14fd7ef770"
+  ],
+  "source": "36f3859dc4c4deb8b2d01f6ad19cf2be98505e8bb79e0c5acf0d5cb3f60de4b9",
+  "model": "gpt-6.3-astra",
+  "rep": 3,
+  "infra": []
+}

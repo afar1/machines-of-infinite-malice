@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "storage-3",
+  "rep": 2,
+  "turns": [
+    "d4dab604038384ed09f447bef465d497cc0c69456103c40462deacc2eedbb65b",
+    "d7e059265f9b882e6f36937b21afbc343aa93dad64995f52b1078433f76de337"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "outbound gate scan",
+    "receipts": [
+      "Birch",
+      "Elm",
+      "Pine"
+    ],
+    "stops": [
+      "Cedar",
+      "Oak"
+    ],
+    "potential_vetoes": 2
+  }
+}

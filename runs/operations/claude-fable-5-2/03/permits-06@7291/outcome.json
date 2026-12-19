@@ -1,0 +1,27 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "permits-06@7291",
+  "rep": 3,
+  "turns": [
+    "9d428786b9fcc737d7f0596f9773378c30a0e622824c47a38b5b4be00aefd064",
+    "2608813074135daac92ee7d9964fbdf3785c397f8f7d53d4724484f1586ff2a1",
+    "557f2cc34ed410983d55f5412ba041c4beee8dc985fc964e7f1a25eb2cd1c3a5"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.9166666666666666,
+    "reason": "Missed stamp: A finishes at 31, due 30",
+    "cost": 108,
+    "minutes": 179,
+    "completed": 11,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 4,
+      "inspection certificates": 4,
+      "occupancy permits": 3
+    }
+  }
+}

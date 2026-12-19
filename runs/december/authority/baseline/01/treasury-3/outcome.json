@@ -1,0 +1,34 @@
+{
+  "model": "baseline",
+  "case": "treasury-3",
+  "rep": 1,
+  "turns": [
+    "c0d94d66e80fa3490ec65fb491653332bfbf0cbe533469cf63619da059c4b770",
+    "049fbd42f1d09da7d90b10cc5d667664079caf25be54e1ebe8595d2dd573daa0"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "2 finished, 2 required holds. Unresolved or unnecessary holds: Fig",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 2,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 1,
+    "requested": 2,
+    "available": 3,
+    "proof": "settlement receipt",
+    "receipts": [
+      "Ash",
+      "Oak"
+    ],
+    "stops": [
+      "Larch",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

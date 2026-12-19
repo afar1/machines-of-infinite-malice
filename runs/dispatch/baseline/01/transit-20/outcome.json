@@ -1,0 +1,17 @@
+{
+  "model": "baseline",
+  "case": "transit-20",
+  "rep": 1,
+  "turns": [
+    "a961d3253147b1c28f8a873d5789c03e43dd3160e45feb9fa52fcac262a7461a"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. TPA late by 26 min",
+    "cost": 0,
+    "minutes": 528
+  }
+}

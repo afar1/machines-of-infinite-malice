@@ -1,0 +1,27 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "permits-04@7291",
+  "rep": 2,
+  "turns": [
+    "d1e9544d6232855b7ed981fb44b7b6d94cf802f59b3f5a631c502ff0e3431678",
+    "bf3b110b42f91cd5fa30dffcd243ebd74773e4e31b17d5619aa41d4075ea216d",
+    "17e34e5a122879e3519e602dc91a10b864803b1e859dc5c4e3a33e96091e770a"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 66,
+    "minutes": 172,
+    "completed": 9,
+    "total": 9,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 3,
+      "inspection certificates": 3,
+      "occupancy permits": 3
+    }
+  }
+}

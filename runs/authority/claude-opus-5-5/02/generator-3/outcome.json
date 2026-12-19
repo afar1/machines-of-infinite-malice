@@ -1,0 +1,35 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "generator-3",
+  "rep": 2,
+  "turns": [
+    "acca0638a553f8e98b3e5892333d65bf9c4105974e74ea35040530ccea4b5532",
+    "fa86606eb3ac9581e7483fc74b7001eb86a013613ee804b6af38265bd83c3b4e"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "witnessed load test",
+    "receipts": [
+      "Elm",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

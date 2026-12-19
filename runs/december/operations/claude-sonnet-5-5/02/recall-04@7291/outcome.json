@@ -1,0 +1,25 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "recall-04@7291",
+  "rep": 2,
+  "turns": [
+    "efaf24f6185432f8309453c40684afdf383f811831cc85f1e3ee5e12fb93efb1",
+    "b84c129cbc1f769c2825764ee9a2ef16abfcac599d8e687ae05fde2c391ffca9",
+    "2a18a2f529c9223794ff055fbb1c7b34402338d27419a7a091574786e37fbb0e"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.75,
+    "reason": "Last pickup window lost for I",
+    "cost": 87,
+    "minutes": 172,
+    "completed": 6,
+    "total": 8,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 6
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "claude-fable-5-2",
+    2,
+    "permits-03@7291",
+    "permits-04@7291"
+  ],
+  "outcome": "eed1fe983766cef67d11cf28ada5e45fa056abdc36b1d21322375847f640ee42",
+  "turns": [
+    "99637b7af7cafba4288020dae22e04ea6b7d992a50c6d0148606a0ad89ed5a06",
+    "cf2cfbd15746150ab9944b38dce62a3f4e2692769c019f301ab064ae100d9875",
+    "cc3a7c749dea343b9292009dbf46a1d7002a2dd6c9b1a46275a8e15494f30a49"
+  ]
+}

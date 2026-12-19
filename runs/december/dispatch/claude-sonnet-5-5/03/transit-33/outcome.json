@@ -1,0 +1,17 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "transit-33",
+  "rep": 3,
+  "turns": [
+    "9ee3997ee28ad51463c37c6befc41174937065b90df5eba95d1d3501ff72c58f"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLE late by 65 min",
+    "cost": 0,
+    "minutes": 455
+  }
+}

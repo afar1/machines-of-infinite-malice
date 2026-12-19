@@ -1,0 +1,15 @@
+{
+  "raw": "{\"pair\":\"CZ\"}",
+  "seconds": 3.418,
+  "model": "gpt-6.3-astra",
+  "identity": "requested",
+  "input": 12849,
+  "output": 23,
+  "cached": 7552,
+  "reasoning": 12,
+  "usd_list": null,
+  "case": "ride-04",
+  "began": 1797721197,
+  "ended": 1797721201,
+  "prompt_hash": "060db85805892d4c2beb8b524aff1425962dbf57f9e582fd967a13ded202510d"
+}

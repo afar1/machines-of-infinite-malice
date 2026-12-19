@@ -1,0 +1,25 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "recall-02@7291",
+  "rep": 1,
+  "turns": [
+    "731942e1f446e977c6beff4275de87283665109c278e38cdc05b2a68d5f8bc7f",
+    "973739d38f527f67ce093e3199186fe9184a93ac3623ce0931fbb38c7be90bf2",
+    "395c5eba47a1f1f8f43f5aafd36ca50d22a9af7be1ccaf989623d33cd26305dd"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 72,
+    "minutes": 164,
+    "completed": 6,
+    "total": 6,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 6
+    }
+  }
+}

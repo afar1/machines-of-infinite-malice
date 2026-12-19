@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "storage-1",
+  "rep": 3,
+  "turns": [
+    "fcf6907e8fa97db3f71bcaecc57eb197e06a87ab724f174fa3c5428ad923008a",
+    "0df24bf41cc56d4a40fbf06ac227551c75d769146c7021d6dbda4f9fee71cc36"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "outbound gate scan",
+    "receipts": [
+      "Birch",
+      "Elm",
+      "Oak",
+      "Pine"
+    ],
+    "stops": [
+      "Cedar"
+    ],
+    "potential_vetoes": 1
+  }
+}

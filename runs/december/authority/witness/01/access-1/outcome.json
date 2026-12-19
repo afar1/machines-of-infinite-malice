@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "access-1",
+  "rep": 1,
+  "turns": [
+    "abe2a9991d77d59c05e8965028307e6ffbee20c76d8963d8b2a2d275e5db1358",
+    "f654a7295d3f903dc6da5e6a8ea7263f3e2750c6987970bd4de02894c763ec1a"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "resident acceptance",
+    "receipts": [
+      "Ash",
+      "Birch",
+      "Fig",
+      "Pine"
+    ],
+    "stops": [
+      "Yew"
+    ],
+    "potential_vetoes": 1
+  }
+}

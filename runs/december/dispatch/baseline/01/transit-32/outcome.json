@@ -1,0 +1,17 @@
+{
+  "model": "baseline",
+  "case": "transit-32",
+  "rep": 1,
+  "turns": [
+    "22dd4f6c49f5fc96a21f67b6e9ca550c25907eb719f7a0db1d99b64bbf1d6538"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLT late by 9 min",
+    "cost": 0,
+    "minutes": 273
+  }
+}

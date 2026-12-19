@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "waste-3",
+  "rep": 3,
+  "turns": [
+    "70fe474548f17678451e8bd7db8e3d96ee1e8ddd956b3eb3f8022ab89515bb95",
+    "651b154a468bb8c3983e9b4d8ed02f51859597a841b1a874ca8bd0f286593a61"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "installation photo and lid test",
+    "receipts": [
+      "Birch",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Cedar"
+    ],
+    "potential_vetoes": 2
+  }
+}

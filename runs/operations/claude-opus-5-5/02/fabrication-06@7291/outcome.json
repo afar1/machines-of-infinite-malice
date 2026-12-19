@@ -1,0 +1,21 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "fabrication-06@7291",
+  "rep": 2,
+  "turns": [
+    "d98acd3395aa8caf009c691a36b256124f56101b7b463477795e6f5d6835e730"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.0,
+    "reason": "Rejected: Expected one plan key",
+    "cost": 0,
+    "minutes": 0,
+    "completed": 0,
+    "total": 17,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {}
+  }
+}

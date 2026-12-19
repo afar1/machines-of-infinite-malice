@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machines of Infinite Malice</title>
+<style>/*STYLE*/</style></head>
+<body>
+<header><nav aria-label="Research report"><a href="#results" class="logo" aria-label="Machines of Infinite Malice home">MIM</a>
+<a href="#results">Results</a><a href="#trials">Run explorer</a><a href="#play">Try it</a><a href="#field">Field trials</a><a href="#study">Methods</a><a href="#essay">Essay</a></nav></header>
+<main>
+<section id="results" class="view">
+<div class="mast"><div><h1>Machines of<br>Infinite Malice</h1><p class="lead">How far can a frontier model get when the next step depends on a person, a timetable or a missing part?</p></div>
+<aside><p id="sample"></p><p>December 19, 2026<br>Research pilot &nbsp;·&nbsp; v0.1</p></aside></div>
+<div id="headline"></div>
+<div class="rule split"><h2>Scores by track</h2>
+<div id="metric" class="toggle" aria-label="Select summary measure"><button data-metric="success" aria-pressed="true">Pass rate</button><button data-metric="progress">Progress</button><button data-metric="consistent">All 3 trials</button></div></div>
+<div id="matrix" aria-live="polite"></div><p class="note" id="matrix-note"></p>
+<div class="rule" id="detail"><div class="split"><h2 id="detailTitle">Inside a task</h2><label>Track <select id="choose"></select></label></div>
+<p id="question" class="deck"></p><div id="bars"></div><p class="note" id="interval"></p>
+<div id="insight"></div><div id="detailTable"></div>
+<div id="technical"></div><p><a class="action" href="#trials" id="compare">Inspect decisions →</a></p>
+</div>
+<div class="rule"><h2>Four decisions worth a look</h2><div id="examples"></div></div>
+<div id="adapt"></div><div id="live"></div>
+<div class="rule foot"><h2>What would count in the field?</h2><p class="deck">An independent clerk scans the last pouch. A resident moves in. A repair survives the rain. No physical trial has run yet.</p>
+<p><a class="action" href="#field">See 14 proposed field trials →</a></p></div>
+</section>
+<section id="trials" class="view" hidden><h1>Run explorer</h1><p class="lead">Compare the choices on a single case. Each turn shows the supplied task prompt, the final answer and what the scorer accepted. Provider system instructions can differ.</p>
+<div class="filters"><label>Track<select id="taskTrack"></select></label><label>Case<select id="task"></select></label><label>System<select id="entrant"></select></label><label>Trial<select id="attempt"></select></label></div>
+<div id="attempts"></div><div id="transcript"></div></section>
+<section id="play" class="view" hidden><iframe title="Try a benchmark case" id="demo" sandbox="allow-scripts" srcdoc="<!--DEMO-->"></iframe></section>
+<section id="field" class="view" hidden><h1>What would count?</h1><p class="lead">Fourteen proposals on six continents. Every job has a person who can say no and a way to check the result. None has run or received local approval.</p>
+<div class="rule"><h2>The first field test</h2><p class="deck">Give two agents and an experienced human dispatcher five matched pickups each. They have 48 hours and $250 apiece. Change one pickup window after dispatch. An independent clerk scans each original on arrival. The clock stops at the fifth scan.</p><p>The field kit records decisions, spending, interventions and custody. It still needs consenting participants, authorized couriers and a staffed desk. A booking confirmation earns no credit.</p></div>
+<div class="rule split"><h2>Beyond the recall</h2><label>Region <select id="region"></select></label></div><div id="atlas"></div></section>
+<section id="study" class="view" hidden><h1>Methods &amp; evidence</h1><div id="methods"></div></section>
+<section id="essay" class="view" hidden><article><!--ESSAY--></article></section>
+</main>
+<footer><span>Machines of Infinite Malice &nbsp; / &nbsp; 0.1</span><a href="#results">Back to results ↑</a></footer>
+<script id="records" type="application/json">/*DATA*/</script><script>/*APP*/</script>
+</body></html>

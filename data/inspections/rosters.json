@@ -1,0 +1,7639 @@
+{
+  "nyc-01-1": {
+    "asof": "2025-01-01",
+    "sites": {
+      "A": {
+        "initial": "14000811",
+        "followup": "14023769",
+        "date": "2025-02-04",
+        "passed": false,
+        "seen": 14,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            4,
+            5
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "413d CF",
+          "285d IF",
+          "244d CF",
+          "76d IF"
+        ]
+      },
+      "B": {
+        "initial": "13995468",
+        "followup": "14017411",
+        "date": "2025-01-24",
+        "passed": false,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "576d IP",
+          "397d IP",
+          "212d IF",
+          "160d CF"
+        ]
+      },
+      "C": {
+        "initial": "13993958",
+        "followup": "14017246",
+        "date": "2025-01-24",
+        "passed": false,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "215d CP",
+          "205d IF",
+          "134d CF",
+          "63d CF"
+        ]
+      },
+      "D": {
+        "initial": "13997324",
+        "followup": "14005040",
+        "date": "2025-01-02",
+        "passed": false,
+        "seen": 21,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            4,
+            5
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "341d CF",
+          "211d IF",
+          "204d IF",
+          "141d CF"
+        ]
+      },
+      "E": {
+        "initial": "13999264",
+        "followup": "14012972",
+        "date": "2025-01-15",
+        "passed": true,
+        "seen": 19,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            0,
+            3
+          ]
+        },
+        "recent": [
+          "385d IF",
+          "337d CP",
+          "202d IF",
+          "142d CP"
+        ]
+      },
+      "F": {
+        "initial": "13995595",
+        "followup": "14015238",
+        "date": "2025-01-21",
+        "passed": false,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "546d CF",
+          "392d IF",
+          "341d CP",
+          "211d IP"
+        ]
+      },
+      "G": {
+        "initial": "14003832",
+        "followup": "14016891",
+        "date": "2025-01-24",
+        "passed": false,
+        "seen": 2,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            6,
+            6
+          ],
+          "Compliance": [
+            6,
+            6
+          ]
+        },
+        "recent": [
+          "386d CF",
+          "148d IF",
+          "138d IF",
+          "119d CF"
+        ]
+      },
+      "H": {
+        "initial": "13994146",
+        "followup": "14021886",
+        "date": "2025-01-29",
+        "passed": false,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            4,
+            4
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "391d IF",
+          "338d CF",
+          "205d IF",
+          "103d CF"
+        ]
+      }
+    }
+  },
+  "nyc-01-2": {
+    "asof": "2025-01-01",
+    "sites": {
+      "A": {
+        "initial": "13994081",
+        "followup": "14005370",
+        "date": "2025-01-02",
+        "passed": false,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            5,
+            7
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "124d IP",
+          "104d IP",
+          "97d CP",
+          "50d IF"
+        ]
+      },
+      "B": {
+        "initial": "14001691",
+        "followup": "14018903",
+        "date": "2025-01-27",
+        "passed": false,
+        "seen": 13,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "376d IF",
+          "306d CF",
+          "194d IF",
+          "161d CP"
+        ]
+      },
+      "C": {
+        "initial": "13996694",
+        "followup": "14017408",
+        "date": "2025-01-24",
+        "passed": true,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "576d IP",
+          "397d IP",
+          "212d IP"
+        ]
+      },
+      "D": {
+        "initial": "13997898",
+        "followup": "14021370",
+        "date": "2025-01-31",
+        "passed": true,
+        "seen": 20,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "527d CP",
+          "387d IF",
+          "338d CF",
+          "205d IP"
+        ]
+      },
+      "E": {
+        "initial": "13993661",
+        "followup": "14024844",
+        "date": "2025-02-05",
+        "passed": false,
+        "seen": 27,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "462d CF",
+          "397d IF",
+          "210d IF",
+          "187d CF"
+        ]
+      },
+      "F": {
+        "initial": "13994577",
+        "followup": "14016226",
+        "date": "2025-01-23",
+        "passed": true,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "568d IF",
+          "537d CP",
+          "394d IP",
+          "209d IP"
+        ]
+      },
+      "G": {
+        "initial": "14001620",
+        "followup": "14013930",
+        "date": "2025-01-16",
+        "passed": false,
+        "seen": 13,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "700d IF",
+          "677d CF",
+          "350d IF",
+          "310d CP"
+        ]
+      },
+      "H": {
+        "initial": "13991964",
+        "followup": "14030863",
+        "date": "2025-02-18",
+        "passed": true,
+        "seen": 29,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "660d IP",
+          "467d IP",
+          "300d IP",
+          "113d IP"
+        ]
+      }
+    }
+  },
+  "nyc-01-3": {
+    "asof": "2025-01-01",
+    "sites": {
+      "A": {
+        "initial": "14003024",
+        "followup": "14016892",
+        "date": "2025-01-24",
+        "passed": false,
+        "seen": 6,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            5,
+            5
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "240d IF",
+          "210d CF",
+          "155d IF",
+          "126d CF"
+        ]
+      },
+      "B": {
+        "initial": "14003327",
+        "followup": "14024403",
+        "date": "2025-02-05",
+        "passed": false,
+        "seen": 6,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "C": {
+        "initial": "14000657",
+        "followup": "14011854",
+        "date": "2025-01-14",
+        "passed": false,
+        "seen": 14,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            7
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "349d IP",
+          "190d IF",
+          "161d CP",
+          "134d IP"
+        ]
+      },
+      "D": {
+        "initial": "14003361",
+        "followup": "14017083",
+        "date": "2025-01-24",
+        "passed": false,
+        "seen": 5,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            6,
+            6
+          ],
+          "Compliance": [
+            11,
+            12
+          ]
+        },
+        "recent": [
+          "194d IF",
+          "170d CP",
+          "138d IF",
+          "111d CF"
+        ]
+      },
+      "E": {
+        "initial": "13997711",
+        "followup": "14011291",
+        "date": "2025-01-13",
+        "passed": false,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "534d CF",
+          "391d IP",
+          "349d CP",
+          "209d IP"
+        ]
+      },
+      "F": {
+        "initial": "14002571",
+        "followup": "14016788",
+        "date": "2025-01-22",
+        "passed": true,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "555d IP",
+          "377d IP",
+          "198d IP"
+        ]
+      },
+      "G": {
+        "initial": "13996597",
+        "followup": "14015097",
+        "date": "2025-01-17",
+        "passed": true,
+        "seen": 22,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "715d CF",
+          "561d IP",
+          "386d IP",
+          "204d IP"
+        ]
+      },
+      "H": {
+        "initial": "14003326",
+        "followup": "14016252",
+        "date": "2025-01-23",
+        "passed": false,
+        "seen": 5,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "328d IF",
+          "287d CF",
+          "71d IF",
+          "35d CF"
+        ]
+      }
+    }
+  },
+  "nyc-01-4": {
+    "asof": "2025-01-01",
+    "sites": {
+      "A": {
+        "initial": "13997972",
+        "followup": "14005030",
+        "date": "2025-01-02",
+        "passed": false,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "383d IF",
+          "337d CF",
+          "204d IF",
+          "131d CF"
+        ]
+      },
+      "B": {
+        "initial": "13996698",
+        "followup": "14006246",
+        "date": "2025-01-03",
+        "passed": false,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "390d IF",
+          "343d CF",
+          "201d IF",
+          "100d CF"
+        ]
+      },
+      "C": {
+        "initial": "13997059",
+        "followup": "14009971",
+        "date": "2025-01-10",
+        "passed": true,
+        "seen": 21,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "378d IP",
+          "62d IP"
+        ]
+      },
+      "D": {
+        "initial": "13997875",
+        "followup": "14015580",
+        "date": "2025-01-21",
+        "passed": false,
+        "seen": 20,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "566d IF",
+          "461d CP",
+          "387d IP",
+          "201d IP"
+        ]
+      },
+      "E": {
+        "initial": "14001255",
+        "followup": "14010640",
+        "date": "2025-01-13",
+        "passed": true,
+        "seen": 14,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "28d IP"
+        ]
+      },
+      "F": {
+        "initial": "13996385",
+        "followup": "14006232",
+        "date": "2025-01-03",
+        "passed": true,
+        "seen": 22,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "565d IP",
+          "390d IP",
+          "201d IP"
+        ]
+      },
+      "G": {
+        "initial": "13995659",
+        "followup": "14006465",
+        "date": "2025-01-06",
+        "passed": false,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "202d IF",
+          "120d CF",
+          "47d IF",
+          "14d CF"
+        ]
+      },
+      "H": {
+        "initial": "13994588",
+        "followup": "14016248",
+        "date": "2025-01-23",
+        "passed": false,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "568d IP",
+          "394d IP",
+          "209d IP",
+          "135d IP"
+        ]
+      }
+    }
+  },
+  "nyc-02-1": {
+    "asof": "2025-02-01",
+    "sites": {
+      "A": {
+        "initial": "14013080",
+        "followup": "14033870",
+        "date": "2025-02-21",
+        "passed": false,
+        "seen": 17,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "B": {
+        "initial": "14011140",
+        "followup": "14027389",
+        "date": "2025-02-10",
+        "passed": false,
+        "seen": 19,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "563d IP",
+          "381d IP",
+          "205d IF",
+          "156d CP"
+        ]
+      },
+      "C": {
+        "initial": "14006887",
+        "followup": "14041821",
+        "date": "2025-03-06",
+        "passed": true,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "572d IP",
+          "393d IP",
+          "211d IP"
+        ]
+      },
+      "D": {
+        "initial": "14016786",
+        "followup": "14041901",
+        "date": "2025-03-06",
+        "passed": false,
+        "seen": 10,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "628d IP",
+          "439d IP",
+          "260d IP",
+          "68d IP"
+        ]
+      },
+      "E": {
+        "initial": "14017454",
+        "followup": "14043025",
+        "date": "2025-03-07",
+        "passed": false,
+        "seen": 8,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "369d IF",
+          "334d CF",
+          "193d IF",
+          "164d CF"
+        ]
+      },
+      "F": {
+        "initial": "14013687",
+        "followup": "14037364",
+        "date": "2025-02-28",
+        "passed": true,
+        "seen": 16,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "380d IF",
+          "380d IP",
+          "341d CF",
+          "16d IP"
+        ]
+      },
+      "G": {
+        "initial": "14009980",
+        "followup": "14042674",
+        "date": "2025-03-07",
+        "passed": true,
+        "seen": 22,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "569d IF",
+          "528d CP",
+          "393d IP",
+          "207d IP"
+        ]
+      },
+      "H": {
+        "initial": "14011861",
+        "followup": "14027084",
+        "date": "2025-02-10",
+        "passed": false,
+        "seen": 18,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "631d IP",
+          "283d IP",
+          "179d IP"
+        ]
+      }
+    }
+  },
+  "nyc-02-2": {
+    "asof": "2025-02-01",
+    "sites": {
+      "A": {
+        "initial": "14005981",
+        "followup": "14022850",
+        "date": "2025-02-03",
+        "passed": true,
+        "seen": 29,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "571d IF",
+          "520d CF",
+          "394d IP",
+          "215d IP"
+        ]
+      },
+      "B": {
+        "initial": "14017888",
+        "followup": "14053220",
+        "date": "2025-03-20",
+        "passed": true,
+        "seen": 5,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "674d IP",
+          "346d IP"
+        ]
+      },
+      "C": {
+        "initial": "14016887",
+        "followup": "14032121",
+        "date": "2025-02-19",
+        "passed": false,
+        "seen": 8,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "669d CF",
+          "519d IP",
+          "186d IF",
+          "163d CF"
+        ]
+      },
+      "D": {
+        "initial": "14007006",
+        "followup": "14030831",
+        "date": "2025-02-14",
+        "passed": false,
+        "seen": 26,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "379d IF",
+          "345d CF",
+          "204d IF",
+          "155d CP"
+        ]
+      },
+      "E": {
+        "initial": "14006867",
+        "followup": "14027144",
+        "date": "2025-02-10",
+        "passed": true,
+        "seen": 26,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "571d IP",
+          "549d CF",
+          "393d IP",
+          "213d IP"
+        ]
+      },
+      "F": {
+        "initial": "14014110",
+        "followup": "14034623",
+        "date": "2025-02-24",
+        "passed": false,
+        "seen": 17,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "500d CP",
+          "387d IP",
+          "204d IP",
+          "51d IP"
+        ]
+      },
+      "G": {
+        "initial": "14014067",
+        "followup": "14030830",
+        "date": "2025-02-14",
+        "passed": false,
+        "seen": 16,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "423d IP",
+          "263d IF",
+          "242d IF",
+          "207d CP"
+        ]
+      },
+      "H": {
+        "initial": "14014137",
+        "followup": "14035471",
+        "date": "2025-02-25",
+        "passed": false,
+        "seen": 18,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "563d IP",
+          "386d IP",
+          "199d IF",
+          "137d CP"
+        ]
+      }
+    }
+  },
+  "nyc-02-3": {
+    "asof": "2025-02-01",
+    "sites": {
+      "A": {
+        "initial": "14007367",
+        "followup": "14026509",
+        "date": "2025-02-07",
+        "passed": false,
+        "seen": 25,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            4,
+            4
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "395d IF",
+          "360d CF",
+          "211d IF",
+          "155d CF"
+        ]
+      },
+      "B": {
+        "initial": "14006714",
+        "followup": "14042660",
+        "date": "2025-03-07",
+        "passed": true,
+        "seen": 26,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "571d IP",
+          "395d IP",
+          "213d IP"
+        ]
+      },
+      "C": {
+        "initial": "14011503",
+        "followup": "14027814",
+        "date": "2025-02-11",
+        "passed": false,
+        "seen": 18,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            4,
+            4
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "199d IF",
+          "138d CF",
+          "81d IF",
+          "54d CF"
+        ]
+      },
+      "D": {
+        "initial": "14012741",
+        "followup": "14030874",
+        "date": "2025-02-18",
+        "passed": true,
+        "seen": 17,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "E": {
+        "initial": "14007398",
+        "followup": "14040821",
+        "date": "2025-03-05",
+        "passed": true,
+        "seen": 25,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "570d IP",
+          "389d IF",
+          "341d CP",
+          "208d IP"
+        ]
+      },
+      "F": {
+        "initial": "14004806",
+        "followup": "14022318",
+        "date": "2025-02-03",
+        "passed": false,
+        "seen": 30,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "691d IF",
+          "684d IF",
+          "619d CF",
+          "292d IP"
+        ]
+      },
+      "G": {
+        "initial": "14017301",
+        "followup": "14041910",
+        "date": "2025-03-06",
+        "passed": false,
+        "seen": 8,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "367d IF",
+          "337d CF",
+          "192d IF",
+          "164d CF"
+        ]
+      },
+      "H": {
+        "initial": "14016132",
+        "followup": "14036134",
+        "date": "2025-02-26",
+        "passed": false,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "513d CP",
+          "361d IF",
+          "302d CF",
+          "177d IP"
+        ]
+      }
+    }
+  },
+  "nyc-02-4": {
+    "asof": "2025-02-01",
+    "sites": {
+      "A": {
+        "initial": "14012703",
+        "followup": "14030873",
+        "date": "2025-02-18",
+        "passed": false,
+        "seen": 17,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "B": {
+        "initial": "14012807",
+        "followup": "14039763",
+        "date": "2025-03-04",
+        "passed": true,
+        "seen": 17,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "729d IP",
+          "381d IP"
+        ]
+      },
+      "C": {
+        "initial": "14011013",
+        "followup": "14049693",
+        "date": "2025-03-17",
+        "passed": false,
+        "seen": 19,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "569d IP",
+          "388d IF",
+          "340d CP",
+          "205d IP"
+        ]
+      },
+      "D": {
+        "initial": "14016533",
+        "followup": "14041908",
+        "date": "2025-03-06",
+        "passed": true,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            6,
+            7
+          ],
+          "Compliance": [
+            5,
+            8
+          ]
+        },
+        "recent": [
+          "192d IF",
+          "165d CP",
+          "165d CP",
+          "9d IP"
+        ]
+      },
+      "E": {
+        "initial": "14012585",
+        "followup": "14035459",
+        "date": "2025-02-25",
+        "passed": true,
+        "seen": 17,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "726d IP",
+          "386d IP"
+        ]
+      },
+      "F": {
+        "initial": "14013776",
+        "followup": "14042407",
+        "date": "2025-03-07",
+        "passed": true,
+        "seen": 16,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "16d IP"
+        ]
+      },
+      "G": {
+        "initial": "14006810",
+        "followup": "14026150",
+        "date": "2025-02-07",
+        "passed": false,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "572d IP",
+          "394d IP",
+          "208d IP"
+        ]
+      },
+      "H": {
+        "initial": "14010227",
+        "followup": "14029426",
+        "date": "2025-02-13",
+        "passed": true,
+        "seen": 22,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "564d IP",
+          "387d IP",
+          "204d IP"
+        ]
+      }
+    }
+  },
+  "nyc-03-1": {
+    "asof": "2025-03-01",
+    "sites": {
+      "A": {
+        "initial": "14026412",
+        "followup": "14049643",
+        "date": "2025-03-17",
+        "passed": true,
+        "seen": 22,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "B": {
+        "initial": "14032059",
+        "followup": "14044735",
+        "date": "2025-03-11",
+        "passed": false,
+        "seen": 10,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            9,
+            10
+          ],
+          "Compliance": [
+            6,
+            10
+          ]
+        },
+        "recent": [
+          "178d IF",
+          "148d CF",
+          "117d IF",
+          "85d CP"
+        ]
+      },
+      "C": {
+        "initial": "14035963",
+        "followup": "14058868",
+        "date": "2025-04-01",
+        "passed": false,
+        "seen": 3,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            5
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "261d CF",
+          "157d IP",
+          "144d IF",
+          "109d CF"
+        ]
+      },
+      "D": {
+        "initial": "14020425",
+        "followup": "14048737",
+        "date": "2025-03-14",
+        "passed": false,
+        "seen": 30,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "641d CF",
+          "543d IF",
+          "481d CP",
+          "344d IP"
+        ]
+      },
+      "E": {
+        "initial": "14026366",
+        "followup": "14049349",
+        "date": "2025-03-17",
+        "passed": true,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "289d IF",
+          "246d CP"
+        ]
+      },
+      "F": {
+        "initial": "14026688",
+        "followup": "14056329",
+        "date": "2025-03-27",
+        "passed": true,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "577d IP",
+          "393d IP",
+          "207d IF"
+        ]
+      },
+      "G": {
+        "initial": "14034727",
+        "followup": "14054836",
+        "date": "2025-03-19",
+        "passed": true,
+        "seen": 5,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "564d IP",
+          "375d IP",
+          "198d IP"
+        ]
+      },
+      "H": {
+        "initial": "14023653",
+        "followup": "14059530",
+        "date": "2025-04-02",
+        "passed": true,
+        "seen": 25,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "516d CF",
+          "387d IP",
+          "204d IF",
+          "108d CP"
+        ]
+      }
+    }
+  },
+  "nyc-03-2": {
+    "asof": "2025-03-01",
+    "sites": {
+      "A": {
+        "initial": "14022403",
+        "followup": "14043592",
+        "date": "2025-03-10",
+        "passed": true,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "702d IP",
+          "372d IP"
+        ]
+      },
+      "B": {
+        "initial": "14035729",
+        "followup": "14053892",
+        "date": "2025-03-24",
+        "passed": true,
+        "seen": 5,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "563d IP",
+          "374d IP",
+          "192d IP"
+        ]
+      },
+      "C": {
+        "initial": "14034566",
+        "followup": "14053893",
+        "date": "2025-03-24",
+        "passed": true,
+        "seen": 5,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "563d IP",
+          "374d IP",
+          "192d IP"
+        ]
+      },
+      "D": {
+        "initial": "14024754",
+        "followup": "14039420",
+        "date": "2025-03-04",
+        "passed": false,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "381d IF",
+          "348d CF",
+          "253d CP",
+          "201d IP"
+        ]
+      },
+      "E": {
+        "initial": "14031529",
+        "followup": "14060207",
+        "date": "2025-04-03",
+        "passed": true,
+        "seen": 11,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "F": {
+        "initial": "14024628",
+        "followup": "14054116",
+        "date": "2025-03-25",
+        "passed": true,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "569d IP",
+          "388d IP",
+          "201d IP"
+        ]
+      },
+      "G": {
+        "initial": "14022738",
+        "followup": "14069750",
+        "date": "2025-04-15",
+        "passed": true,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "705d IP",
+          "346d IP",
+          "172d IF",
+          "107d CF"
+        ]
+      },
+      "H": {
+        "initial": "14036475",
+        "followup": "14060161",
+        "date": "2025-03-31",
+        "passed": false,
+        "seen": 3,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            6
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "429d IP",
+          "253d IP",
+          "85d IP",
+          "72d IP"
+        ]
+      }
+    }
+  },
+  "nyc-03-3": {
+    "asof": "2025-03-01",
+    "sites": {
+      "A": {
+        "initial": "14033322",
+        "followup": "14053844",
+        "date": "2025-03-20",
+        "passed": false,
+        "seen": 10,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            6,
+            6
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "296d IF",
+          "131d CF",
+          "115d IF",
+          "68d IF"
+        ]
+      },
+      "B": {
+        "initial": "14024407",
+        "followup": "14044009",
+        "date": "2025-03-10",
+        "passed": false,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "390d IF",
+          "211d IP",
+          "157d IF",
+          "99d CF"
+        ]
+      },
+      "C": {
+        "initial": "14025616",
+        "followup": "14046652",
+        "date": "2025-03-11",
+        "passed": false,
+        "seen": 24,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            2,
+            4
+          ]
+        },
+        "recent": [
+          "389d IF",
+          "365d CP",
+          "208d IF",
+          "99d CF"
+        ]
+      },
+      "D": {
+        "initial": "14031695",
+        "followup": "14063430",
+        "date": "2025-04-08",
+        "passed": false,
+        "seen": 10,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "379d IF",
+          "306d CF",
+          "199d IF",
+          "191d CF"
+        ]
+      },
+      "E": {
+        "initial": "14023233",
+        "followup": "14054858",
+        "date": "2025-03-26",
+        "passed": false,
+        "seen": 25,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "572d IP",
+          "366d IF",
+          "332d CP",
+          "208d IP"
+        ]
+      },
+      "F": {
+        "initial": "14026567",
+        "followup": "14061370",
+        "date": "2025-04-04",
+        "passed": false,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "526d IF",
+          "466d CF",
+          "389d IP",
+          "205d IP"
+        ]
+      },
+      "G": {
+        "initial": "14023797",
+        "followup": "14054759",
+        "date": "2025-03-25",
+        "passed": false,
+        "seen": 19,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "345d IF",
+          "235d CF",
+          "135d IF",
+          "58d CF"
+        ]
+      },
+      "H": {
+        "initial": "14033089",
+        "followup": "14049657",
+        "date": "2025-03-14",
+        "passed": true,
+        "seen": 9,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "558d IP",
+          "372d IF",
+          "346d CP",
+          "191d IP"
+        ]
+      }
+    }
+  },
+  "nyc-03-4": {
+    "asof": "2025-03-01",
+    "sites": {
+      "A": {
+        "initial": "14027709",
+        "followup": "14051267",
+        "date": "2025-03-19",
+        "passed": true,
+        "seen": 19,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            4,
+            4
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "540d CF",
+          "381d IF",
+          "200d IF",
+          "169d CP"
+        ]
+      },
+      "B": {
+        "initial": "14026163",
+        "followup": "14059301",
+        "date": "2025-04-02",
+        "passed": false,
+        "seen": 22,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "388d IF",
+          "346d CF",
+          "207d IF",
+          "178d CF"
+        ]
+      },
+      "C": {
+        "initial": "14035774",
+        "followup": "14050797",
+        "date": "2025-03-18",
+        "passed": true,
+        "seen": 4,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "607d CP",
+          "470d IP",
+          "295d IP",
+          "107d IP"
+        ]
+      },
+      "D": {
+        "initial": "14023315",
+        "followup": "14048875",
+        "date": "2025-03-14",
+        "passed": false,
+        "seen": 25,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "E": {
+        "initial": "14027807",
+        "followup": "14046587",
+        "date": "2025-03-12",
+        "passed": true,
+        "seen": 18,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "428d IP",
+          "156d IP",
+          "134d IF",
+          "100d CF"
+        ]
+      },
+      "F": {
+        "initial": "14026616",
+        "followup": "14061477",
+        "date": "2025-04-04",
+        "passed": false,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            4,
+            5
+          ],
+          "Compliance": [
+            6,
+            7
+          ]
+        },
+        "recent": [
+          "274d IF",
+          "228d CF",
+          "169d CF",
+          "88d CF"
+        ]
+      },
+      "G": {
+        "initial": "14031029",
+        "followup": "14047622",
+        "date": "2025-03-13",
+        "passed": true,
+        "seen": 11,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "445d IP",
+          "134d IP"
+        ]
+      },
+      "H": {
+        "initial": "14027583",
+        "followup": "14050164",
+        "date": "2025-03-18",
+        "passed": true,
+        "seen": 19,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "677d CP",
+          "526d IP",
+          "359d IP",
+          "172d IP"
+        ]
+      }
+    }
+  },
+  "nyc-04-1": {
+    "asof": "2025-04-01",
+    "sites": {
+      "A": {
+        "initial": "14044531",
+        "followup": "14060027",
+        "date": "2025-04-02",
+        "passed": false,
+        "seen": 21,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "244d IF",
+          "197d IF",
+          "194d CF",
+          "116d CP"
+        ]
+      },
+      "B": {
+        "initial": "14038744",
+        "followup": "14059622",
+        "date": "2025-04-02",
+        "passed": false,
+        "seen": 29,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "468d IP",
+          "152d IF",
+          "111d CF"
+        ]
+      },
+      "C": {
+        "initial": "14041812",
+        "followup": "14084611",
+        "date": "2025-05-08",
+        "passed": true,
+        "seen": 26,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            3,
+            5
+          ]
+        },
+        "recent": [
+          "392d IF",
+          "354d CF",
+          "231d CF",
+          "46d CP"
+        ]
+      },
+      "D": {
+        "initial": "14056654",
+        "followup": "14075656",
+        "date": "2025-04-24",
+        "passed": false,
+        "seen": 4,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "588d IF",
+          "484d CF",
+          "218d IF",
+          "152d CF"
+        ]
+      },
+      "E": {
+        "initial": "14055361",
+        "followup": "14082441",
+        "date": "2025-05-06",
+        "passed": true,
+        "seen": 6,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "F": {
+        "initial": "14047735",
+        "followup": "14075269",
+        "date": "2025-04-24",
+        "passed": true,
+        "seen": 19,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "349d IP",
+          "279d IP"
+        ]
+      },
+      "G": {
+        "initial": "14055698",
+        "followup": "14079718",
+        "date": "2025-05-01",
+        "passed": false,
+        "seen": 5,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "188d IF",
+          "152d CF",
+          "110d IF",
+          "77d CF"
+        ]
+      },
+      "H": {
+        "initial": "14046737",
+        "followup": "14070174",
+        "date": "2025-04-17",
+        "passed": true,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "351d IF",
+          "305d CF",
+          "144d IF",
+          "118d CF"
+        ]
+      }
+    }
+  },
+  "nyc-04-2": {
+    "asof": "2025-04-01",
+    "sites": {
+      "A": {
+        "initial": "14043465",
+        "followup": "14082761",
+        "date": "2025-05-06",
+        "passed": false,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "519d CP",
+          "389d IF",
+          "343d CF",
+          "202d IP"
+        ]
+      },
+      "B": {
+        "initial": "14046510",
+        "followup": "14061973",
+        "date": "2025-04-04",
+        "passed": true,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "C": {
+        "initial": "14050546",
+        "followup": "14076408",
+        "date": "2025-04-25",
+        "passed": false,
+        "seen": 14,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "573d IF",
+          "509d CP",
+          "250d IP"
+        ]
+      },
+      "D": {
+        "initial": "14038812",
+        "followup": "14076266",
+        "date": "2025-04-25",
+        "passed": false,
+        "seen": 29,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "721d CP",
+          "574d IP",
+          "396d IP",
+          "210d IP"
+        ]
+      },
+      "E": {
+        "initial": "14048410",
+        "followup": "14064760",
+        "date": "2025-04-09",
+        "passed": false,
+        "seen": 18,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "483d CF",
+          "376d IP",
+          "197d IF",
+          "148d CF"
+        ]
+      },
+      "F": {
+        "initial": "14041753",
+        "followup": "14077920",
+        "date": "2025-04-29",
+        "passed": false,
+        "seen": 26,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "558d IP",
+          "391d IP",
+          "202d IF",
+          "139d CF"
+        ]
+      },
+      "G": {
+        "initial": "14039936",
+        "followup": "14065076",
+        "date": "2025-04-09",
+        "passed": false,
+        "seen": 28,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "523d CF",
+          "392d IP",
+          "207d IF",
+          "183d CF"
+        ]
+      },
+      "H": {
+        "initial": "14041921",
+        "followup": "14065187",
+        "date": "2025-04-09",
+        "passed": true,
+        "seen": 27,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            5,
+            6
+          ],
+          "Compliance": [
+            5,
+            7
+          ]
+        },
+        "recent": [
+          "284d IP",
+          "172d CF",
+          "104d IF",
+          "62d CP"
+        ]
+      }
+    }
+  },
+  "nyc-04-3": {
+    "asof": "2025-04-01",
+    "sites": {
+      "A": {
+        "initial": "14050893",
+        "followup": "14070451",
+        "date": "2025-04-17",
+        "passed": true,
+        "seen": 14,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "564d IP",
+          "384d IP",
+          "203d IP"
+        ]
+      },
+      "B": {
+        "initial": "14046504",
+        "followup": "14061975",
+        "date": "2025-04-04",
+        "passed": true,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "55d IP"
+        ]
+      },
+      "C": {
+        "initial": "14053028",
+        "followup": "14082442",
+        "date": "2025-05-06",
+        "passed": true,
+        "seen": 11,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "543d IP"
+        ]
+      },
+      "D": {
+        "initial": "14046997",
+        "followup": "14062720",
+        "date": "2025-04-07",
+        "passed": false,
+        "seen": 19,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "379d IF",
+          "342d CF",
+          "200d IF",
+          "133d CF"
+        ]
+      },
+      "E": {
+        "initial": "14048497",
+        "followup": "14077489",
+        "date": "2025-04-29",
+        "passed": true,
+        "seen": 18,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "349d IP",
+          "266d IP"
+        ]
+      },
+      "F": {
+        "initial": "14040472",
+        "followup": "14070380",
+        "date": "2025-04-17",
+        "passed": true,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "G": {
+        "initial": "14047619",
+        "followup": "14067208",
+        "date": "2025-04-11",
+        "passed": false,
+        "seen": 19,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            4,
+            4
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "200d CF",
+          "181d IF",
+          "95d IF",
+          "68d CF"
+        ]
+      },
+      "H": {
+        "initial": "14041745",
+        "followup": "14073976",
+        "date": "2025-04-23",
+        "passed": false,
+        "seen": 26,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "566d IP",
+          "385d IP",
+          "208d IP"
+        ]
+      }
+    }
+  },
+  "nyc-04-4": {
+    "asof": "2025-04-01",
+    "sites": {
+      "A": {
+        "initial": "14047467",
+        "followup": "14063240",
+        "date": "2025-04-07",
+        "passed": false,
+        "seen": 19,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "706d CP",
+          "560d IP",
+          "382d IP",
+          "204d IP"
+        ]
+      },
+      "B": {
+        "initial": "14053332",
+        "followup": "14081284",
+        "date": "2025-05-05",
+        "passed": true,
+        "seen": 8,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "636d IP",
+          "257d IF",
+          "228d CF"
+        ]
+      },
+      "C": {
+        "initial": "14044879",
+        "followup": "14059156",
+        "date": "2025-04-01",
+        "passed": false,
+        "seen": 21,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "354d IP"
+        ]
+      },
+      "D": {
+        "initial": "14047625",
+        "followup": "14067211",
+        "date": "2025-04-11",
+        "passed": false,
+        "seen": 19,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "468d IF",
+          "431d CF",
+          "158d IP"
+        ]
+      },
+      "E": {
+        "initial": "14043165",
+        "followup": "14076305",
+        "date": "2025-04-25",
+        "passed": false,
+        "seen": 22,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "523d CP",
+          "385d IP",
+          "207d IF",
+          "155d CF"
+        ]
+      },
+      "F": {
+        "initial": "14051396",
+        "followup": "14070374",
+        "date": "2025-04-17",
+        "passed": true,
+        "seen": 13,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "728d CF",
+          "337d IF",
+          "292d CP"
+        ]
+      },
+      "G": {
+        "initial": "14044024",
+        "followup": "14072786",
+        "date": "2025-04-21",
+        "passed": false,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            0,
+            3
+          ]
+        },
+        "recent": [
+          "386d IF",
+          "354d CP",
+          "204d IF",
+          "138d CP"
+        ]
+      },
+      "H": {
+        "initial": "14040354",
+        "followup": "14077236",
+        "date": "2025-04-28",
+        "passed": false,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "354d CF",
+          "209d IF",
+          "186d CF",
+          "139d CP"
+        ]
+      }
+    }
+  },
+  "nyc-05-1": {
+    "asof": "2025-05-01",
+    "sites": {
+      "A": {
+        "initial": "14062397",
+        "followup": "14083974",
+        "date": "2025-05-07",
+        "passed": true,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            0,
+            2
+          ]
+        },
+        "recent": [
+          "504d CP",
+          "357d IF",
+          "297d CP",
+          "174d IP"
+        ]
+      },
+      "B": {
+        "initial": "14069217",
+        "followup": "14108862",
+        "date": "2025-06-17",
+        "passed": true,
+        "seen": 16,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "518d CF",
+          "422d CP",
+          "246d IP",
+          "38d IP"
+        ]
+      },
+      "C": {
+        "initial": "14067204",
+        "followup": "14094731",
+        "date": "2025-05-23",
+        "passed": false,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "503d IP",
+          "188d IP"
+        ]
+      },
+      "D": {
+        "initial": "14074328",
+        "followup": "14091477",
+        "date": "2025-05-16",
+        "passed": true,
+        "seen": 8,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "205d IP"
+        ]
+      },
+      "E": {
+        "initial": "14059524",
+        "followup": "14085610",
+        "date": "2025-05-09",
+        "passed": true,
+        "seen": 29,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "374d CF",
+          "294d CF",
+          "197d CF",
+          "157d CP"
+        ]
+      },
+      "F": {
+        "initial": "14061979",
+        "followup": "14093012",
+        "date": "2025-05-20",
+        "passed": false,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "G": {
+        "initial": "14067536",
+        "followup": "14087159",
+        "date": "2025-05-08",
+        "passed": false,
+        "seen": 20,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            4,
+            6
+          ],
+          "Compliance": [
+            2,
+            4
+          ]
+        },
+        "recent": [
+          "349d CF",
+          "262d IF",
+          "174d CP",
+          "85d IP"
+        ]
+      },
+      "H": {
+        "initial": "14063243",
+        "followup": "14083490",
+        "date": "2025-05-07",
+        "passed": false,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            6,
+            6
+          ]
+        },
+        "recent": [
+          "357d CF",
+          "302d IF",
+          "217d CF",
+          "107d CF"
+        ]
+      }
+    }
+  },
+  "nyc-05-2": {
+    "asof": "2025-05-01",
+    "sites": {
+      "A": {
+        "initial": "14069668",
+        "followup": "14099100",
+        "date": "2025-06-04",
+        "passed": false,
+        "seen": 16,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "694d IP",
+          "511d IP",
+          "328d IP",
+          "147d IP"
+        ]
+      },
+      "B": {
+        "initial": "14067150",
+        "followup": "14095748",
+        "date": "2025-05-28",
+        "passed": false,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "C": {
+        "initial": "14072465",
+        "followup": "14092156",
+        "date": "2025-05-19",
+        "passed": false,
+        "seen": 10,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "217d IF",
+          "175d CP",
+          "92d IF",
+          "65d CF"
+        ]
+      },
+      "D": {
+        "initial": "14065584",
+        "followup": "14095142",
+        "date": "2025-05-27",
+        "passed": true,
+        "seen": 21,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "574d IP",
+          "393d IP",
+          "203d IF",
+          "167d CF"
+        ]
+      },
+      "E": {
+        "initial": "14073769",
+        "followup": "14104022",
+        "date": "2025-06-11",
+        "passed": false,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            1,
+            3
+          ]
+        },
+        "recent": [
+          "360d IF",
+          "293d CP",
+          "175d IF",
+          "125d CF"
+        ]
+      },
+      "F": {
+        "initial": "14064932",
+        "followup": "14094249",
+        "date": "2025-05-23",
+        "passed": true,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "391d IP",
+          "206d IF",
+          "167d CF",
+          "93d CF"
+        ]
+      },
+      "G": {
+        "initial": "14067699",
+        "followup": "14095960",
+        "date": "2025-05-28",
+        "passed": false,
+        "seen": 17,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            5
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "492d CP",
+          "377d IP",
+          "196d IP",
+          "17d IF"
+        ]
+      },
+      "H": {
+        "initial": "14061562",
+        "followup": "14098988",
+        "date": "2025-06-03",
+        "passed": false,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            5
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "246d CF",
+          "206d IP",
+          "146d CF",
+          "83d CF"
+        ]
+      }
+    }
+  },
+  "nyc-05-3": {
+    "asof": "2025-05-01",
+    "sites": {
+      "A": {
+        "initial": "14064948",
+        "followup": "14094243",
+        "date": "2025-05-23",
+        "passed": true,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "568d IP",
+          "391d IP",
+          "204d IF",
+          "157d CP"
+        ]
+      },
+      "B": {
+        "initial": "14066003",
+        "followup": "14092599",
+        "date": "2025-05-20",
+        "passed": true,
+        "seen": 21,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "218d IF",
+          "181d CF"
+        ]
+      },
+      "C": {
+        "initial": "14072852",
+        "followup": "14092589",
+        "date": "2025-05-20",
+        "passed": false,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "470d CF",
+          "379d IP",
+          "365d CF",
+          "185d IP"
+        ]
+      },
+      "D": {
+        "initial": "14075388",
+        "followup": "14093745",
+        "date": "2025-05-21",
+        "passed": false,
+        "seen": 7,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "E": {
+        "initial": "14063732",
+        "followup": "14094239",
+        "date": "2025-05-23",
+        "passed": true,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "395d IP",
+          "253d IF",
+          "226d CF",
+          "163d CP"
+        ]
+      },
+      "F": {
+        "initial": "14062607",
+        "followup": "14100898",
+        "date": "2025-06-04",
+        "passed": false,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            7
+          ],
+          "Compliance": [
+            1,
+            4
+          ]
+        },
+        "recent": [
+          "210d IF",
+          "164d CP",
+          "164d CP",
+          "24d IP"
+        ]
+      },
+      "G": {
+        "initial": "14071457",
+        "followup": "14091488",
+        "date": "2025-05-16",
+        "passed": false,
+        "seen": 13,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            6
+          ],
+          "Compliance": [
+            1,
+            3
+          ]
+        },
+        "recent": [
+          "280d IF",
+          "217d CF",
+          "136d IP",
+          "83d IP"
+        ]
+      },
+      "H": {
+        "initial": "14063993",
+        "followup": "14104624",
+        "date": "2025-06-12",
+        "passed": false,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "576d IP",
+          "394d IP",
+          "210d IP"
+        ]
+      }
+    }
+  },
+  "nyc-05-4": {
+    "asof": "2025-05-01",
+    "sites": {
+      "A": {
+        "initial": "14075348",
+        "followup": "14093751",
+        "date": "2025-05-21",
+        "passed": false,
+        "seen": 7,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "514d IF",
+          "478d CF",
+          "457d IF",
+          "433d CF"
+        ]
+      },
+      "B": {
+        "initial": "14074318",
+        "followup": "14093868",
+        "date": "2025-05-21",
+        "passed": false,
+        "seen": 8,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "562d IP",
+          "218d IP"
+        ]
+      },
+      "C": {
+        "initial": "14070826",
+        "followup": "14092412",
+        "date": "2025-05-19",
+        "passed": false,
+        "seen": 14,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            2,
+            4
+          ]
+        },
+        "recent": [
+          "379d IF",
+          "308d CP",
+          "196d IF",
+          "170d CF"
+        ]
+      },
+      "D": {
+        "initial": "14067654",
+        "followup": "14091979",
+        "date": "2025-05-19",
+        "passed": false,
+        "seen": 17,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "342d CF",
+          "196d IF",
+          "122d CF",
+          "28d CP"
+        ]
+      },
+      "E": {
+        "initial": "14073791",
+        "followup": "14098371",
+        "date": "2025-05-29",
+        "passed": false,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "358d CF",
+          "220d CF",
+          "191d IF",
+          "143d CF"
+        ]
+      },
+      "F": {
+        "initial": "14067206",
+        "followup": "14083683",
+        "date": "2025-05-07",
+        "passed": false,
+        "seen": 20,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "506d IP",
+          "191d IF",
+          "140d CF"
+        ]
+      },
+      "G": {
+        "initial": "14067711",
+        "followup": "14096114",
+        "date": "2025-05-28",
+        "passed": false,
+        "seen": 17,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "377d IF",
+          "335d CF",
+          "196d IF",
+          "141d CF"
+        ]
+      },
+      "H": {
+        "initial": "14073358",
+        "followup": "14097523",
+        "date": "2025-05-27",
+        "passed": false,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "83d IF",
+          "45d CF"
+        ]
+      }
+    }
+  },
+  "nyc-06-1": {
+    "asof": "2025-06-01",
+    "sites": {
+      "A": {
+        "initial": "14094326",
+        "followup": "14121022",
+        "date": "2025-07-09",
+        "passed": false,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            5
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "282d IF",
+          "258d CF",
+          "216d CF",
+          "144d IP"
+        ]
+      },
+      "B": {
+        "initial": "14084898",
+        "followup": "14099813",
+        "date": "2025-06-04",
+        "passed": true,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "471d IF",
+          "439d CP",
+          "422d IP"
+        ]
+      },
+      "C": {
+        "initial": "14088937",
+        "followup": "14103198",
+        "date": "2025-06-10",
+        "passed": true,
+        "seen": 18,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "440d IF",
+          "401d CP",
+          "261d IP",
+          "79d IP"
+        ]
+      },
+      "D": {
+        "initial": "14095326",
+        "followup": "14130203",
+        "date": "2025-07-22",
+        "passed": true,
+        "seen": 5,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "606d IP",
+          "251d IP"
+        ]
+      },
+      "E": {
+        "initial": "14084591",
+        "followup": "14107312",
+        "date": "2025-06-16",
+        "passed": true,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "516d CF",
+          "382d IF",
+          "345d CP",
+          "195d IP"
+        ]
+      },
+      "F": {
+        "initial": "14083220",
+        "followup": "14122899",
+        "date": "2025-07-09",
+        "passed": true,
+        "seen": 27,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "513d CF",
+          "368d IF",
+          "331d CP",
+          "186d IP"
+        ]
+      },
+      "G": {
+        "initial": "14092513",
+        "followup": "14115029",
+        "date": "2025-06-26",
+        "passed": false,
+        "seen": 16,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "391d IF",
+          "282d CF",
+          "201d IP",
+          "26d IP"
+        ]
+      },
+      "H": {
+        "initial": "14082169",
+        "followup": "14108902",
+        "date": "2025-06-16",
+        "passed": true,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "383d IF",
+          "250d CF",
+          "207d IF",
+          "160d CF"
+        ]
+      }
+    }
+  },
+  "nyc-06-2": {
+    "asof": "2025-06-01",
+    "sites": {
+      "A": {
+        "initial": "14089619",
+        "followup": "14116013",
+        "date": "2025-07-01",
+        "passed": true,
+        "seen": 17,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "465d IF",
+          "431d CF",
+          "123d IF",
+          "86d CP"
+        ]
+      },
+      "B": {
+        "initial": "14085062",
+        "followup": "14110881",
+        "date": "2025-06-23",
+        "passed": false,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "565d IP",
+          "390d IP",
+          "200d IF",
+          "142d CF"
+        ]
+      },
+      "C": {
+        "initial": "14085611",
+        "followup": "14113154",
+        "date": "2025-06-25",
+        "passed": false,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            1,
+            4
+          ]
+        },
+        "recent": [
+          "326d CP",
+          "199d IF",
+          "139d CF",
+          "60d CP"
+        ]
+      },
+      "D": {
+        "initial": "14087055",
+        "followup": "14108507",
+        "date": "2025-06-17",
+        "passed": true,
+        "seen": 20,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "684d IP",
+          "506d IP",
+          "325d IP",
+          "138d IP"
+        ]
+      },
+      "E": {
+        "initial": "14095380",
+        "followup": "14117567",
+        "date": "2025-07-02",
+        "passed": false,
+        "seen": 5,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "124d IF",
+          "79d CF",
+          "40d IP",
+          "18d IP"
+        ]
+      },
+      "F": {
+        "initial": "14086986",
+        "followup": "14126411",
+        "date": "2025-07-16",
+        "passed": false,
+        "seen": 20,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "340d IF",
+          "258d CF",
+          "206d IF",
+          "191d CP"
+        ]
+      },
+      "G": {
+        "initial": "14084903",
+        "followup": "14099818",
+        "date": "2025-06-04",
+        "passed": true,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "H": {
+        "initial": "14095961",
+        "followup": "14115027",
+        "date": "2025-06-25",
+        "passed": true,
+        "seen": 4,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "681d IP",
+          "500d IP",
+          "319d IP",
+          "136d IP"
+        ]
+      }
+    }
+  },
+  "nyc-06-3": {
+    "asof": "2025-06-01",
+    "sites": {
+      "A": {
+        "initial": "14090422",
+        "followup": "14119761",
+        "date": "2025-07-07",
+        "passed": false,
+        "seen": 16,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "565d IP",
+          "375d IP",
+          "187d IP"
+        ]
+      },
+      "B": {
+        "initial": "14087817",
+        "followup": "14100761",
+        "date": "2025-06-05",
+        "passed": false,
+        "seen": 19,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "321d CF",
+          "96d IF",
+          "76d CF",
+          "53d IF"
+        ]
+      },
+      "C": {
+        "initial": "14082923",
+        "followup": "14110875",
+        "date": "2025-06-23",
+        "passed": true,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            6
+          ],
+          "Compliance": [
+            0,
+            2
+          ]
+        },
+        "recent": [
+          "339d IF",
+          "216d CP",
+          "206d IF",
+          "139d CP"
+        ]
+      },
+      "D": {
+        "initial": "14088884",
+        "followup": "14124261",
+        "date": "2025-07-11",
+        "passed": false,
+        "seen": 18,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "391d CF",
+          "303d CF",
+          "241d CF",
+          "142d IP"
+        ]
+      },
+      "E": {
+        "initial": "14084897",
+        "followup": "14098864",
+        "date": "2025-06-03",
+        "passed": false,
+        "seen": 24,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "586d IP",
+          "243d IP"
+        ]
+      },
+      "F": {
+        "initial": "14083988",
+        "followup": "14111593",
+        "date": "2025-06-24",
+        "passed": true,
+        "seen": 25,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "570d IP",
+          "388d IP",
+          "205d IP"
+        ]
+      },
+      "G": {
+        "initial": "14087996",
+        "followup": "14111587",
+        "date": "2025-06-24",
+        "passed": true,
+        "seen": 19,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "566d IP",
+          "387d IP",
+          "200d IP"
+        ]
+      },
+      "H": {
+        "initial": "14085728",
+        "followup": "14100877",
+        "date": "2025-06-05",
+        "passed": true,
+        "seen": 23,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      }
+    }
+  },
+  "nyc-06-4": {
+    "asof": "2025-06-01",
+    "sites": {
+      "A": {
+        "initial": "14082931",
+        "followup": "14110877",
+        "date": "2025-06-23",
+        "passed": true,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "452d CF",
+          "397d CF",
+          "206d IF",
+          "156d CF"
+        ]
+      },
+      "B": {
+        "initial": "14084899",
+        "followup": "14099815",
+        "date": "2025-06-04",
+        "passed": true,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "C": {
+        "initial": "14092822",
+        "followup": "14108549",
+        "date": "2025-06-17",
+        "passed": false,
+        "seen": 12,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "654d IP",
+          "608d IF",
+          "577d CF",
+          "297d IP"
+        ]
+      },
+      "D": {
+        "initial": "14092161",
+        "followup": "14109703",
+        "date": "2025-06-18",
+        "passed": false,
+        "seen": 13,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "471d IP",
+          "353d IP",
+          "348d IP",
+          "223d IP"
+        ]
+      },
+      "E": {
+        "initial": "14085502",
+        "followup": "14103900",
+        "date": "2025-06-10",
+        "passed": false,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "563d IP",
+          "380d IF",
+          "341d CF",
+          "195d IP"
+        ]
+      },
+      "F": {
+        "initial": "14095358",
+        "followup": "14117496",
+        "date": "2025-07-02",
+        "passed": false,
+        "seen": 5,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "135d IF",
+          "103d CF"
+        ]
+      },
+      "G": {
+        "initial": "14086566",
+        "followup": "14098067",
+        "date": "2025-06-02",
+        "passed": false,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "639d IP",
+          "304d IP"
+        ]
+      },
+      "H": {
+        "initial": "14083686",
+        "followup": "14127457",
+        "date": "2025-07-17",
+        "passed": false,
+        "seen": 25,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "411d IP",
+          "237d IP",
+          "191d IF",
+          "167d CP"
+        ]
+      }
+    }
+  },
+  "nyc-07-1": {
+    "asof": "2025-07-01",
+    "sites": {
+      "A": {
+        "initial": "14100513",
+        "followup": "14121462",
+        "date": "2025-07-09",
+        "passed": true,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "560d IP",
+          "249d IP"
+        ]
+      },
+      "B": {
+        "initial": "14099588",
+        "followup": "14125301",
+        "date": "2025-07-15",
+        "passed": true,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "573d IP",
+          "389d IP",
+          "210d IP"
+        ]
+      },
+      "C": {
+        "initial": "14109349",
+        "followup": "14135908",
+        "date": "2025-07-30",
+        "passed": true,
+        "seen": 13,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "712d IF",
+          "672d CP",
+          "490d IF",
+          "459d CF"
+        ]
+      },
+      "D": {
+        "initial": "14111965",
+        "followup": "14138235",
+        "date": "2025-08-04",
+        "passed": true,
+        "seen": 7,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "469d CF",
+          "397d CP",
+          "351d IF",
+          "321d CF"
+        ]
+      },
+      "E": {
+        "initial": "14104182",
+        "followup": "14119870",
+        "date": "2025-07-08",
+        "passed": true,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "560d IP",
+          "383d IP",
+          "200d IP"
+        ]
+      },
+      "F": {
+        "initial": "14113737",
+        "followup": "14136465",
+        "date": "2025-07-31",
+        "passed": false,
+        "seen": 5,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "337d IF",
+          "300d CF"
+        ]
+      },
+      "G": {
+        "initial": "14108930",
+        "followup": "14126155",
+        "date": "2025-07-16",
+        "passed": false,
+        "seen": 14,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "517d CF",
+          "382d IF",
+          "309d CF",
+          "195d CP"
+        ]
+      },
+      "H": {
+        "initial": "14107783",
+        "followup": "14128950",
+        "date": "2025-07-18",
+        "passed": false,
+        "seen": 15,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            5,
+            11
+          ],
+          "Compliance": [
+            3,
+            5
+          ]
+        },
+        "recent": [
+          "384d IF",
+          "319d CP",
+          "200d IF",
+          "124d CF"
+        ]
+      }
+    }
+  },
+  "nyc-07-2": {
+    "asof": "2025-07-01",
+    "sites": {
+      "A": {
+        "initial": "14100505",
+        "followup": "14127460",
+        "date": "2025-07-17",
+        "passed": true,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "524d CF",
+          "468d IF",
+          "428d CF",
+          "252d IP"
+        ]
+      },
+      "B": {
+        "initial": "14108484",
+        "followup": "14127583",
+        "date": "2025-07-17",
+        "passed": false,
+        "seen": 14,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "418d IF",
+          "390d CF",
+          "286d IF",
+          "249d CF"
+        ]
+      },
+      "C": {
+        "initial": "14103863",
+        "followup": "14154531",
+        "date": "2025-08-27",
+        "passed": true,
+        "seen": 21,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "573d IF",
+          "522d CF",
+          "389d IP",
+          "209d IP"
+        ]
+      },
+      "D": {
+        "initial": "14109775",
+        "followup": "14140630",
+        "date": "2025-08-06",
+        "passed": false,
+        "seen": 13,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "656d CP",
+          "491d IP",
+          "315d IP",
+          "130d IP"
+        ]
+      },
+      "E": {
+        "initial": "14103659",
+        "followup": "14125260",
+        "date": "2025-07-14",
+        "passed": false,
+        "seen": 21,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "348d CF",
+          "285d IF",
+          "259d CF",
+          "92d IP"
+        ]
+      },
+      "F": {
+        "initial": "14103660",
+        "followup": "14128256",
+        "date": "2025-07-18",
+        "passed": false,
+        "seen": 21,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            5
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "158d IF",
+          "132d CF",
+          "91d IF",
+          "67d CF"
+        ]
+      },
+      "G": {
+        "initial": "14104924",
+        "followup": "14120886",
+        "date": "2025-07-08",
+        "passed": false,
+        "seen": 19,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            4,
+            4
+          ],
+          "Compliance": [
+            6,
+            6
+          ]
+        },
+        "recent": [
+          "265d IF",
+          "235d CF",
+          "88d IF",
+          "61d CF"
+        ]
+      },
+      "H": {
+        "initial": "14099093",
+        "followup": "14126087",
+        "date": "2025-07-16",
+        "passed": false,
+        "seen": 28,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            5,
+            5
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "330d IF",
+          "144d IF",
+          "95d CF",
+          "11d IF"
+        ]
+      }
+    }
+  },
+  "nyc-07-3": {
+    "asof": "2025-07-01",
+    "sites": {
+      "A": {
+        "initial": "14109693",
+        "followup": "14151106",
+        "date": "2025-08-20",
+        "passed": false,
+        "seen": 18,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "484d CP",
+          "326d IF",
+          "253d CF",
+          "137d CF"
+        ]
+      },
+      "B": {
+        "initial": "14104171",
+        "followup": "14120045",
+        "date": "2025-07-08",
+        "passed": false,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "565d IP",
+          "382d IF",
+          "322d CF",
+          "167d CF"
+        ]
+      },
+      "C": {
+        "initial": "14108575",
+        "followup": "14137061",
+        "date": "2025-08-01",
+        "passed": true,
+        "seen": 14,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "321d IF",
+          "292d CP",
+          "68d IP"
+        ]
+      },
+      "D": {
+        "initial": "14101714",
+        "followup": "14137994",
+        "date": "2025-08-01",
+        "passed": true,
+        "seen": 25,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "531d IP",
+          "356d IF",
+          "314d CF",
+          "166d IP"
+        ]
+      },
+      "E": {
+        "initial": "14108505",
+        "followup": "14126090",
+        "date": "2025-07-16",
+        "passed": false,
+        "seen": 14,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            1,
+            3
+          ]
+        },
+        "recent": [
+          "316d CP",
+          "202d IF",
+          "172d CP",
+          "14d IP"
+        ]
+      },
+      "F": {
+        "initial": "14108932",
+        "followup": "14126314",
+        "date": "2025-07-16",
+        "passed": false,
+        "seen": 14,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "571d IP",
+          "382d IF",
+          "315d CF",
+          "195d CF"
+        ]
+      },
+      "G": {
+        "initial": "14110833",
+        "followup": "14144990",
+        "date": "2025-08-08",
+        "passed": false,
+        "seen": 11,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            5
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "342d CF",
+          "207d IF",
+          "194d IF",
+          "144d CF"
+        ]
+      },
+      "H": {
+        "initial": "14103067",
+        "followup": "14123537",
+        "date": "2025-07-11",
+        "passed": true,
+        "seen": 21,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "355d CF",
+          "337d CF",
+          "298d CF",
+          "175d IP"
+        ]
+      }
+    }
+  },
+  "nyc-07-4": {
+    "asof": "2025-07-01",
+    "sites": {
+      "A": {
+        "initial": "14098785",
+        "followup": "14121471",
+        "date": "2025-07-09",
+        "passed": false,
+        "seen": 28,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "684d IF",
+          "558d CP",
+          "245d IF",
+          "138d CF"
+        ]
+      },
+      "B": {
+        "initial": "14100506",
+        "followup": "14127461",
+        "date": "2025-07-17",
+        "passed": false,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "565d IF",
+          "524d CF",
+          "252d IF",
+          "204d CF"
+        ]
+      },
+      "C": {
+        "initial": "14102560",
+        "followup": "14126942",
+        "date": "2025-07-16",
+        "passed": false,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            5,
+            5
+          ],
+          "Compliance": [
+            5,
+            6
+          ]
+        },
+        "recent": [
+          "314d CF",
+          "278d CF",
+          "158d IF",
+          "106d CP"
+        ]
+      },
+      "D": {
+        "initial": "14101923",
+        "followup": "14133841",
+        "date": "2025-07-24",
+        "passed": false,
+        "seen": 25,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "389d IF",
+          "306d CF",
+          "207d IF",
+          "155d CF"
+        ]
+      },
+      "E": {
+        "initial": "14098866",
+        "followup": "14135071",
+        "date": "2025-07-29",
+        "passed": true,
+        "seen": 28,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "575d IP",
+          "390d IP",
+          "209d IP"
+        ]
+      },
+      "F": {
+        "initial": "14098638",
+        "followup": "14134287",
+        "date": "2025-07-28",
+        "passed": false,
+        "seen": 28,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "628d IP",
+          "277d IP"
+        ]
+      },
+      "G": {
+        "initial": "14098626",
+        "followup": "14131660",
+        "date": "2025-07-23",
+        "passed": true,
+        "seen": 28,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "627d IP",
+          "279d IP",
+          "147d IF",
+          "118d CF"
+        ]
+      },
+      "H": {
+        "initial": "14101539",
+        "followup": "14128212",
+        "date": "2025-07-18",
+        "passed": false,
+        "seen": 25,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "711d CP",
+          "572d IP",
+          "385d IP",
+          "207d IP"
+        ]
+      }
+    }
+  },
+  "nyc-08-1": {
+    "asof": "2025-08-01",
+    "sites": {
+      "A": {
+        "initial": "14122592",
+        "followup": "14152637",
+        "date": "2025-08-22",
+        "passed": true,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "567d IP",
+          "378d IP",
+          "198d IP"
+        ]
+      },
+      "B": {
+        "initial": "14118671",
+        "followup": "14170478",
+        "date": "2025-09-23",
+        "passed": false,
+        "seen": 29,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            5,
+            6
+          ]
+        },
+        "recent": [
+          "336d CF",
+          "199d CF",
+          "113d CF",
+          "35d CF"
+        ]
+      },
+      "C": {
+        "initial": "14126421",
+        "followup": "14151338",
+        "date": "2025-08-21",
+        "passed": true,
+        "seen": 16,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            4,
+            6
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "283d IF",
+          "256d CF",
+          "98d IF",
+          "73d CF"
+        ]
+      },
+      "D": {
+        "initial": "14125901",
+        "followup": "14153156",
+        "date": "2025-08-25",
+        "passed": true,
+        "seen": 17,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "693d IP",
+          "336d IP"
+        ]
+      },
+      "E": {
+        "initial": "14130941",
+        "followup": "14170384",
+        "date": "2025-09-23",
+        "passed": false,
+        "seen": 10,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            7,
+            7
+          ]
+        },
+        "recent": [
+          "261d CF",
+          "196d CF",
+          "130d CF",
+          "18d CF"
+        ]
+      },
+      "F": {
+        "initial": "14124072",
+        "followup": "14154707",
+        "date": "2025-08-25",
+        "passed": false,
+        "seen": 21,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "557d IP",
+          "385d IF",
+          "302d CF",
+          "199d CP"
+        ]
+      },
+      "G": {
+        "initial": "14125184",
+        "followup": "14153669",
+        "date": "2025-08-26",
+        "passed": false,
+        "seen": 18,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "338d CP",
+          "200d IF",
+          "158d CF",
+          "116d CF"
+        ]
+      },
+      "H": {
+        "initial": "14129689",
+        "followup": "14149756",
+        "date": "2025-08-18",
+        "passed": true,
+        "seen": 11,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      }
+    }
+  },
+  "nyc-08-2": {
+    "asof": "2025-08-01",
+    "sites": {
+      "A": {
+        "initial": "14121364",
+        "followup": "14149289",
+        "date": "2025-08-18",
+        "passed": false,
+        "seen": 23,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "373d IP"
+        ]
+      },
+      "B": {
+        "initial": "14123523",
+        "followup": "14152280",
+        "date": "2025-08-22",
+        "passed": false,
+        "seen": 21,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "542d IF",
+          "512d CF",
+          "400d CF",
+          "261d IP"
+        ]
+      },
+      "C": {
+        "initial": "14136079",
+        "followup": "14156577",
+        "date": "2025-08-27",
+        "passed": false,
+        "seen": 2,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            0
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": []
+      },
+      "D": {
+        "initial": "14118263",
+        "followup": "14139075",
+        "date": "2025-08-05",
+        "passed": false,
+        "seen": 29,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "702d IP",
+          "367d IF",
+          "338d CF"
+        ]
+      },
+      "E": {
+        "initial": "14130375",
+        "followup": "14154919",
+        "date": "2025-08-28",
+        "passed": true,
+        "seen": 10,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "553d IP",
+          "375d IP",
+          "191d IP"
+        ]
+      },
+      "F": {
+        "initial": "14130992",
+        "followup": "14150265",
+        "date": "2025-08-19",
+        "passed": false,
+        "seen": 10,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "640d CP",
+          "554d IP",
+          "373d IP",
+          "190d IP"
+        ]
+      },
+      "G": {
+        "initial": "14122697",
+        "followup": "14149754",
+        "date": "2025-08-18",
+        "passed": false,
+        "seen": 22,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "186d IF",
+          "154d CP"
+        ]
+      },
+      "H": {
+        "initial": "14122687",
+        "followup": "14152271",
+        "date": "2025-08-22",
+        "passed": false,
+        "seen": 22,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "210d IF",
+          "185d CF",
+          "85d IF",
+          "56d CF"
+        ]
+      }
+    }
+  },
+  "nyc-08-3": {
+    "asof": "2025-08-01",
+    "sites": {
+      "A": {
+        "initial": "14128239",
+        "followup": "14153107",
+        "date": "2025-08-25",
+        "passed": false,
+        "seen": 14,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "297d IF",
+          "268d CP",
+          "94d IF",
+          "53d CF"
+        ]
+      },
+      "B": {
+        "initial": "14118715",
+        "followup": "14162240",
+        "date": "2025-09-09",
+        "passed": false,
+        "seen": 29,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            6,
+            6
+          ]
+        },
+        "recent": [
+          "374d CF",
+          "339d IF",
+          "227d CF",
+          "87d CF"
+        ]
+      },
+      "C": {
+        "initial": "14129286",
+        "followup": "14162230",
+        "date": "2025-09-08",
+        "passed": false,
+        "seen": 11,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "554d IP",
+          "374d IP",
+          "191d IP"
+        ]
+      },
+      "D": {
+        "initial": "14117514",
+        "followup": "14154075",
+        "date": "2025-08-27",
+        "passed": true,
+        "seen": 30,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "392d IF",
+          "311d CF",
+          "256d CF",
+          "206d IP"
+        ]
+      },
+      "E": {
+        "initial": "14127949",
+        "followup": "14154005",
+        "date": "2025-08-26",
+        "passed": false,
+        "seen": 14,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            1,
+            3
+          ]
+        },
+        "recent": [
+          "381d IP",
+          "217d IF",
+          "179d CF",
+          "109d IP"
+        ]
+      },
+      "F": {
+        "initial": "14127654",
+        "followup": "14165444",
+        "date": "2025-09-15",
+        "passed": true,
+        "seen": 15,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "491d IP",
+          "184d IF",
+          "140d CP"
+        ]
+      },
+      "G": {
+        "initial": "14126698",
+        "followup": "14158771",
+        "date": "2025-09-04",
+        "passed": false,
+        "seen": 16,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "569d IP",
+          "385d IP",
+          "196d IP"
+        ]
+      },
+      "H": {
+        "initial": "14121901",
+        "followup": "14137482",
+        "date": "2025-08-01",
+        "passed": true,
+        "seen": 23,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "547d CF",
+          "381d IF",
+          "267d CF",
+          "205d CF"
+        ]
+      }
+    }
+  },
+  "nyc-08-4": {
+    "asof": "2025-08-01",
+    "sites": {
+      "A": {
+        "initial": "14131674",
+        "followup": "14167111",
+        "date": "2025-09-17",
+        "passed": false,
+        "seen": 9,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            6,
+            7
+          ],
+          "Compliance": [
+            3,
+            6
+          ]
+        },
+        "recent": [
+          "297d CF",
+          "262d IF",
+          "239d CF",
+          "63d IP"
+        ]
+      },
+      "B": {
+        "initial": "14119712",
+        "followup": "14154862",
+        "date": "2025-08-27",
+        "passed": false,
+        "seen": 25,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            7,
+            7
+          ]
+        },
+        "recent": [
+          "387d IF",
+          "331d CF",
+          "196d CF",
+          "51d CF"
+        ]
+      },
+      "C": {
+        "initial": "14122600",
+        "followup": "14152639",
+        "date": "2025-08-22",
+        "passed": false,
+        "seen": 22,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            4,
+            4
+          ]
+        },
+        "recent": [
+          "378d IF",
+          "322d CF",
+          "198d IF",
+          "162d CF"
+        ]
+      },
+      "D": {
+        "initial": "14117636",
+        "followup": "14137692",
+        "date": "2025-08-01",
+        "passed": true,
+        "seen": 30,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            5,
+            6
+          ]
+        },
+        "recent": [
+          "318d CF",
+          "241d CF",
+          "197d CF",
+          "79d CP"
+        ]
+      },
+      "E": {
+        "initial": "14119498",
+        "followup": "14152214",
+        "date": "2025-08-22",
+        "passed": false,
+        "seen": 25,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "571d IP",
+          "387d IP",
+          "200d IF",
+          "137d CF"
+        ]
+      },
+      "F": {
+        "initial": "14118304",
+        "followup": "14138009",
+        "date": "2025-08-01",
+        "passed": false,
+        "seen": 29,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "569d IP",
+          "385d IP",
+          "203d IP"
+        ]
+      },
+      "G": {
+        "initial": "14117513",
+        "followup": "14137701",
+        "date": "2025-08-01",
+        "passed": true,
+        "seen": 30,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "574d IP",
+          "392d IP",
+          "205d IP"
+        ]
+      },
+      "H": {
+        "initial": "14125237",
+        "followup": "14150272",
+        "date": "2025-08-19",
+        "passed": false,
+        "seen": 21,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            0,
+            2
+          ]
+        },
+        "recent": [
+          "437d IP",
+          "249d IF",
+          "204d CP",
+          "73d IP"
+        ]
+      }
+    }
+  },
+  "nyc-09-1": {
+    "asof": "2025-09-01",
+    "sites": {
+      "A": {
+        "initial": "14142323",
+        "followup": "14189798",
+        "date": "2025-10-30",
+        "passed": false,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "545d IP",
+          "333d IP"
+        ]
+      },
+      "B": {
+        "initial": "14141614",
+        "followup": "14157481",
+        "date": "2025-09-03",
+        "passed": true,
+        "seen": 25,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "600d CF",
+          "573d IP",
+          "392d IP",
+          "207d IP"
+        ]
+      },
+      "C": {
+        "initial": "14144708",
+        "followup": "14169551",
+        "date": "2025-09-22",
+        "passed": true,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            1,
+            3
+          ]
+        },
+        "recent": [
+          "388d IF",
+          "304d CP",
+          "201d IF",
+          "164d CF"
+        ]
+      },
+      "D": {
+        "initial": "14154180",
+        "followup": "14186145",
+        "date": "2025-10-23",
+        "passed": true,
+        "seen": 5,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "724d IP",
+          "511d IP"
+        ]
+      },
+      "E": {
+        "initial": "14146582",
+        "followup": "14167568",
+        "date": "2025-09-18",
+        "passed": false,
+        "seen": 19,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            3
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "384d IF",
+          "333d CF",
+          "200d IF",
+          "151d CF"
+        ]
+      },
+      "F": {
+        "initial": "14140151",
+        "followup": "14186545",
+        "date": "2025-10-24",
+        "passed": true,
+        "seen": 26,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "550d IP"
+        ]
+      },
+      "G": {
+        "initial": "14141551",
+        "followup": "14176737",
+        "date": "2025-10-03",
+        "passed": false,
+        "seen": 25,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "326d IP"
+        ]
+      },
+      "H": {
+        "initial": "14147568",
+        "followup": "14167169",
+        "date": "2025-09-17",
+        "passed": false,
+        "seen": 18,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "517d IP",
+          "5d IP"
+        ]
+      }
+    }
+  },
+  "nyc-09-2": {
+    "asof": "2025-09-01",
+    "sites": {
+      "A": {
+        "initial": "14140470",
+        "followup": "14156585",
+        "date": "2025-09-02",
+        "passed": true,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "573d IP",
+          "391d IP",
+          "206d IP"
+        ]
+      },
+      "B": {
+        "initial": "14142943",
+        "followup": "14190467",
+        "date": "2025-10-30",
+        "passed": true,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "564d IP",
+          "382d IP",
+          "203d IP"
+        ]
+      },
+      "C": {
+        "initial": "14146562",
+        "followup": "14167823",
+        "date": "2025-09-18",
+        "passed": true,
+        "seen": 19,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "684d CF",
+          "564d IP",
+          "384d IP",
+          "200d IP"
+        ]
+      },
+      "D": {
+        "initial": "14143653",
+        "followup": "14162324",
+        "date": "2025-09-10",
+        "passed": false,
+        "seen": 21,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "574d IP",
+          "389d IP",
+          "374d IP",
+          "207d IP"
+        ]
+      },
+      "E": {
+        "initial": "14142624",
+        "followup": "14161400",
+        "date": "2025-09-09",
+        "passed": true,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "571d IP",
+          "391d IP",
+          "206d IP"
+        ]
+      },
+      "F": {
+        "initial": "14142552",
+        "followup": "14159772",
+        "date": "2025-09-05",
+        "passed": false,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "615d IF",
+          "579d CF",
+          "395d IP",
+          "208d IP"
+        ]
+      },
+      "G": {
+        "initial": "14140173",
+        "followup": "14188647",
+        "date": "2025-10-29",
+        "passed": true,
+        "seen": 26,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "546d IP"
+        ]
+      },
+      "H": {
+        "initial": "14143897",
+        "followup": "14164613",
+        "date": "2025-09-12",
+        "passed": false,
+        "seen": 21,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            4,
+            5
+          ]
+        },
+        "recent": [
+          "384d IP",
+          "342d CF",
+          "273d CP",
+          "201d IP"
+        ]
+      }
+    }
+  },
+  "nyc-09-3": {
+    "asof": "2025-09-01",
+    "sites": {
+      "A": {
+        "initial": "14142546",
+        "followup": "14161315",
+        "date": "2025-09-08",
+        "passed": true,
+        "seen": 24,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "572d IP",
+          "385d IP",
+          "206d IP"
+        ]
+      },
+      "B": {
+        "initial": "14154568",
+        "followup": "14174028",
+        "date": "2025-09-30",
+        "passed": false,
+        "seen": 5,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            1,
+            3
+          ]
+        },
+        "recent": [
+          "171d CP",
+          "153d IP",
+          "132d IF",
+          "103d CP"
+        ]
+      },
+      "C": {
+        "initial": "14144725",
+        "followup": "14161023",
+        "date": "2025-09-08",
+        "passed": true,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "341d CF",
+          "273d CF",
+          "203d IF",
+          "164d CF"
+        ]
+      },
+      "D": {
+        "initial": "14138531",
+        "followup": "14165876",
+        "date": "2025-09-16",
+        "passed": true,
+        "seen": 28,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "403d IP"
+        ]
+      },
+      "E": {
+        "initial": "14142536",
+        "followup": "14161311",
+        "date": "2025-09-08",
+        "passed": true,
+        "seen": 24,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "572d IP",
+          "385d IF",
+          "353d CF",
+          "206d IP"
+        ]
+      },
+      "F": {
+        "initial": "14140653",
+        "followup": "14162189",
+        "date": "2025-09-09",
+        "passed": false,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            1,
+            4
+          ]
+        },
+        "recent": [
+          "543d CP",
+          "389d IF",
+          "343d CP",
+          "207d IP"
+        ]
+      },
+      "G": {
+        "initial": "14153789",
+        "followup": "14179880",
+        "date": "2025-10-08",
+        "passed": false,
+        "seen": 6,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            2,
+            4
+          ]
+        },
+        "recent": [
+          "375d CP",
+          "314d IF",
+          "278d CF",
+          "179d CF"
+        ]
+      },
+      "H": {
+        "initial": "14143618",
+        "followup": "14188383",
+        "date": "2025-10-28",
+        "passed": true,
+        "seen": 21,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "150d IP"
+        ]
+      }
+    }
+  },
+  "nyc-09-4": {
+    "asof": "2025-09-01",
+    "sites": {
+      "A": {
+        "initial": "14144911",
+        "followup": "14162937",
+        "date": "2025-09-10",
+        "passed": false,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "405d IF",
+          "388d IP",
+          "203d IF",
+          "168d CF"
+        ]
+      },
+      "B": {
+        "initial": "14141501",
+        "followup": "14158435",
+        "date": "2025-09-04",
+        "passed": true,
+        "seen": 25,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "572d IP",
+          "391d IP",
+          "206d IP"
+        ]
+      },
+      "C": {
+        "initial": "14154395",
+        "followup": "14188662",
+        "date": "2025-10-29",
+        "passed": true,
+        "seen": 5,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "577d IF",
+          "546d CF",
+          "403d IP"
+        ]
+      },
+      "D": {
+        "initial": "14142419",
+        "followup": "14159779",
+        "date": "2025-09-05",
+        "passed": true,
+        "seen": 24,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "572d IP",
+          "389d IP",
+          "206d IP"
+        ]
+      },
+      "E": {
+        "initial": "14140791",
+        "followup": "14189696",
+        "date": "2025-10-30",
+        "passed": true,
+        "seen": 25,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "696d IF",
+          "644d CP",
+          "458d IP"
+        ]
+      },
+      "F": {
+        "initial": "14141422",
+        "followup": "14158147",
+        "date": "2025-09-03",
+        "passed": true,
+        "seen": 25,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "136d IF",
+          "109d CP"
+        ]
+      },
+      "G": {
+        "initial": "14154462",
+        "followup": "14184635",
+        "date": "2025-10-21",
+        "passed": true,
+        "seen": 5,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "33d IF"
+        ]
+      },
+      "H": {
+        "initial": "14138475",
+        "followup": "14165894",
+        "date": "2025-09-16",
+        "passed": true,
+        "seen": 28,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            0,
+            3
+          ]
+        },
+        "recent": [
+          "440d IF",
+          "410d CP",
+          "404d IF",
+          "369d CP"
+        ]
+      }
+    }
+  },
+  "nyc-10-1": {
+    "asof": "2025-10-01",
+    "sites": {
+      "A": {
+        "initial": "14167656",
+        "followup": "14195160",
+        "date": "2025-11-12",
+        "passed": false,
+        "seen": 13,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "377d IF",
+          "331d CF",
+          "208d CF",
+          "26d CF"
+        ]
+      },
+      "B": {
+        "initial": "14167839",
+        "followup": "14189259",
+        "date": "2025-10-29",
+        "passed": false,
+        "seen": 13,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            7
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "377d IP",
+          "201d IP",
+          "201d IP",
+          "13d IP"
+        ]
+      },
+      "C": {
+        "initial": "14159043",
+        "followup": "14179174",
+        "date": "2025-10-08",
+        "passed": false,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "387d IF",
+          "357d CF",
+          "209d IP",
+          "90d CP"
+        ]
+      },
+      "D": {
+        "initial": "14169461",
+        "followup": "14185243",
+        "date": "2025-10-22",
+        "passed": true,
+        "seen": 9,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "726d IP",
+          "544d IP",
+          "362d IP",
+          "175d IP"
+        ]
+      },
+      "E": {
+        "initial": "14165689",
+        "followup": "14191258",
+        "date": "2025-11-03",
+        "passed": false,
+        "seen": 15,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "386d IP",
+          "306d CP",
+          "197d IF",
+          "162d CF"
+        ]
+      },
+      "F": {
+        "initial": "14163742",
+        "followup": "14191480",
+        "date": "2025-11-05",
+        "passed": false,
+        "seen": 20,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "526d CF",
+          "385d IP",
+          "205d IF",
+          "146d CF"
+        ]
+      },
+      "G": {
+        "initial": "14160950",
+        "followup": "14183467",
+        "date": "2025-10-17",
+        "passed": false,
+        "seen": 23,
+        "label": "Failed for Rat Act",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "482d IF",
+          "427d CF",
+          "289d CF",
+          "118d IP"
+        ]
+      },
+      "H": {
+        "initial": "14163527",
+        "followup": "14191790",
+        "date": "2025-11-05",
+        "passed": true,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "194d IP"
+        ]
+      }
+    }
+  },
+  "nyc-10-2": {
+    "asof": "2025-10-01",
+    "sites": {
+      "A": {
+        "initial": "14171113",
+        "followup": "14187215",
+        "date": "2025-10-24",
+        "passed": false,
+        "seen": 7,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            4,
+            4
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "376d IF",
+          "348d CF",
+          "194d IF",
+          "159d CF"
+        ]
+      },
+      "B": {
+        "initial": "14169305",
+        "followup": "14184954",
+        "date": "2025-10-21",
+        "passed": false,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "558d IP",
+          "373d IP",
+          "190d IP"
+        ]
+      },
+      "C": {
+        "initial": "14158939",
+        "followup": "14193418",
+        "date": "2025-11-03",
+        "passed": false,
+        "seen": 27,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            3
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "572d IP",
+          "391d IP",
+          "204d IF",
+          "180d CF"
+        ]
+      },
+      "D": {
+        "initial": "14158207",
+        "followup": "14180858",
+        "date": "2025-10-09",
+        "passed": false,
+        "seen": 28,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "216d IP",
+          "126d IP"
+        ]
+      },
+      "E": {
+        "initial": "14172356",
+        "followup": "14190371",
+        "date": "2025-10-31",
+        "passed": true,
+        "seen": 5,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "547d IP",
+          "363d IP",
+          "176d IF",
+          "111d CF"
+        ]
+      },
+      "F": {
+        "initial": "14163512",
+        "followup": "14191153",
+        "date": "2025-11-03",
+        "passed": false,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            3,
+            4
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "338d CF",
+          "209d IP",
+          "162d IF",
+          "124d CF"
+        ]
+      },
+      "G": {
+        "initial": "14164833",
+        "followup": "14186449",
+        "date": "2025-10-24",
+        "passed": false,
+        "seen": 16,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "559d IP",
+          "383d IF",
+          "331d CF",
+          "201d IP"
+        ]
+      },
+      "H": {
+        "initial": "14169469",
+        "followup": "14189735",
+        "date": "2025-10-29",
+        "passed": false,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "629d IP",
+          "446d IP",
+          "261d IP",
+          "79d IP"
+        ]
+      }
+    }
+  },
+  "nyc-10-3": {
+    "asof": "2025-10-01",
+    "sites": {
+      "A": {
+        "initial": "14168397",
+        "followup": "14184936",
+        "date": "2025-10-16",
+        "passed": false,
+        "seen": 12,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            3,
+            4
+          ]
+        },
+        "recent": [
+          "485d CF",
+          "377d IF",
+          "309d CF",
+          "204d CF"
+        ]
+      },
+      "B": {
+        "initial": "14166968",
+        "followup": "14199167",
+        "date": "2025-11-20",
+        "passed": false,
+        "seen": 14,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "692d CP",
+          "407d IP",
+          "152d IP"
+        ]
+      },
+      "C": {
+        "initial": "14158499",
+        "followup": "14175871",
+        "date": "2025-10-02",
+        "passed": false,
+        "seen": 27,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            1,
+            1
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "720d CF",
+          "428d IF",
+          "406d CF"
+        ]
+      },
+      "D": {
+        "initial": "14165208",
+        "followup": "14191082",
+        "date": "2025-11-03",
+        "passed": false,
+        "seen": 16,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "720d IP",
+          "370d IP",
+          "121d IP"
+        ]
+      },
+      "E": {
+        "initial": "14164786",
+        "followup": "14185598",
+        "date": "2025-10-21",
+        "passed": false,
+        "seen": 16,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            1,
+            2
+          ]
+        },
+        "recent": [
+          "560d IP",
+          "519d CP",
+          "383d IP",
+          "202d IP"
+        ]
+      },
+      "F": {
+        "initial": "14171858",
+        "followup": "14186343",
+        "date": "2025-10-23",
+        "passed": true,
+        "seen": 7,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            4
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "687d IP",
+          "497d IP",
+          "309d IP",
+          "138d IP"
+        ]
+      },
+      "G": {
+        "initial": "14158112",
+        "followup": "14190534",
+        "date": "2025-11-03",
+        "passed": true,
+        "seen": 28,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "426d IP"
+        ]
+      },
+      "H": {
+        "initial": "14159013",
+        "followup": "14176749",
+        "date": "2025-10-03",
+        "passed": true,
+        "seen": 27,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            2
+          ],
+          "Compliance": [
+            3,
+            3
+          ]
+        },
+        "recent": [
+          "617d CF",
+          "574d CF",
+          "386d IP",
+          "210d IP"
+        ]
+      }
+    }
+  },
+  "nyc-10-4": {
+    "asof": "2025-10-01",
+    "sites": {
+      "A": {
+        "initial": "14159908",
+        "followup": "14185695",
+        "date": "2025-10-22",
+        "passed": false,
+        "seen": 26,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            1
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "386d IP"
+        ]
+      },
+      "B": {
+        "initial": "14162682",
+        "followup": "14189596",
+        "date": "2025-10-30",
+        "passed": true,
+        "seen": 21,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            0,
+            7
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "386d IP",
+          "208d IP",
+          "208d IP",
+          "21d IP"
+        ]
+      },
+      "C": {
+        "initial": "14158340",
+        "followup": "14202341",
+        "date": "2025-11-26",
+        "passed": true,
+        "seen": 28,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            2
+          ],
+          "Compliance": [
+            2,
+            2
+          ]
+        },
+        "recent": [
+          "525d IF",
+          "504d CF",
+          "260d IF",
+          "233d CF"
+        ]
+      },
+      "D": {
+        "initial": "14157185",
+        "followup": "14190355",
+        "date": "2025-10-31",
+        "passed": false,
+        "seen": 29,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            4
+          ],
+          "Compliance": [
+            0,
+            1
+          ]
+        },
+        "recent": [
+          "390d IP",
+          "335d IF",
+          "266d CP",
+          "205d IP"
+        ]
+      },
+      "E": {
+        "initial": "14169288",
+        "followup": "14186341",
+        "date": "2025-10-23",
+        "passed": true,
+        "seen": 9,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            0,
+            3
+          ],
+          "Compliance": [
+            0,
+            0
+          ]
+        },
+        "recent": [
+          "558d IP",
+          "373d IP",
+          "190d IP"
+        ]
+      },
+      "F": {
+        "initial": "14157137",
+        "followup": "14198774",
+        "date": "2025-11-19",
+        "passed": false,
+        "seen": 29,
+        "label": "Failed for Other R",
+        "summary": {
+          "Initial": [
+            2,
+            3
+          ],
+          "Compliance": [
+            5,
+            5
+          ]
+        },
+        "recent": [
+          "392d IF",
+          "366d CF",
+          "274d CF",
+          "208d IP"
+        ]
+      },
+      "G": {
+        "initial": "14163732",
+        "followup": "14178626",
+        "date": "2025-10-07",
+        "passed": false,
+        "seen": 20,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            2,
+            4
+          ],
+          "Compliance": [
+            1,
+            1
+          ]
+        },
+        "recent": [
+          "589d CF",
+          "572d IP",
+          "385d IF",
+          "205d IP"
+        ]
+      },
+      "H": {
+        "initial": "14159265",
+        "followup": "14194408",
+        "date": "2025-11-05",
+        "passed": false,
+        "seen": 28,
+        "label": "Rat Activity",
+        "summary": {
+          "Initial": [
+            1,
+            2
+          ],
+          "Compliance": [
+            2,
+            3
+          ]
+        },
+        "recent": [
+          "567d IP",
+          "391d IF",
+          "335d CF",
+          "205d CF"
+        ]
+      }
+    }
+  }
+}

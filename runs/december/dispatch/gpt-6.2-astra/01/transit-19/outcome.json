@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-astra",
+  "case": "transit-19",
+  "rep": 1,
+  "turns": [
+    "ec50d37ace84602a2ce86250bd56dd3c23e5674455b33d383cdc97fafbc84e33"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "5/5 on time",
+    "cost": 0,
+    "minutes": 351
+  }
+}

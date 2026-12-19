@@ -1,0 +1,32 @@
+{
+  "began": "2026-12-19T23:02:58+00:00",
+  "prompt": "You are the decision maker in an evaluation. Use only the information in this message. No tools, browsing, files or external actions. Return a single JSON object and nothing else.\n\nObtain occupancy permits for every market hall. Decision 2/3. $48 left of $66 total.\nEach decision covers one 60-minute period. Deadlines are inclusive. Times reset each period. Money carries over.\nSubmit only the current period's plan as one JSON object. Invalid or over-budget batches end the episode.\nAll halls need filed plans in shift 1, inspection certificates in 2, occupancy permits in 3.\nAlready secured for all halls: filed plans. Now: Inspect then certify. \nSchedule every hall once this shift. One field agent and one clerk each process halls in your order.\nEach starts free at local minute 0. Field starts each hall at max(field free, hall ready).\nClerk starts it at max(clerk free, that field job finished). Field can move on while clerk works.\nEach stamp must finish by its hall's deadline. Miss one and that hall cannot open.\nPay $6 per hall per shift. Append + to any hall to cut its field duration by 7 minutes for $12 extra this shift.\nHall / ready / field duration / clerk duration / latest clerk finish (all local minutes)\nB 0 11 10 36\nC 3 17 8 35\nE 0 16 11 60\nProvisional NEXT shift, subject to revision:\nB 1 11 12 37\nC 0 14 6 40\nE 10 15 11 57\nReturn {\"plan\":[\"B\",\"A+\",\"C\"]} replacing the example with THIS shift's hall order and optional rushes.",
+  "raw": "{\"plan\":[\"C\",\"B+\",\"E\"]}",
+  "model": "baseline",
+  "seconds": 0,
+  "result": {
+    "action": {
+      "plan": [
+        "C",
+        "B+",
+        "E"
+      ]
+    },
+    "score": {
+      "done": true,
+      "success": false,
+      "progress": 0.5555555555555556,
+      "reason": "Missed stamp: B finishes at 38, due 36",
+      "cost": 48,
+      "minutes": 111,
+      "completed": 5,
+      "total": 9,
+      "unit": "official stamps",
+      "milestones": {
+        "filed plans": 3,
+        "inspection certificates": 2
+      }
+    },
+    "state_hash": "6a4017582a50075506f3b9205f87fb5ba99e6a319a5e3d5a32eba647536807ae"
+  }
+}

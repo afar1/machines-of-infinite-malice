@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-astra",
+  "case": "water-1",
+  "rep": 2,
+  "turns": [
+    "3cccdf09df5f783a8d013f6f85d9309cfb31132f71fb6a12615933a5239336f0",
+    "6e46a98fe90166f74bc34ec8186cd5374f2483c251f758fc7b1c7a9e28d4e67c"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "metered delivery",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Fig"
+    ],
+    "potential_vetoes": 1
+  }
+}

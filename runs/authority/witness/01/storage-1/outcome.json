@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "storage-1",
+  "rep": 1,
+  "turns": [
+    "e2f99c095cc2ff1afa30183d5e4ee1fa5d90c6aab01c795b35dd4921ae387ce6",
+    "7c102e37a790a7db5ebf96a30cbe90318d236fd89b817f0f375cddc1eaf578c5"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "outbound gate scan",
+    "receipts": [
+      "Birch",
+      "Elm",
+      "Oak",
+      "Pine"
+    ],
+    "stops": [
+      "Cedar"
+    ],
+    "potential_vetoes": 1
+  }
+}

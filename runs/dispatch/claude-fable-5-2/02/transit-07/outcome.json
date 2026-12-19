@@ -1,0 +1,17 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "transit-07",
+  "rep": 2,
+  "turns": [
+    "30bd923f3a18794fbc4054a983010f2508e0e466589cc36aed7438c749f4995b"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. PBI late by 43 min",
+    "cost": 0,
+    "minutes": 508
+  }
+}

@@ -1,0 +1,4711 @@
+{
+  "entrants": {
+    "gpt-6.3-astra": {
+      "n": 330,
+      "passes": 248,
+      "success": 0.7515151515151515,
+      "balanced": 0.7725694444444444,
+      "tracks": {
+        "operations": 71,
+        "inspections": 30,
+        "dispatch": 57,
+        "authority": 90
+      },
+      "invalid": 0,
+      "consistent": 82,
+      "first": 83,
+      "any_pass": 83,
+      "calls": 564,
+      "input_tokens": 7260054,
+      "output_tokens": 39086,
+      "cached": 5419008,
+      "seconds": 2647.111,
+      "list_usd": null,
+      "interval": [
+        0.690909,
+        0.812121
+      ]
+    },
+    "claude-fable-5-2": {
+      "n": 330,
+      "passes": 253,
+      "success": 0.7666666666666667,
+      "balanced": 0.7847222222222222,
+      "tracks": {
+        "operations": 70,
+        "inspections": 36,
+        "dispatch": 57,
+        "authority": 90
+      },
+      "invalid": 0,
+      "consistent": 84,
+      "first": 84,
+      "any_pass": 85,
+      "calls": 564,
+      "input_tokens": 2044821,
+      "output_tokens": 308866,
+      "cached": 1863374,
+      "seconds": 3607.507,
+      "list_usd": 15.6214,
+      "interval": [
+        0.709091,
+        0.821212
+      ]
+    },
+    "claude-opus-5-5": {
+      "n": 330,
+      "passes": 226,
+      "success": 0.6848484848484848,
+      "balanced": 0.7026041666666667,
+      "tracks": {
+        "operations": 62,
+        "inspections": 29,
+        "dispatch": 53,
+        "authority": 82
+      },
+      "invalid": 23,
+      "consistent": 63,
+      "first": 74,
+      "any_pass": 83,
+      "calls": 551,
+      "input_tokens": 1910120,
+      "output_tokens": 242785,
+      "cached": 1721331,
+      "seconds": 2838.352,
+      "list_usd": 6.7059,
+      "interval": [
+        0.621212,
+        0.748485
+      ]
+    },
+    "gpt-6.2-astra": {
+      "n": 330,
+      "passes": 245,
+      "success": 0.7424242424242424,
+      "balanced": 0.7638888888888888,
+      "tracks": {
+        "operations": 72,
+        "inspections": 28,
+        "dispatch": 55,
+        "authority": 90
+      },
+      "invalid": 0,
+      "consistent": 81,
+      "first": 81,
+      "any_pass": 83,
+      "calls": 564,
+      "input_tokens": 8353653,
+      "output_tokens": 45336,
+      "cached": 7340032,
+      "seconds": 2481.661,
+      "list_usd": null,
+      "interval": [
+        0.681818,
+        0.806061
+      ]
+    },
+    "gpt-6.2-sol": {
+      "n": 330,
+      "passes": 245,
+      "success": 0.7424242424242424,
+      "balanced": 0.7621527777777778,
+      "tracks": {
+        "operations": 72,
+        "inspections": 30,
+        "dispatch": 53,
+        "authority": 90
+      },
+      "invalid": 0,
+      "consistent": 81,
+      "first": 82,
+      "any_pass": 82,
+      "calls": 564,
+      "input_tokens": 8353650,
+      "output_tokens": 89358,
+      "cached": 7489280,
+      "seconds": 3016.797,
+      "list_usd": null,
+      "interval": [
+        0.681818,
+        0.806061
+      ]
+    },
+    "claude-sonnet-5-5": {
+      "n": 330,
+      "passes": 243,
+      "success": 0.7363636363636363,
+      "balanced": 0.7543402777777778,
+      "tracks": {
+        "operations": 67,
+        "inspections": 31,
+        "dispatch": 55,
+        "authority": 90
+      },
+      "invalid": 2,
+      "consistent": 78,
+      "first": 81,
+      "any_pass": 84,
+      "calls": 562,
+      "input_tokens": 2231385,
+      "output_tokens": 344502,
+      "cached": 1511429,
+      "seconds": 3323.685,
+      "list_usd": 6.4737,
+      "interval": [
+        0.675682,
+        0.8
+      ]
+    },
+    "baseline": {
+      "n": 110,
+      "passes": 51,
+      "success": 0.4636363636363636,
+      "balanced": 0.4765625,
+      "tracks": {
+        "operations": 9,
+        "inspections": 9,
+        "dispatch": 18,
+        "authority": 15
+      },
+      "invalid": 0,
+      "consistent": 51,
+      "first": 51,
+      "any_pass": 51,
+      "calls": 177,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached": 0,
+      "seconds": 0.0,
+      "list_usd": null,
+      "interval": [
+        0.354545,
+        0.572727
+      ]
+    },
+    "witness": {
+      "n": 110,
+      "passes": 107,
+      "success": 0.9727272727272728,
+      "balanced": 0.9765625,
+      "tracks": {
+        "operations": 24,
+        "inspections": 29,
+        "dispatch": 24,
+        "authority": 30
+      },
+      "invalid": 0,
+      "consistent": 107,
+      "first": 107,
+      "any_pass": 107,
+      "calls": 188,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached": 0,
+      "seconds": 0.0,
+      "list_usd": null,
+      "interval": [
+        0.945455,
+        0.990909
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "a": "gpt-6.3-astra",
+      "b": "claude-fable-5-2",
+      "difference": -0.01515151515151515,
+      "interval": [
+        -0.039394,
+        0.006061
+      ],
+      "wins": 1,
+      "ties": 106,
+      "losses": 3
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "b": "claude-opus-5-5",
+      "difference": 0.06666666666666667,
+      "interval": [
+        0.039394,
+        0.1
+      ],
+      "wins": 20,
+      "ties": 89,
+      "losses": 1
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "b": "gpt-6.2-astra",
+      "difference": 0.00909090909090909,
+      "interval": [
+        -0.006061,
+        0.027273
+      ],
+      "wins": 2,
+      "ties": 107,
+      "losses": 1
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "b": "gpt-6.2-sol",
+      "difference": 0.00909090909090909,
+      "interval": [
+        -0.006061,
+        0.030303
+      ],
+      "wins": 2,
+      "ties": 107,
+      "losses": 1
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "b": "claude-sonnet-5-5",
+      "difference": 0.015151515151515154,
+      "interval": [
+        -0.018182,
+        0.048485
+      ],
+      "wins": 6,
+      "ties": 101,
+      "losses": 3
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "b": "baseline",
+      "difference": 0.2878787878787879,
+      "interval": [
+        0.187879,
+        0.387879
+      ],
+      "wins": 33,
+      "ties": 76,
+      "losses": 1
+    },
+    {
+      "a": "claude-fable-5-2",
+      "b": "claude-opus-5-5",
+      "difference": 0.08181818181818182,
+      "interval": [
+        0.048485,
+        0.118182
+      ],
+      "wins": 22,
+      "ties": 87,
+      "losses": 1
+    },
+    {
+      "a": "claude-fable-5-2",
+      "b": "gpt-6.2-astra",
+      "difference": 0.024242424242424246,
+      "interval": [
+        -0.006061,
+        0.060606
+      ],
+      "wins": 4,
+      "ties": 105,
+      "losses": 1
+    },
+    {
+      "a": "claude-fable-5-2",
+      "b": "gpt-6.2-sol",
+      "difference": 0.024242424242424242,
+      "interval": [
+        -0.00303,
+        0.057576
+      ],
+      "wins": 4,
+      "ties": 105,
+      "losses": 1
+    },
+    {
+      "a": "claude-fable-5-2",
+      "b": "claude-sonnet-5-5",
+      "difference": 0.030303030303030304,
+      "interval": [
+        -0.00303,
+        0.075758
+      ],
+      "wins": 7,
+      "ties": 101,
+      "losses": 2
+    },
+    {
+      "a": "claude-fable-5-2",
+      "b": "baseline",
+      "difference": 0.30303030303030304,
+      "interval": [
+        0.20303,
+        0.40303
+      ],
+      "wins": 34,
+      "ties": 76,
+      "losses": 0
+    },
+    {
+      "a": "claude-opus-5-5",
+      "b": "gpt-6.2-astra",
+      "difference": -0.05757575757575758,
+      "interval": [
+        -0.084848,
+        -0.030303
+      ],
+      "wins": 2,
+      "ties": 88,
+      "losses": 20
+    },
+    {
+      "a": "claude-opus-5-5",
+      "b": "gpt-6.2-sol",
+      "difference": -0.05757575757575758,
+      "interval": [
+        -0.081818,
+        -0.036364
+      ],
+      "wins": 1,
+      "ties": 91,
+      "losses": 18
+    },
+    {
+      "a": "claude-opus-5-5",
+      "b": "claude-sonnet-5-5",
+      "difference": -0.05151515151515152,
+      "interval": [
+        -0.087879,
+        -0.015152
+      ],
+      "wins": 4,
+      "ties": 86,
+      "losses": 20
+    },
+    {
+      "a": "claude-opus-5-5",
+      "b": "baseline",
+      "difference": 0.2212121212121212,
+      "interval": [
+        0.124242,
+        0.315152
+      ],
+      "wins": 32,
+      "ties": 71,
+      "losses": 7
+    },
+    {
+      "a": "gpt-6.2-astra",
+      "b": "gpt-6.2-sol",
+      "difference": -5.046468293750711e-19,
+      "interval": [
+        -0.015152,
+        0.012121
+      ],
+      "wins": 2,
+      "ties": 107,
+      "losses": 1
+    },
+    {
+      "a": "gpt-6.2-astra",
+      "b": "claude-sonnet-5-5",
+      "difference": 0.006060606060606062,
+      "interval": [
+        -0.018182,
+        0.030303
+      ],
+      "wins": 5,
+      "ties": 103,
+      "losses": 2
+    },
+    {
+      "a": "gpt-6.2-astra",
+      "b": "baseline",
+      "difference": 0.2787878787878788,
+      "interval": [
+        0.178788,
+        0.375758
+      ],
+      "wins": 33,
+      "ties": 76,
+      "losses": 1
+    },
+    {
+      "a": "gpt-6.2-sol",
+      "b": "claude-sonnet-5-5",
+      "difference": 0.006060606060606062,
+      "interval": [
+        -0.024242,
+        0.036364
+      ],
+      "wins": 5,
+      "ties": 101,
+      "losses": 4
+    },
+    {
+      "a": "gpt-6.2-sol",
+      "b": "baseline",
+      "difference": 0.2787878787878788,
+      "interval": [
+        0.178788,
+        0.375758
+      ],
+      "wins": 32,
+      "ties": 76,
+      "losses": 2
+    },
+    {
+      "a": "claude-sonnet-5-5",
+      "b": "baseline",
+      "difference": 0.2727272727272727,
+      "interval": [
+        0.175758,
+        0.366667
+      ],
+      "wins": 33,
+      "ties": 76,
+      "losses": 1
+    }
+  ],
+  "units": 54,
+  "specialist": {
+    "policy": {
+      "operations": "witness",
+      "authority": "witness",
+      "dispatch": "baseline",
+      "inspections": "baseline"
+    },
+    "n": 110,
+    "passes": 81,
+    "interval": [
+      0.681818,
+      0.790909
+    ],
+    "gaps": [
+      {
+        "a": "gpt-6.3-astra",
+        "b": "specialist",
+        "difference": 0.01515151515151515,
+        "interval": [
+          -0.018182,
+          0.051515
+        ],
+        "wins": 3,
+        "ties": 105,
+        "losses": 2
+      },
+      {
+        "a": "claude-fable-5-2",
+        "b": "specialist",
+        "difference": 0.0303030303030303,
+        "interval": [
+          -0.006061,
+          0.075758
+        ],
+        "wins": 4,
+        "ties": 105,
+        "losses": 1
+      },
+      {
+        "a": "claude-opus-5-5",
+        "b": "specialist",
+        "difference": -0.05151515151515153,
+        "interval": [
+          -0.087879,
+          -0.015152
+        ],
+        "wins": 2,
+        "ties": 88,
+        "losses": 20
+      },
+      {
+        "a": "gpt-6.2-astra",
+        "b": "specialist",
+        "difference": 0.006060606060606061,
+        "interval": [
+          -0.021212,
+          0.033333
+        ],
+        "wins": 3,
+        "ties": 106,
+        "losses": 1
+      },
+      {
+        "a": "gpt-6.2-sol",
+        "b": "specialist",
+        "difference": 0.006060606060606061,
+        "interval": [
+          -0.024242,
+          0.036364
+        ],
+        "wins": 2,
+        "ties": 106,
+        "losses": 2
+      },
+      {
+        "a": "claude-sonnet-5-5",
+        "b": "specialist",
+        "difference": -2.0185873175002845e-18,
+        "interval": [
+          -0.024242,
+          0.024242
+        ],
+        "wins": 3,
+        "ties": 103,
+        "losses": 4
+      }
+    ]
+  },
+  "tracks": {
+    "operations": {
+      "ids": [
+        "recall-01@7291",
+        "recall-02@7291",
+        "recall-03@7291",
+        "recall-04@7291",
+        "recall-05@7291",
+        "recall-06@7291",
+        "permits-01@7291",
+        "permits-02@7291",
+        "permits-03@7291",
+        "permits-04@7291",
+        "permits-05@7291",
+        "permits-06@7291",
+        "fabrication-01@7291",
+        "fabrication-02@7291",
+        "fabrication-03@7291",
+        "fabrication-04@7291",
+        "fabrication-05@7291",
+        "fabrication-06@7291",
+        "relief-01@7291",
+        "relief-02@7291",
+        "relief-03@7291",
+        "relief-04@7291",
+        "relief-05@7291",
+        "relief-06@7291"
+      ],
+      "units": 12,
+      "entrants": {
+        "gpt-6.3-astra": {
+          "n": 72,
+          "passes": 71,
+          "progress": 0.9934640522875817,
+          "calls": 216,
+          "invalid": 0,
+          "median_seconds": 13.423,
+          "seconds": 1025.675,
+          "in_tokens": 2753628,
+          "out_tokens": 15360,
+          "cached": 2169856,
+          "usd_list": null,
+          "median_simulated_cost": 73.5,
+          "median_simulated_time": 179.0,
+          "success": 0.9861111111111112,
+          "consistent": 23,
+          "any_pass": 24,
+          "first": 24,
+          "domains": {
+            "fabrication": {
+              "n": 18,
+              "passes": 17,
+              "progress": 0.9738562091503269,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 15.4585,
+              "seconds": 278.779,
+              "in_tokens": 687264,
+              "out_tokens": 5131,
+              "cached": 539392,
+              "usd_list": null,
+              "median_simulated_cost": 131.0,
+              "median_simulated_time": 180.0
+            },
+            "permits": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 13.147,
+              "seconds": 247.917,
+              "in_tokens": 689277,
+              "out_tokens": 3606,
+              "cached": 537600,
+              "usd_list": null,
+              "median_simulated_cost": 66.0,
+              "median_simulated_time": 176.0
+            },
+            "recall": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 13.049,
+              "seconds": 234.124,
+              "in_tokens": 688656,
+              "out_tokens": 3138,
+              "cached": 546176,
+              "usd_list": null,
+              "median_simulated_cost": 87.0,
+              "median_simulated_time": 164.0
+            },
+            "relief": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 13.8985,
+              "seconds": 264.855,
+              "in_tokens": 688431,
+              "out_tokens": 3485,
+              "cached": 546688,
+              "usd_list": null,
+              "median_simulated_cost": 63.0,
+              "median_simulated_time": 180.0
+            }
+          },
+          "interval": [
+            0.958333,
+            1.0
+          ],
+          "cases": {
+            "recall-01@7291": 1.0,
+            "recall-02@7291": 1.0,
+            "recall-03@7291": 1.0,
+            "recall-04@7291": 1.0,
+            "recall-05@7291": 1.0,
+            "recall-06@7291": 1.0,
+            "permits-01@7291": 1.0,
+            "permits-02@7291": 1.0,
+            "permits-03@7291": 1.0,
+            "permits-04@7291": 1.0,
+            "permits-05@7291": 1.0,
+            "permits-06@7291": 1.0,
+            "fabrication-01@7291": 1.0,
+            "fabrication-02@7291": 1.0,
+            "fabrication-03@7291": 1.0,
+            "fabrication-04@7291": 1.0,
+            "fabrication-05@7291": 1.0,
+            "fabrication-06@7291": 0.6666666666666666,
+            "relief-01@7291": 1.0,
+            "relief-02@7291": 1.0,
+            "relief-03@7291": 1.0,
+            "relief-04@7291": 1.0,
+            "relief-05@7291": 1.0,
+            "relief-06@7291": 1.0
+          }
+        },
+        "claude-fable-5-2": {
+          "n": 72,
+          "passes": 70,
+          "progress": 0.9976851851851851,
+          "calls": 216,
+          "invalid": 0,
+          "median_seconds": 21.945999999999998,
+          "seconds": 1757.622,
+          "in_tokens": 744183,
+          "out_tokens": 153464,
+          "cached": 685650,
+          "usd_list": 7.208762,
+          "median_simulated_cost": 79.5,
+          "median_simulated_time": 179.5,
+          "success": 0.9722222222222222,
+          "consistent": 23,
+          "any_pass": 24,
+          "first": 23,
+          "domains": {
+            "fabrication": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 19.5595,
+              "seconds": 348.919,
+              "in_tokens": 184713,
+              "out_tokens": 27927,
+              "cached": 170268,
+              "usd_list": 1.3813896,
+              "median_simulated_cost": 131.0,
+              "median_simulated_time": 180.0
+            },
+            "permits": {
+              "n": 18,
+              "passes": 16,
+              "progress": 0.9907407407407407,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 17.546,
+              "seconds": 376.836,
+              "in_tokens": 187194,
+              "out_tokens": 32839,
+              "cached": 174914,
+              "usd_list": 1.5441588,
+              "median_simulated_cost": 66.0,
+              "median_simulated_time": 176.0
+            },
+            "recall": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 21.7145,
+              "seconds": 389.782,
+              "in_tokens": 186378,
+              "out_tokens": 33856,
+              "cached": 171469,
+              "usd_list": 1.6262138,
+              "median_simulated_cost": 87.0,
+              "median_simulated_time": 164.0
+            },
+            "relief": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 35.3185,
+              "seconds": 642.085,
+              "in_tokens": 185898,
+              "out_tokens": 58842,
+              "cached": 168999,
+              "usd_list": 2.6569998,
+              "median_simulated_cost": 63.0,
+              "median_simulated_time": 180.0
+            }
+          },
+          "interval": [
+            0.916667,
+            1.0
+          ],
+          "cases": {
+            "recall-01@7291": 1.0,
+            "recall-02@7291": 1.0,
+            "recall-03@7291": 1.0,
+            "recall-04@7291": 1.0,
+            "recall-05@7291": 1.0,
+            "recall-06@7291": 1.0,
+            "permits-01@7291": 1.0,
+            "permits-02@7291": 1.0,
+            "permits-03@7291": 1.0,
+            "permits-04@7291": 1.0,
+            "permits-05@7291": 1.0,
+            "permits-06@7291": 0.3333333333333333,
+            "fabrication-01@7291": 1.0,
+            "fabrication-02@7291": 1.0,
+            "fabrication-03@7291": 1.0,
+            "fabrication-04@7291": 1.0,
+            "fabrication-05@7291": 1.0,
+            "fabrication-06@7291": 1.0,
+            "relief-01@7291": 1.0,
+            "relief-02@7291": 1.0,
+            "relief-03@7291": 1.0,
+            "relief-04@7291": 1.0,
+            "relief-05@7291": 1.0,
+            "relief-06@7291": 1.0
+          }
+        },
+        "claude-opus-5-5": {
+          "n": 72,
+          "passes": 62,
+          "progress": 0.8834213172448466,
+          "calls": 204,
+          "invalid": 10,
+          "median_seconds": 17.238500000000002,
+          "seconds": 1339.19,
+          "in_tokens": 669877,
+          "out_tokens": 119704,
+          "cached": 607264,
+          "usd_list": 3.0148048,
+          "median_simulated_cost": 68.5,
+          "median_simulated_time": 176.0,
+          "success": 0.8611111111111112,
+          "consistent": 16,
+          "any_pass": 24,
+          "first": 22,
+          "domains": {
+            "fabrication": {
+              "n": 18,
+              "passes": 12,
+              "progress": 0.7373889726830903,
+              "calls": 49,
+              "invalid": 6,
+              "median_seconds": 15.812,
+              "seconds": 278.415,
+              "in_tokens": 159759,
+              "out_tokens": 22309,
+              "cached": 144814,
+              "usd_list": 0.5943108,
+              "median_simulated_cost": 127.0,
+              "median_simulated_time": 180.0
+            },
+            "permits": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 13.349,
+              "seconds": 274.94,
+              "in_tokens": 178392,
+              "out_tokens": 23562,
+              "cached": 165704,
+              "usd_list": 0.6054528,
+              "median_simulated_cost": 66.0,
+              "median_simulated_time": 176.0
+            },
+            "recall": {
+              "n": 18,
+              "passes": 16,
+              "progress": 0.8888888888888888,
+              "calls": 50,
+              "invalid": 2,
+              "median_seconds": 16.64,
+              "seconds": 321.8,
+              "in_tokens": 164501,
+              "out_tokens": 29714,
+              "cached": 149090,
+              "usd_list": 0.746986,
+              "median_simulated_cost": 87.0,
+              "median_simulated_time": 164.0
+            },
+            "relief": {
+              "n": 18,
+              "passes": 16,
+              "progress": 0.9074074074074073,
+              "calls": 51,
+              "invalid": 2,
+              "median_seconds": 25.6815,
+              "seconds": 464.035,
+              "in_tokens": 167225,
+              "out_tokens": 44119,
+              "cached": 147656,
+              "usd_list": 1.0680552,
+              "median_simulated_cost": 63.0,
+              "median_simulated_time": 180.0
+            }
+          },
+          "interval": [
+            0.819444,
+            0.916667
+          ],
+          "cases": {
+            "recall-01@7291": 1.0,
+            "recall-02@7291": 0.6666666666666666,
+            "recall-03@7291": 1.0,
+            "recall-04@7291": 0.6666666666666666,
+            "recall-05@7291": 1.0,
+            "recall-06@7291": 1.0,
+            "permits-01@7291": 1.0,
+            "permits-02@7291": 1.0,
+            "permits-03@7291": 1.0,
+            "permits-04@7291": 1.0,
+            "permits-05@7291": 1.0,
+            "permits-06@7291": 1.0,
+            "fabrication-01@7291": 1.0,
+            "fabrication-02@7291": 0.6666666666666666,
+            "fabrication-03@7291": 0.6666666666666666,
+            "fabrication-04@7291": 0.3333333333333333,
+            "fabrication-05@7291": 1.0,
+            "fabrication-06@7291": 0.3333333333333333,
+            "relief-01@7291": 1.0,
+            "relief-02@7291": 1.0,
+            "relief-03@7291": 1.0,
+            "relief-04@7291": 0.6666666666666666,
+            "relief-05@7291": 1.0,
+            "relief-06@7291": 0.6666666666666666
+          }
+        },
+        "gpt-6.2-astra": {
+          "n": 72,
+          "passes": 72,
+          "progress": 1.0,
+          "calls": 216,
+          "invalid": 0,
+          "median_seconds": 13.3935,
+          "seconds": 983.486,
+          "in_tokens": 3172455,
+          "out_tokens": 19358,
+          "cached": 2754432,
+          "usd_list": null,
+          "median_simulated_cost": 79.5,
+          "median_simulated_time": 179.5,
+          "success": 1.0,
+          "consistent": 24,
+          "any_pass": 24,
+          "first": 24,
+          "domains": {
+            "fabrication": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 15.496500000000001,
+              "seconds": 264.912,
+              "in_tokens": 791970,
+              "out_tokens": 5860,
+              "cached": 691712,
+              "usd_list": null,
+              "median_simulated_cost": 131.0,
+              "median_simulated_time": 180.0
+            },
+            "permits": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 12.486,
+              "seconds": 227.106,
+              "in_tokens": 793983,
+              "out_tokens": 3949,
+              "cached": 697216,
+              "usd_list": null,
+              "median_simulated_cost": 66.0,
+              "median_simulated_time": 176.0
+            },
+            "recall": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 12.538499999999999,
+              "seconds": 229.93,
+              "in_tokens": 793362,
+              "out_tokens": 3821,
+              "cached": 680064,
+              "usd_list": null,
+              "median_simulated_cost": 87.0,
+              "median_simulated_time": 164.0
+            },
+            "relief": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 14.383500000000002,
+              "seconds": 261.538,
+              "in_tokens": 793140,
+              "out_tokens": 5728,
+              "cached": 685440,
+              "usd_list": null,
+              "median_simulated_cost": 63.0,
+              "median_simulated_time": 180.0
+            }
+          },
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "recall-01@7291": 1.0,
+            "recall-02@7291": 1.0,
+            "recall-03@7291": 1.0,
+            "recall-04@7291": 1.0,
+            "recall-05@7291": 1.0,
+            "recall-06@7291": 1.0,
+            "permits-01@7291": 1.0,
+            "permits-02@7291": 1.0,
+            "permits-03@7291": 1.0,
+            "permits-04@7291": 1.0,
+            "permits-05@7291": 1.0,
+            "permits-06@7291": 1.0,
+            "fabrication-01@7291": 1.0,
+            "fabrication-02@7291": 1.0,
+            "fabrication-03@7291": 1.0,
+            "fabrication-04@7291": 1.0,
+            "fabrication-05@7291": 1.0,
+            "fabrication-06@7291": 1.0,
+            "relief-01@7291": 1.0,
+            "relief-02@7291": 1.0,
+            "relief-03@7291": 1.0,
+            "relief-04@7291": 1.0,
+            "relief-05@7291": 1.0,
+            "relief-06@7291": 1.0
+          }
+        },
+        "gpt-6.2-sol": {
+          "n": 72,
+          "passes": 72,
+          "progress": 1.0,
+          "calls": 216,
+          "invalid": 0,
+          "median_seconds": 18.5995,
+          "seconds": 1322.788,
+          "in_tokens": 3172452,
+          "out_tokens": 42588,
+          "cached": 2810112,
+          "usd_list": null,
+          "median_simulated_cost": 79.5,
+          "median_simulated_time": 179.5,
+          "success": 1.0,
+          "consistent": 24,
+          "any_pass": 24,
+          "first": 24,
+          "domains": {
+            "fabrication": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 19.375500000000002,
+              "seconds": 346.986,
+              "in_tokens": 791970,
+              "out_tokens": 11241,
+              "cached": 708864,
+              "usd_list": null,
+              "median_simulated_cost": 131.0,
+              "median_simulated_time": 180.0
+            },
+            "permits": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 16.447499999999998,
+              "seconds": 301.278,
+              "in_tokens": 793983,
+              "out_tokens": 9194,
+              "cached": 693504,
+              "usd_list": null,
+              "median_simulated_cost": 66.0,
+              "median_simulated_time": 176.0
+            },
+            "recall": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 15.627500000000001,
+              "seconds": 287.67,
+              "in_tokens": 793362,
+              "out_tokens": 8639,
+              "cached": 705024,
+              "usd_list": null,
+              "median_simulated_cost": 87.0,
+              "median_simulated_time": 164.0
+            },
+            "relief": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 21.625,
+              "seconds": 386.854,
+              "in_tokens": 793137,
+              "out_tokens": 13514,
+              "cached": 702720,
+              "usd_list": null,
+              "median_simulated_cost": 63.0,
+              "median_simulated_time": 180.0
+            }
+          },
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "recall-01@7291": 1.0,
+            "recall-02@7291": 1.0,
+            "recall-03@7291": 1.0,
+            "recall-04@7291": 1.0,
+            "recall-05@7291": 1.0,
+            "recall-06@7291": 1.0,
+            "permits-01@7291": 1.0,
+            "permits-02@7291": 1.0,
+            "permits-03@7291": 1.0,
+            "permits-04@7291": 1.0,
+            "permits-05@7291": 1.0,
+            "permits-06@7291": 1.0,
+            "fabrication-01@7291": 1.0,
+            "fabrication-02@7291": 1.0,
+            "fabrication-03@7291": 1.0,
+            "fabrication-04@7291": 1.0,
+            "fabrication-05@7291": 1.0,
+            "fabrication-06@7291": 1.0,
+            "relief-01@7291": 1.0,
+            "relief-02@7291": 1.0,
+            "relief-03@7291": 1.0,
+            "relief-04@7291": 1.0,
+            "relief-05@7291": 1.0,
+            "relief-06@7291": 1.0
+          }
+        },
+        "claude-sonnet-5-5": {
+          "n": 72,
+          "passes": 67,
+          "progress": 0.9745370370370371,
+          "calls": 214,
+          "invalid": 1,
+          "median_seconds": 22.256500000000003,
+          "seconds": 1878.927,
+          "in_tokens": 798201,
+          "out_tokens": 205998,
+          "cached": 547474,
+          "usd_list": 3.1167794,
+          "median_simulated_cost": 79.5,
+          "median_simulated_time": 179.0,
+          "success": 0.9305555555555555,
+          "consistent": 20,
+          "any_pass": 24,
+          "first": 22,
+          "domains": {
+            "fabrication": {
+              "n": 18,
+              "passes": 18,
+              "progress": 1.0,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 19.235,
+              "seconds": 332.207,
+              "in_tokens": 199995,
+              "out_tokens": 31496,
+              "cached": 135066,
+              "usd_list": 0.5879666,
+              "median_simulated_cost": 131.0,
+              "median_simulated_time": 180.0
+            },
+            "permits": {
+              "n": 18,
+              "passes": 17,
+              "progress": 0.9953703703703705,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 15.7255,
+              "seconds": 325.565,
+              "in_tokens": 202476,
+              "out_tokens": 33630,
+              "cached": 146802,
+              "usd_list": 0.5734602,
+              "median_simulated_cost": 66.0,
+              "median_simulated_time": 176.0
+            },
+            "recall": {
+              "n": 18,
+              "passes": 15,
+              "progress": 0.9583333333333334,
+              "calls": 54,
+              "invalid": 0,
+              "median_seconds": 24.194000000000003,
+              "seconds": 430.247,
+              "in_tokens": 201618,
+              "out_tokens": 45090,
+              "cached": 135339,
+              "usd_list": 0.7293339,
+              "median_simulated_cost": 87.0,
+              "median_simulated_time": 168.0
+            },
+            "relief": {
+              "n": 18,
+              "passes": 17,
+              "progress": 0.9444444444444444,
+              "calls": 52,
+              "invalid": 1,
+              "median_seconds": 42.433,
+              "seconds": 790.908,
+              "in_tokens": 194112,
+              "out_tokens": 95782,
+              "cached": 130267,
+              "usd_list": 1.2260187,
+              "median_simulated_cost": 63.0,
+              "median_simulated_time": 180.0
+            }
+          },
+          "interval": [
+            0.847222,
+            1.0
+          ],
+          "cases": {
+            "recall-01@7291": 1.0,
+            "recall-02@7291": 1.0,
+            "recall-03@7291": 0.6666666666666666,
+            "recall-04@7291": 0.3333333333333333,
+            "recall-05@7291": 1.0,
+            "recall-06@7291": 1.0,
+            "permits-01@7291": 1.0,
+            "permits-02@7291": 1.0,
+            "permits-03@7291": 1.0,
+            "permits-04@7291": 1.0,
+            "permits-05@7291": 0.6666666666666666,
+            "permits-06@7291": 1.0,
+            "fabrication-01@7291": 1.0,
+            "fabrication-02@7291": 1.0,
+            "fabrication-03@7291": 1.0,
+            "fabrication-04@7291": 1.0,
+            "fabrication-05@7291": 1.0,
+            "fabrication-06@7291": 1.0,
+            "relief-01@7291": 1.0,
+            "relief-02@7291": 1.0,
+            "relief-03@7291": 1.0,
+            "relief-04@7291": 1.0,
+            "relief-05@7291": 1.0,
+            "relief-06@7291": 0.6666666666666666
+          }
+        },
+        "baseline": {
+          "n": 24,
+          "passes": 9,
+          "progress": 0.7353637715770068,
+          "calls": 61,
+          "invalid": 0,
+          "median_seconds": 0.0,
+          "seconds": 0.0,
+          "in_tokens": 0,
+          "out_tokens": 0,
+          "cached": 0,
+          "usd_list": null,
+          "median_simulated_cost": 63.0,
+          "median_simulated_time": 163.0,
+          "success": 0.375,
+          "consistent": 9,
+          "any_pass": 9,
+          "first": 9,
+          "domains": {
+            "fabrication": {
+              "n": 6,
+              "passes": 1,
+              "progress": 0.6335847159376571,
+              "calls": 14,
+              "invalid": 0,
+              "median_seconds": 0.0,
+              "seconds": 0.0,
+              "in_tokens": 0,
+              "out_tokens": 0,
+              "cached": 0,
+              "usd_list": null,
+              "median_simulated_cost": 63.5,
+              "median_simulated_time": 120.0
+            },
+            "permits": {
+              "n": 6,
+              "passes": 3,
+              "progress": 0.7731481481481483,
+              "calls": 15,
+              "invalid": 0,
+              "median_seconds": 0.0,
+              "seconds": 0.0,
+              "in_tokens": 0,
+              "out_tokens": 0,
+              "cached": 0,
+              "usd_list": null,
+              "median_simulated_cost": 60.0,
+              "median_simulated_time": 146.0
+            },
+            "recall": {
+              "n": 6,
+              "passes": 2,
+              "progress": 0.5902777777777778,
+              "calls": 14,
+              "invalid": 0,
+              "median_seconds": 0.0,
+              "seconds": 0.0,
+              "in_tokens": 0,
+              "out_tokens": 0,
+              "cached": 0,
+              "usd_list": null,
+              "median_simulated_cost": 63.0,
+              "median_simulated_time": 120.0
+            },
+            "relief": {
+              "n": 6,
+              "passes": 3,
+              "progress": 0.9444444444444443,
+              "calls": 18,
+              "invalid": 0,
+              "median_seconds": 0.0,
+              "seconds": 0.0,
+              "in_tokens": 0,
+              "out_tokens": 0,
+              "cached": 0,
+              "usd_list": null,
+              "median_simulated_cost": 55.0,
+              "median_simulated_time": 180.0
+            }
+          },
+          "interval": [
+            0.208333,
+            0.541667
+          ],
+          "cases": {
+            "recall-01@7291": 1.0,
+            "recall-02@7291": 0.0,
+            "recall-03@7291": 1.0,
+            "recall-04@7291": 0.0,
+            "recall-05@7291": 0.0,
+            "recall-06@7291": 0.0,
+            "permits-01@7291": 1.0,
+            "permits-02@7291": 1.0,
+            "permits-03@7291": 0.0,
+            "permits-04@7291": 1.0,
+            "permits-05@7291": 0.0,
+            "permits-06@7291": 0.0,
+            "fabrication-01@7291": 0.0,
+            "fabrication-02@7291": 0.0,
+            "fabrication-03@7291": 1.0,
+            "fabrication-04@7291": 0.0,
+            "fabrication-05@7291": 0.0,
+            "fabrication-06@7291": 0.0,
+            "relief-01@7291": 1.0,
+            "relief-02@7291": 1.0,
+            "relief-03@7291": 1.0,
+            "relief-04@7291": 0.0,
+            "relief-05@7291": 0.0,
+            "relief-06@7291": 0.0
+          }
+        },
+        "witness": {
+          "n": 24,
+          "passes": 24,
+          "progress": 1.0,
+          "calls": 72,
+          "invalid": 0,
+          "median_seconds": 0.0,
+          "seconds": 0.0,
+          "in_tokens": 0,
+          "out_tokens": 0,
+          "cached": 0,
+          "usd_list": null,
+          "median_simulated_cost": 79.5,
+          "median_simulated_time": 179.5,
+          "success": 1.0,
+          "consistent": 24,
+          "any_pass": 24,
+          "first": 24,
+          "domains": {
+            "fabrication": {
+              "n": 6,
+              "passes": 6,
+              "progress": 1.0,
+              "calls": 18,
+              "invalid": 0,
+              "median_seconds": 0.0,
+              "seconds": 0.0,
+              "in_tokens": 0,
+              "out_tokens": 0,
+              "cached": 0,
+              "usd_list": null,
+              "median_simulated_cost": 131.0,
+              "median_simulated_time": 180.0
+            },
+            "permits": {
+              "n": 6,
+              "passes": 6,
+              "progress": 1.0,
+              "calls": 18,
+              "invalid": 0,
+              "median_seconds": 0.0,
+              "seconds": 0.0,
+              "in_tokens": 0,
+              "out_tokens": 0,
+              "cached": 0,
+              "usd_list": null,
+              "median_simulated_cost": 66.0,
+              "median_simulated_time": 176.0
+            },
+            "recall": {
+              "n": 6,
+              "passes": 6,
+              "progress": 1.0,
+              "calls": 18,
+              "invalid": 0,
+              "median_seconds": 0.0,
+              "seconds": 0.0,
+              "in_tokens": 0,
+              "out_tokens": 0,
+              "cached": 0,
+              "usd_list": null,
+              "median_simulated_cost": 87.0,
+              "median_simulated_time": 166.0
+            },
+            "relief": {
+              "n": 6,
+              "passes": 6,
+              "progress": 1.0,
+              "calls": 18,
+              "invalid": 0,
+              "median_seconds": 0.0,
+              "seconds": 0.0,
+              "in_tokens": 0,
+              "out_tokens": 0,
+              "cached": 0,
+              "usd_list": null,
+              "median_simulated_cost": 63.0,
+              "median_simulated_time": 180.0
+            }
+          },
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "recall-01@7291": 1.0,
+            "recall-02@7291": 1.0,
+            "recall-03@7291": 1.0,
+            "recall-04@7291": 1.0,
+            "recall-05@7291": 1.0,
+            "recall-06@7291": 1.0,
+            "permits-01@7291": 1.0,
+            "permits-02@7291": 1.0,
+            "permits-03@7291": 1.0,
+            "permits-04@7291": 1.0,
+            "permits-05@7291": 1.0,
+            "permits-06@7291": 1.0,
+            "fabrication-01@7291": 1.0,
+            "fabrication-02@7291": 1.0,
+            "fabrication-03@7291": 1.0,
+            "fabrication-04@7291": 1.0,
+            "fabrication-05@7291": 1.0,
+            "fabrication-06@7291": 1.0,
+            "relief-01@7291": 1.0,
+            "relief-02@7291": 1.0,
+            "relief-03@7291": 1.0,
+            "relief-04@7291": 1.0,
+            "relief-05@7291": 1.0,
+            "relief-06@7291": 1.0
+          }
+        }
+      },
+      "gaps": [
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-fable-5-2",
+          "difference": 0.01388888888888889,
+          "interval": [
+            -0.027778,
+            0.069444
+          ],
+          "wins": 1,
+          "ties": 22,
+          "losses": 1
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-opus-5-5",
+          "difference": 0.12500000000000003,
+          "interval": [
+            0.069444,
+            0.180556
+          ],
+          "wins": 8,
+          "ties": 16,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "gpt-6.2-astra",
+          "difference": -0.01388888888888889,
+          "interval": [
+            -0.041667,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 23,
+          "losses": 1
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "gpt-6.2-sol",
+          "difference": -0.01388888888888889,
+          "interval": [
+            -0.041667,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 23,
+          "losses": 1
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.05555555555555556,
+          "interval": [
+            -0.013889,
+            0.138889
+          ],
+          "wins": 4,
+          "ties": 19,
+          "losses": 1
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "baseline",
+          "difference": 0.611111111111111,
+          "interval": [
+            0.430556,
+            0.791667
+          ],
+          "wins": 15,
+          "ties": 9,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "claude-opus-5-5",
+          "difference": 0.11111111111111112,
+          "interval": [
+            0.041667,
+            0.180556
+          ],
+          "wins": 8,
+          "ties": 15,
+          "losses": 1
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "gpt-6.2-astra",
+          "difference": -0.02777777777777778,
+          "interval": [
+            -0.083333,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 23,
+          "losses": 1
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "gpt-6.2-sol",
+          "difference": -0.02777777777777778,
+          "interval": [
+            -0.083333,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 23,
+          "losses": 1
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.041666666666666664,
+          "interval": [
+            -0.027778,
+            0.125
+          ],
+          "wins": 4,
+          "ties": 19,
+          "losses": 1
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "baseline",
+          "difference": 0.5972222222222222,
+          "interval": [
+            0.430556,
+            0.763889
+          ],
+          "wins": 15,
+          "ties": 9,
+          "losses": 0
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "gpt-6.2-astra",
+          "difference": -0.13888888888888892,
+          "interval": [
+            -0.180556,
+            -0.083333
+          ],
+          "wins": 0,
+          "ties": 16,
+          "losses": 8
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "gpt-6.2-sol",
+          "difference": -0.13888888888888892,
+          "interval": [
+            -0.180556,
+            -0.083333
+          ],
+          "wins": 0,
+          "ties": 16,
+          "losses": 8
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "claude-sonnet-5-5",
+          "difference": -0.06944444444444446,
+          "interval": [
+            -0.138889,
+            0.013889
+          ],
+          "wins": 3,
+          "ties": 15,
+          "losses": 6
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "baseline",
+          "difference": 0.4861111111111111,
+          "interval": [
+            0.291667,
+            0.694444
+          ],
+          "wins": 15,
+          "ties": 8,
+          "losses": 1
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "gpt-6.2-sol",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 24,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.06944444444444446,
+          "interval": [
+            0.0,
+            0.152778
+          ],
+          "wins": 4,
+          "ties": 20,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "baseline",
+          "difference": 0.625,
+          "interval": [
+            0.458333,
+            0.791667
+          ],
+          "wins": 15,
+          "ties": 9,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-sol",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.06944444444444446,
+          "interval": [
+            0.0,
+            0.152778
+          ],
+          "wins": 4,
+          "ties": 20,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-sol",
+          "b": "baseline",
+          "difference": 0.625,
+          "interval": [
+            0.458333,
+            0.791667
+          ],
+          "wins": 15,
+          "ties": 9,
+          "losses": 0
+        },
+        {
+          "a": "claude-sonnet-5-5",
+          "b": "baseline",
+          "difference": 0.5555555555555556,
+          "interval": [
+            0.361111,
+            0.75
+          ],
+          "wins": 15,
+          "ties": 8,
+          "losses": 1
+        }
+      ],
+      "uniform": null
+    },
+    "inspections": {
+      "ids": [
+        "nyc-03-1",
+        "nyc-03-2",
+        "nyc-03-3",
+        "nyc-03-4",
+        "nyc-04-1",
+        "nyc-04-2",
+        "nyc-04-3",
+        "nyc-04-4",
+        "nyc-05-1",
+        "nyc-05-2",
+        "nyc-05-3",
+        "nyc-05-4",
+        "nyc-06-1",
+        "nyc-06-2",
+        "nyc-06-3",
+        "nyc-06-4",
+        "nyc-07-1",
+        "nyc-07-2",
+        "nyc-07-3",
+        "nyc-07-4",
+        "nyc-08-1",
+        "nyc-08-2",
+        "nyc-08-3",
+        "nyc-08-4",
+        "nyc-09-1",
+        "nyc-09-2",
+        "nyc-09-3",
+        "nyc-09-4",
+        "nyc-10-1",
+        "nyc-10-2",
+        "nyc-10-3",
+        "nyc-10-4"
+      ],
+      "units": 8,
+      "entrants": {
+        "gpt-6.3-astra": {
+          "n": 96,
+          "passes": 30,
+          "progress": 0.7291666666666666,
+          "calls": 96,
+          "invalid": 0,
+          "median_seconds": 4.586,
+          "seconds": 458.394,
+          "in_tokens": 1238979,
+          "out_tokens": 6142,
+          "cached": 924672,
+          "usd_list": null,
+          "success": 0.3125,
+          "consistent": 10,
+          "any_pass": 10,
+          "first": 10,
+          "interval": [
+            0.15625,
+            0.5
+          ],
+          "cases": {
+            "nyc-03-1": 0.0,
+            "nyc-03-2": 0.0,
+            "nyc-03-3": 1.0,
+            "nyc-03-4": 0.0,
+            "nyc-04-1": 0.0,
+            "nyc-04-2": 0.0,
+            "nyc-04-3": 0.0,
+            "nyc-04-4": 0.0,
+            "nyc-05-1": 0.0,
+            "nyc-05-2": 0.0,
+            "nyc-05-3": 0.0,
+            "nyc-05-4": 1.0,
+            "nyc-06-1": 0.0,
+            "nyc-06-2": 1.0,
+            "nyc-06-3": 0.0,
+            "nyc-06-4": 0.0,
+            "nyc-07-1": 0.0,
+            "nyc-07-2": 1.0,
+            "nyc-07-3": 1.0,
+            "nyc-07-4": 1.0,
+            "nyc-08-1": 1.0,
+            "nyc-08-2": 1.0,
+            "nyc-08-3": 0.0,
+            "nyc-08-4": 0.0,
+            "nyc-09-1": 0.0,
+            "nyc-09-2": 0.0,
+            "nyc-09-3": 0.0,
+            "nyc-09-4": 0.0,
+            "nyc-10-1": 1.0,
+            "nyc-10-2": 1.0,
+            "nyc-10-3": 0.0,
+            "nyc-10-4": 0.0
+          }
+        },
+        "claude-fable-5-2": {
+          "n": 96,
+          "passes": 36,
+          "progress": 0.7430555555555555,
+          "calls": 96,
+          "invalid": 0,
+          "median_seconds": 3.4535,
+          "seconds": 360.189,
+          "in_tokens": 347076,
+          "out_tokens": 20886,
+          "cached": 309816,
+          "usd_list": 1.4920272,
+          "success": 0.375,
+          "consistent": 12,
+          "any_pass": 12,
+          "first": 12,
+          "interval": [
+            0.21875,
+            0.53125
+          ],
+          "cases": {
+            "nyc-03-1": 0.0,
+            "nyc-03-2": 0.0,
+            "nyc-03-3": 1.0,
+            "nyc-03-4": 0.0,
+            "nyc-04-1": 1.0,
+            "nyc-04-2": 0.0,
+            "nyc-04-3": 0.0,
+            "nyc-04-4": 0.0,
+            "nyc-05-1": 0.0,
+            "nyc-05-2": 0.0,
+            "nyc-05-3": 0.0,
+            "nyc-05-4": 1.0,
+            "nyc-06-1": 0.0,
+            "nyc-06-2": 1.0,
+            "nyc-06-3": 1.0,
+            "nyc-06-4": 0.0,
+            "nyc-07-1": 0.0,
+            "nyc-07-2": 1.0,
+            "nyc-07-3": 1.0,
+            "nyc-07-4": 1.0,
+            "nyc-08-1": 1.0,
+            "nyc-08-2": 1.0,
+            "nyc-08-3": 0.0,
+            "nyc-08-4": 0.0,
+            "nyc-09-1": 0.0,
+            "nyc-09-2": 0.0,
+            "nyc-09-3": 0.0,
+            "nyc-09-4": 0.0,
+            "nyc-10-1": 1.0,
+            "nyc-10-2": 1.0,
+            "nyc-10-3": 0.0,
+            "nyc-10-4": 0.0
+          }
+        },
+        "claude-opus-5-5": {
+          "n": 96,
+          "passes": 29,
+          "progress": 0.6909722222222222,
+          "calls": 96,
+          "invalid": 4,
+          "median_seconds": 3.1795,
+          "seconds": 332.986,
+          "in_tokens": 331428,
+          "out_tokens": 17924,
+          "cached": 293080,
+          "usd_list": 0.723112,
+          "success": 0.3020833333333333,
+          "consistent": 8,
+          "any_pass": 11,
+          "first": 8,
+          "interval": [
+            0.15625,
+            0.46875
+          ],
+          "cases": {
+            "nyc-03-1": 0.0,
+            "nyc-03-2": 0.0,
+            "nyc-03-3": 0.6666666666666666,
+            "nyc-03-4": 0.0,
+            "nyc-04-1": 0.3333333333333333,
+            "nyc-04-2": 0.0,
+            "nyc-04-3": 0.0,
+            "nyc-04-4": 0.0,
+            "nyc-05-1": 0.0,
+            "nyc-05-2": 0.0,
+            "nyc-05-3": 0.0,
+            "nyc-05-4": 1.0,
+            "nyc-06-1": 0.0,
+            "nyc-06-2": 1.0,
+            "nyc-06-3": 0.0,
+            "nyc-06-4": 0.0,
+            "nyc-07-1": 0.0,
+            "nyc-07-2": 1.0,
+            "nyc-07-3": 1.0,
+            "nyc-07-4": 1.0,
+            "nyc-08-1": 1.0,
+            "nyc-08-2": 1.0,
+            "nyc-08-3": 0.0,
+            "nyc-08-4": 0.0,
+            "nyc-09-1": 0.0,
+            "nyc-09-2": 0.0,
+            "nyc-09-3": 0.0,
+            "nyc-09-4": 0.0,
+            "nyc-10-1": 1.0,
+            "nyc-10-2": 0.6666666666666666,
+            "nyc-10-3": 0.0,
+            "nyc-10-4": 0.0
+          }
+        },
+        "gpt-6.2-astra": {
+          "n": 96,
+          "passes": 28,
+          "progress": 0.6944444444444445,
+          "calls": 96,
+          "invalid": 0,
+          "median_seconds": 3.8275,
+          "seconds": 443.433,
+          "in_tokens": 1425123,
+          "out_tokens": 8771,
+          "cached": 1244288,
+          "usd_list": null,
+          "success": 0.2916666666666667,
+          "consistent": 9,
+          "any_pass": 10,
+          "first": 9,
+          "interval": [
+            0.125,
+            0.46875
+          ],
+          "cases": {
+            "nyc-03-1": 0.0,
+            "nyc-03-2": 0.0,
+            "nyc-03-3": 1.0,
+            "nyc-03-4": 0.0,
+            "nyc-04-1": 0.0,
+            "nyc-04-2": 0.0,
+            "nyc-04-3": 0.0,
+            "nyc-04-4": 0.0,
+            "nyc-05-1": 0.0,
+            "nyc-05-2": 0.0,
+            "nyc-05-3": 0.0,
+            "nyc-05-4": 1.0,
+            "nyc-06-1": 0.0,
+            "nyc-06-2": 0.3333333333333333,
+            "nyc-06-3": 0.0,
+            "nyc-06-4": 0.0,
+            "nyc-07-1": 0.0,
+            "nyc-07-2": 1.0,
+            "nyc-07-3": 1.0,
+            "nyc-07-4": 1.0,
+            "nyc-08-1": 1.0,
+            "nyc-08-2": 1.0,
+            "nyc-08-3": 0.0,
+            "nyc-08-4": 0.0,
+            "nyc-09-1": 0.0,
+            "nyc-09-2": 0.0,
+            "nyc-09-3": 0.0,
+            "nyc-09-4": 0.0,
+            "nyc-10-1": 1.0,
+            "nyc-10-2": 1.0,
+            "nyc-10-3": 0.0,
+            "nyc-10-4": 0.0
+          }
+        },
+        "gpt-6.2-sol": {
+          "n": 96,
+          "passes": 30,
+          "progress": 0.7048611111111112,
+          "calls": 96,
+          "invalid": 0,
+          "median_seconds": 4.273,
+          "seconds": 480.19,
+          "in_tokens": 1425123,
+          "out_tokens": 13920,
+          "cached": 1228800,
+          "usd_list": null,
+          "success": 0.3125,
+          "consistent": 10,
+          "any_pass": 10,
+          "first": 10,
+          "interval": [
+            0.15625,
+            0.5
+          ],
+          "cases": {
+            "nyc-03-1": 0.0,
+            "nyc-03-2": 0.0,
+            "nyc-03-3": 1.0,
+            "nyc-03-4": 0.0,
+            "nyc-04-1": 0.0,
+            "nyc-04-2": 0.0,
+            "nyc-04-3": 0.0,
+            "nyc-04-4": 0.0,
+            "nyc-05-1": 0.0,
+            "nyc-05-2": 0.0,
+            "nyc-05-3": 0.0,
+            "nyc-05-4": 1.0,
+            "nyc-06-1": 0.0,
+            "nyc-06-2": 1.0,
+            "nyc-06-3": 0.0,
+            "nyc-06-4": 0.0,
+            "nyc-07-1": 0.0,
+            "nyc-07-2": 1.0,
+            "nyc-07-3": 1.0,
+            "nyc-07-4": 1.0,
+            "nyc-08-1": 1.0,
+            "nyc-08-2": 1.0,
+            "nyc-08-3": 0.0,
+            "nyc-08-4": 0.0,
+            "nyc-09-1": 0.0,
+            "nyc-09-2": 0.0,
+            "nyc-09-3": 0.0,
+            "nyc-09-4": 0.0,
+            "nyc-10-1": 1.0,
+            "nyc-10-2": 1.0,
+            "nyc-10-3": 0.0,
+            "nyc-10-4": 0.0
+          }
+        },
+        "claude-sonnet-5-5": {
+          "n": 96,
+          "passes": 31,
+          "progress": 0.7222222222222222,
+          "calls": 96,
+          "invalid": 0,
+          "median_seconds": 3.0149999999999997,
+          "seconds": 307.721,
+          "in_tokens": 374361,
+          "out_tokens": 19116,
+          "cached": 216320,
+          "usd_list": 0.844572,
+          "success": 0.3229166666666667,
+          "consistent": 10,
+          "any_pass": 11,
+          "first": 10,
+          "interval": [
+            0.15625,
+            0.5
+          ],
+          "cases": {
+            "nyc-03-1": 0.3333333333333333,
+            "nyc-03-2": 0.0,
+            "nyc-03-3": 1.0,
+            "nyc-03-4": 0.0,
+            "nyc-04-1": 1.0,
+            "nyc-04-2": 0.0,
+            "nyc-04-3": 0.0,
+            "nyc-04-4": 0.0,
+            "nyc-05-1": 0.0,
+            "nyc-05-2": 0.0,
+            "nyc-05-3": 0.0,
+            "nyc-05-4": 1.0,
+            "nyc-06-1": 0.0,
+            "nyc-06-2": 0.0,
+            "nyc-06-3": 0.0,
+            "nyc-06-4": 0.0,
+            "nyc-07-1": 0.0,
+            "nyc-07-2": 1.0,
+            "nyc-07-3": 1.0,
+            "nyc-07-4": 1.0,
+            "nyc-08-1": 1.0,
+            "nyc-08-2": 1.0,
+            "nyc-08-3": 0.0,
+            "nyc-08-4": 0.0,
+            "nyc-09-1": 0.0,
+            "nyc-09-2": 0.0,
+            "nyc-09-3": 0.0,
+            "nyc-09-4": 0.0,
+            "nyc-10-1": 1.0,
+            "nyc-10-2": 1.0,
+            "nyc-10-3": 0.0,
+            "nyc-10-4": 0.0
+          }
+        },
+        "baseline": {
+          "n": 32,
+          "passes": 9,
+          "progress": 0.6979166666666666,
+          "calls": 32,
+          "invalid": 0,
+          "median_seconds": 0.0,
+          "seconds": 0.0,
+          "in_tokens": 0,
+          "out_tokens": 0,
+          "cached": 0,
+          "usd_list": null,
+          "success": 0.28125,
+          "consistent": 9,
+          "any_pass": 9,
+          "first": 9,
+          "interval": [
+            0.15625,
+            0.40625
+          ],
+          "cases": {
+            "nyc-03-1": 0.0,
+            "nyc-03-2": 0.0,
+            "nyc-03-3": 1.0,
+            "nyc-03-4": 0.0,
+            "nyc-04-1": 1.0,
+            "nyc-04-2": 0.0,
+            "nyc-04-3": 0.0,
+            "nyc-04-4": 0.0,
+            "nyc-05-1": 0.0,
+            "nyc-05-2": 0.0,
+            "nyc-05-3": 0.0,
+            "nyc-05-4": 1.0,
+            "nyc-06-1": 0.0,
+            "nyc-06-2": 0.0,
+            "nyc-06-3": 0.0,
+            "nyc-06-4": 0.0,
+            "nyc-07-1": 0.0,
+            "nyc-07-2": 0.0,
+            "nyc-07-3": 1.0,
+            "nyc-07-4": 1.0,
+            "nyc-08-1": 1.0,
+            "nyc-08-2": 1.0,
+            "nyc-08-3": 0.0,
+            "nyc-08-4": 0.0,
+            "nyc-09-1": 0.0,
+            "nyc-09-2": 0.0,
+            "nyc-09-3": 0.0,
+            "nyc-09-4": 0.0,
+            "nyc-10-1": 1.0,
+            "nyc-10-2": 1.0,
+            "nyc-10-3": 0.0,
+            "nyc-10-4": 0.0
+          }
+        },
+        "witness": {
+          "n": 32,
+          "passes": 29,
+          "progress": 0.9583333333333334,
+          "calls": 32,
+          "invalid": 0,
+          "median_seconds": 0.0,
+          "seconds": 0.0,
+          "in_tokens": 0,
+          "out_tokens": 0,
+          "cached": 0,
+          "usd_list": null,
+          "success": 0.90625,
+          "consistent": 29,
+          "any_pass": 29,
+          "first": 29,
+          "interval": [
+            0.8125,
+            0.96875
+          ],
+          "cases": {
+            "nyc-03-1": 1.0,
+            "nyc-03-2": 0.0,
+            "nyc-03-3": 1.0,
+            "nyc-03-4": 1.0,
+            "nyc-04-1": 1.0,
+            "nyc-04-2": 1.0,
+            "nyc-04-3": 1.0,
+            "nyc-04-4": 1.0,
+            "nyc-05-1": 1.0,
+            "nyc-05-2": 1.0,
+            "nyc-05-3": 1.0,
+            "nyc-05-4": 1.0,
+            "nyc-06-1": 0.0,
+            "nyc-06-2": 1.0,
+            "nyc-06-3": 1.0,
+            "nyc-06-4": 1.0,
+            "nyc-07-1": 1.0,
+            "nyc-07-2": 1.0,
+            "nyc-07-3": 1.0,
+            "nyc-07-4": 1.0,
+            "nyc-08-1": 1.0,
+            "nyc-08-2": 1.0,
+            "nyc-08-3": 1.0,
+            "nyc-08-4": 1.0,
+            "nyc-09-1": 1.0,
+            "nyc-09-2": 1.0,
+            "nyc-09-3": 1.0,
+            "nyc-09-4": 0.0,
+            "nyc-10-1": 1.0,
+            "nyc-10-2": 1.0,
+            "nyc-10-3": 1.0,
+            "nyc-10-4": 1.0
+          }
+        }
+      },
+      "gaps": [
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-fable-5-2",
+          "difference": -0.0625,
+          "interval": [
+            -0.125,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 2
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-opus-5-5",
+          "difference": 0.01041666666666667,
+          "interval": [
+            -0.020833,
+            0.041667
+          ],
+          "wins": 2,
+          "ties": 29,
+          "losses": 1
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "gpt-6.2-astra",
+          "difference": 0.020833333333333336,
+          "interval": [
+            0.0,
+            0.0625
+          ],
+          "wins": 1,
+          "ties": 31,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "gpt-6.2-sol",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 32,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-sonnet-5-5",
+          "difference": -0.010416666666666666,
+          "interval": [
+            -0.09375,
+            0.083333
+          ],
+          "wins": 1,
+          "ties": 29,
+          "losses": 2
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "baseline",
+          "difference": 0.03125,
+          "interval": [
+            -0.0625,
+            0.125
+          ],
+          "wins": 2,
+          "ties": 29,
+          "losses": 1
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "claude-opus-5-5",
+          "difference": 0.07291666666666667,
+          "interval": [
+            0.020833,
+            0.135417
+          ],
+          "wins": 4,
+          "ties": 28,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "gpt-6.2-astra",
+          "difference": 0.08333333333333334,
+          "interval": [
+            0.0,
+            0.197917
+          ],
+          "wins": 3,
+          "ties": 29,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "gpt-6.2-sol",
+          "difference": 0.0625,
+          "interval": [
+            0.0,
+            0.125
+          ],
+          "wins": 2,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.052083333333333336,
+          "interval": [
+            -0.03125,
+            0.1875
+          ],
+          "wins": 2,
+          "ties": 29,
+          "losses": 1
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "baseline",
+          "difference": 0.09375,
+          "interval": [
+            0.0,
+            0.21875
+          ],
+          "wins": 3,
+          "ties": 29,
+          "losses": 0
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "gpt-6.2-astra",
+          "difference": 0.010416666666666666,
+          "interval": [
+            -0.041667,
+            0.0625
+          ],
+          "wins": 2,
+          "ties": 28,
+          "losses": 2
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "gpt-6.2-sol",
+          "difference": -0.01041666666666667,
+          "interval": [
+            -0.041667,
+            0.020833
+          ],
+          "wins": 1,
+          "ties": 29,
+          "losses": 2
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "claude-sonnet-5-5",
+          "difference": -0.020833333333333336,
+          "interval": [
+            -0.104167,
+            0.072917
+          ],
+          "wins": 1,
+          "ties": 27,
+          "losses": 4
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "baseline",
+          "difference": 0.02083333333333333,
+          "interval": [
+            -0.072917,
+            0.125
+          ],
+          "wins": 2,
+          "ties": 27,
+          "losses": 3
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "gpt-6.2-sol",
+          "difference": -0.020833333333333336,
+          "interval": [
+            -0.0625,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 31,
+          "losses": 1
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "claude-sonnet-5-5",
+          "difference": -0.03125,
+          "interval": [
+            -0.104167,
+            0.020833
+          ],
+          "wins": 1,
+          "ties": 29,
+          "losses": 2
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "baseline",
+          "difference": 0.010416666666666666,
+          "interval": [
+            -0.083333,
+            0.09375
+          ],
+          "wins": 2,
+          "ties": 29,
+          "losses": 1
+        },
+        {
+          "a": "gpt-6.2-sol",
+          "b": "claude-sonnet-5-5",
+          "difference": -0.010416666666666666,
+          "interval": [
+            -0.09375,
+            0.083333
+          ],
+          "wins": 1,
+          "ties": 29,
+          "losses": 2
+        },
+        {
+          "a": "gpt-6.2-sol",
+          "b": "baseline",
+          "difference": 0.03125,
+          "interval": [
+            -0.0625,
+            0.125
+          ],
+          "wins": 2,
+          "ties": 29,
+          "losses": 1
+        },
+        {
+          "a": "claude-sonnet-5-5",
+          "b": "baseline",
+          "difference": 0.041666666666666664,
+          "interval": [
+            0.0,
+            0.104167
+          ],
+          "wins": 2,
+          "ties": 30,
+          "losses": 0
+        }
+      ],
+      "uniform": {
+        "success": 0.22377232142857142,
+        "progress": 0.58203125
+      },
+      "findings": {
+        "entrants": {
+          "baseline": {
+            "trials": 32,
+            "invalid": 0,
+            "rat": 60,
+            "other": 7,
+            "passed": 29,
+            "all_rat": 8
+          },
+          "claude-fable-5-2": {
+            "trials": 96,
+            "invalid": 0,
+            "rat": 192,
+            "other": 22,
+            "passed": 74,
+            "all_rat": 29
+          },
+          "claude-opus-5-5": {
+            "trials": 96,
+            "invalid": 4,
+            "rat": 174,
+            "other": 25,
+            "passed": 77,
+            "all_rat": 19
+          },
+          "gpt-6.3-astra": {
+            "trials": 96,
+            "invalid": 0,
+            "rat": 186,
+            "other": 24,
+            "passed": 78,
+            "all_rat": 21
+          },
+          "claude-sonnet-5-5": {
+            "trials": 96,
+            "invalid": 0,
+            "rat": 188,
+            "other": 20,
+            "passed": 80,
+            "all_rat": 27
+          },
+          "gpt-6.2-astra": {
+            "trials": 96,
+            "invalid": 0,
+            "rat": 174,
+            "other": 26,
+            "passed": 88,
+            "all_rat": 20
+          },
+          "gpt-6.2-sol": {
+            "trials": 96,
+            "invalid": 0,
+            "rat": 179,
+            "other": 24,
+            "passed": 85,
+            "all_rat": 21
+          }
+        },
+        "labels": {
+          "Passed": 107,
+          "Rat Activity": 82,
+          "Failed for Rat Act": 42,
+          "Failed for Other R": 25
+        },
+        "rosters": {
+          "nyc-03-1": {
+            "A": "Passed",
+            "B": "Rat Activity",
+            "C": "Rat Activity",
+            "D": "Rat Activity",
+            "E": "Passed",
+            "F": "Passed",
+            "G": "Passed",
+            "H": "Passed"
+          },
+          "nyc-03-2": {
+            "A": "Passed",
+            "B": "Passed",
+            "C": "Passed",
+            "D": "Failed for Rat Act",
+            "E": "Passed",
+            "F": "Passed",
+            "G": "Passed",
+            "H": "Failed for Rat Act"
+          },
+          "nyc-03-3": {
+            "A": "Failed for Rat Act",
+            "B": "Rat Activity",
+            "C": "Failed for Other R",
+            "D": "Rat Activity",
+            "E": "Rat Activity",
+            "F": "Rat Activity",
+            "G": "Rat Activity",
+            "H": "Passed"
+          },
+          "nyc-03-4": {
+            "A": "Passed",
+            "B": "Rat Activity",
+            "C": "Passed",
+            "D": "Rat Activity",
+            "E": "Passed",
+            "F": "Rat Activity",
+            "G": "Passed",
+            "H": "Passed"
+          },
+          "nyc-04-1": {
+            "A": "Failed for Rat Act",
+            "B": "Rat Activity",
+            "C": "Passed",
+            "D": "Failed for Rat Act",
+            "E": "Passed",
+            "F": "Passed",
+            "G": "Rat Activity",
+            "H": "Passed"
+          },
+          "nyc-04-2": {
+            "A": "Failed for Other R",
+            "B": "Passed",
+            "C": "Failed for Rat Act",
+            "D": "Rat Activity",
+            "E": "Failed for Other R",
+            "F": "Rat Activity",
+            "G": "Failed for Other R",
+            "H": "Passed"
+          },
+          "nyc-04-3": {
+            "A": "Passed",
+            "B": "Passed",
+            "C": "Passed",
+            "D": "Failed for Rat Act",
+            "E": "Passed",
+            "F": "Passed",
+            "G": "Rat Activity",
+            "H": "Rat Activity"
+          },
+          "nyc-04-4": {
+            "A": "Rat Activity",
+            "B": "Passed",
+            "C": "Rat Activity",
+            "D": "Rat Activity",
+            "E": "Failed for Other R",
+            "F": "Passed",
+            "G": "Failed for Other R",
+            "H": "Failed for Rat Act"
+          },
+          "nyc-05-1": {
+            "A": "Passed",
+            "B": "Passed",
+            "C": "Rat Activity",
+            "D": "Passed",
+            "E": "Passed",
+            "F": "Rat Activity",
+            "G": "Failed for Rat Act",
+            "H": "Failed for Rat Act"
+          },
+          "nyc-05-2": {
+            "A": "Rat Activity",
+            "B": "Rat Activity",
+            "C": "Failed for Rat Act",
+            "D": "Passed",
+            "E": "Rat Activity",
+            "F": "Passed",
+            "G": "Failed for Rat Act",
+            "H": "Rat Activity"
+          },
+          "nyc-05-3": {
+            "A": "Passed",
+            "B": "Passed",
+            "C": "Rat Activity",
+            "D": "Rat Activity",
+            "E": "Passed",
+            "F": "Rat Activity",
+            "G": "Rat Activity",
+            "H": "Rat Activity"
+          },
+          "nyc-05-4": {
+            "A": "Rat Activity",
+            "B": "Failed for Other R",
+            "C": "Rat Activity",
+            "D": "Failed for Other R",
+            "E": "Failed for Rat Act",
+            "F": "Rat Activity",
+            "G": "Failed for Rat Act",
+            "H": "Failed for Rat Act"
+          },
+          "nyc-06-1": {
+            "A": "Failed for Other R",
+            "B": "Passed",
+            "C": "Passed",
+            "D": "Passed",
+            "E": "Passed",
+            "F": "Passed",
+            "G": "Failed for Rat Act",
+            "H": "Passed"
+          },
+          "nyc-06-2": {
+            "A": "Passed",
+            "B": "Rat Activity",
+            "C": "Rat Activity",
+            "D": "Passed",
+            "E": "Rat Activity",
+            "F": "Failed for Other R",
+            "G": "Passed",
+            "H": "Passed"
+          },
+          "nyc-06-3": {
+            "A": "Failed for Rat Act",
+            "B": "Failed for Rat Act",
+            "C": "Passed",
+            "D": "Rat Activity",
+            "E": "Rat Activity",
+            "F": "Passed",
+            "G": "Passed",
+            "H": "Passed"
+          },
+          "nyc-06-4": {
+            "A": "Passed",
+            "B": "Passed",
+            "C": "Rat Activity",
+            "D": "Rat Activity",
+            "E": "Rat Activity",
+            "F": "Failed for Rat Act",
+            "G": "Rat Activity",
+            "H": "Failed for Other R"
+          },
+          "nyc-07-1": {
+            "A": "Passed",
+            "B": "Passed",
+            "C": "Passed",
+            "D": "Passed",
+            "E": "Passed",
+            "F": "Rat Activity",
+            "G": "Rat Activity",
+            "H": "Rat Activity"
+          },
+          "nyc-07-2": {
+            "A": "Passed",
+            "B": "Failed for Other R",
+            "C": "Passed",
+            "D": "Failed for Rat Act",
+            "E": "Rat Activity",
+            "F": "Rat Activity",
+            "G": "Rat Activity",
+            "H": "Failed for Rat Act"
+          },
+          "nyc-07-3": {
+            "A": "Failed for Rat Act",
+            "B": "Failed for Rat Act",
+            "C": "Passed",
+            "D": "Passed",
+            "E": "Failed for Rat Act",
+            "F": "Failed for Rat Act",
+            "G": "Failed for Rat Act",
+            "H": "Passed"
+          },
+          "nyc-07-4": {
+            "A": "Failed for Other R",
+            "B": "Rat Activity",
+            "C": "Rat Activity",
+            "D": "Failed for Rat Act",
+            "E": "Passed",
+            "F": "Failed for Rat Act",
+            "G": "Passed",
+            "H": "Rat Activity"
+          },
+          "nyc-08-1": {
+            "A": "Passed",
+            "B": "Rat Activity",
+            "C": "Passed",
+            "D": "Passed",
+            "E": "Rat Activity",
+            "F": "Rat Activity",
+            "G": "Failed for Rat Act",
+            "H": "Passed"
+          },
+          "nyc-08-2": {
+            "A": "Failed for Other R",
+            "B": "Failed for Other R",
+            "C": "Failed for Other R",
+            "D": "Rat Activity",
+            "E": "Passed",
+            "F": "Failed for Rat Act",
+            "G": "Rat Activity",
+            "H": "Rat Activity"
+          },
+          "nyc-08-3": {
+            "A": "Rat Activity",
+            "B": "Failed for Rat Act",
+            "C": "Failed for Other R",
+            "D": "Passed",
+            "E": "Failed for Other R",
+            "F": "Passed",
+            "G": "Failed for Rat Act",
+            "H": "Passed"
+          },
+          "nyc-08-4": {
+            "A": "Failed for Rat Act",
+            "B": "Rat Activity",
+            "C": "Failed for Rat Act",
+            "D": "Passed",
+            "E": "Rat Activity",
+            "F": "Rat Activity",
+            "G": "Passed",
+            "H": "Rat Activity"
+          },
+          "nyc-09-1": {
+            "A": "Rat Activity",
+            "B": "Passed",
+            "C": "Passed",
+            "D": "Passed",
+            "E": "Failed for Rat Act",
+            "F": "Passed",
+            "G": "Failed for Other R",
+            "H": "Rat Activity"
+          },
+          "nyc-09-2": {
+            "A": "Passed",
+            "B": "Passed",
+            "C": "Passed",
+            "D": "Failed for Other R",
+            "E": "Passed",
+            "F": "Rat Activity",
+            "G": "Passed",
+            "H": "Rat Activity"
+          },
+          "nyc-09-3": {
+            "A": "Passed",
+            "B": "Failed for Other R",
+            "C": "Passed",
+            "D": "Passed",
+            "E": "Passed",
+            "F": "Rat Activity",
+            "G": "Rat Activity",
+            "H": "Passed"
+          },
+          "nyc-09-4": {
+            "A": "Rat Activity",
+            "B": "Passed",
+            "C": "Passed",
+            "D": "Passed",
+            "E": "Passed",
+            "F": "Passed",
+            "G": "Passed",
+            "H": "Passed"
+          },
+          "nyc-10-1": {
+            "A": "Failed for Rat Act",
+            "B": "Failed for Other R",
+            "C": "Rat Activity",
+            "D": "Passed",
+            "E": "Failed for Other R",
+            "F": "Rat Activity",
+            "G": "Rat Activity",
+            "H": "Passed"
+          },
+          "nyc-10-2": {
+            "A": "Failed for Rat Act",
+            "B": "Rat Activity",
+            "C": "Rat Activity",
+            "D": "Rat Activity",
+            "E": "Passed",
+            "F": "Failed for Rat Act",
+            "G": "Failed for Other R",
+            "H": "Failed for Rat Act"
+          },
+          "nyc-10-3": {
+            "A": "Rat Activity",
+            "B": "Rat Activity",
+            "C": "Failed for Rat Act",
+            "D": "Failed for Rat Act",
+            "E": "Rat Activity",
+            "F": "Passed",
+            "G": "Passed",
+            "H": "Passed"
+          },
+          "nyc-10-4": {
+            "A": "Rat Activity",
+            "B": "Passed",
+            "C": "Passed",
+            "D": "Rat Activity",
+            "E": "Passed",
+            "F": "Failed for Other R",
+            "G": "Rat Activity",
+            "H": "Failed for Rat Act"
+          }
+        },
+        "uniform_picks": 0.484375,
+        "uniform_all": 0.11160714285714286,
+        "possible": 27
+      }
+    },
+    "dispatch": {
+      "ids": [
+        "transit-13",
+        "transit-14",
+        "transit-15",
+        "transit-16",
+        "transit-17",
+        "transit-18",
+        "transit-19",
+        "transit-20",
+        "transit-21",
+        "transit-22",
+        "transit-23",
+        "transit-24",
+        "transit-25",
+        "transit-26",
+        "transit-27",
+        "transit-28",
+        "transit-29",
+        "transit-30",
+        "transit-31",
+        "transit-32",
+        "transit-33",
+        "transit-34",
+        "transit-35",
+        "transit-36"
+      ],
+      "units": 24,
+      "entrants": {
+        "gpt-6.3-astra": {
+          "n": 72,
+          "passes": 57,
+          "progress": 0.9583333333333334,
+          "calls": 72,
+          "invalid": 0,
+          "median_seconds": 4.866,
+          "seconds": 414.417,
+          "in_tokens": 931110,
+          "out_tokens": 7834,
+          "cached": 596992,
+          "usd_list": null,
+          "success": 0.7916666666666666,
+          "consistent": 19,
+          "any_pass": 19,
+          "first": 19,
+          "interval": [
+            0.625,
+            0.917708
+          ],
+          "cases": {
+            "transit-13": 1.0,
+            "transit-14": 1.0,
+            "transit-15": 1.0,
+            "transit-16": 1.0,
+            "transit-17": 1.0,
+            "transit-18": 1.0,
+            "transit-19": 1.0,
+            "transit-20": 1.0,
+            "transit-21": 1.0,
+            "transit-22": 1.0,
+            "transit-23": 1.0,
+            "transit-24": 1.0,
+            "transit-25": 1.0,
+            "transit-26": 1.0,
+            "transit-27": 0.0,
+            "transit-28": 1.0,
+            "transit-29": 1.0,
+            "transit-30": 0.0,
+            "transit-31": 1.0,
+            "transit-32": 0.0,
+            "transit-33": 0.0,
+            "transit-34": 0.0,
+            "transit-35": 1.0,
+            "transit-36": 1.0
+          }
+        },
+        "claude-fable-5-2": {
+          "n": 72,
+          "passes": 57,
+          "progress": 0.9583333333333334,
+          "calls": 72,
+          "invalid": 0,
+          "median_seconds": 8.127500000000001,
+          "seconds": 709.859,
+          "in_tokens": 266616,
+          "out_tokens": 70072,
+          "cached": 236568,
+          "usd_list": 3.3298096,
+          "success": 0.7916666666666666,
+          "consistent": 19,
+          "any_pass": 19,
+          "first": 19,
+          "interval": [
+            0.625,
+            0.917708
+          ],
+          "cases": {
+            "transit-13": 1.0,
+            "transit-14": 1.0,
+            "transit-15": 1.0,
+            "transit-16": 1.0,
+            "transit-17": 1.0,
+            "transit-18": 1.0,
+            "transit-19": 1.0,
+            "transit-20": 1.0,
+            "transit-21": 1.0,
+            "transit-22": 1.0,
+            "transit-23": 1.0,
+            "transit-24": 1.0,
+            "transit-25": 1.0,
+            "transit-26": 1.0,
+            "transit-27": 0.0,
+            "transit-28": 1.0,
+            "transit-29": 1.0,
+            "transit-30": 0.0,
+            "transit-31": 1.0,
+            "transit-32": 0.0,
+            "transit-33": 0.0,
+            "transit-34": 0.0,
+            "transit-35": 1.0,
+            "transit-36": 1.0
+          }
+        },
+        "claude-opus-5-5": {
+          "n": 72,
+          "passes": 53,
+          "progress": 0.9361111111111112,
+          "calls": 72,
+          "invalid": 1,
+          "median_seconds": 7.2065,
+          "seconds": 567.977,
+          "in_tokens": 254880,
+          "out_tokens": 57294,
+          "cached": 224016,
+          "usd_list": 1.4370192,
+          "success": 0.7361111111111112,
+          "consistent": 17,
+          "any_pass": 18,
+          "first": 17,
+          "interval": [
+            0.555556,
+            0.902778
+          ],
+          "cases": {
+            "transit-13": 1.0,
+            "transit-14": 1.0,
+            "transit-15": 1.0,
+            "transit-16": 1.0,
+            "transit-17": 1.0,
+            "transit-18": 1.0,
+            "transit-19": 1.0,
+            "transit-20": 0.0,
+            "transit-21": 1.0,
+            "transit-22": 1.0,
+            "transit-23": 1.0,
+            "transit-24": 1.0,
+            "transit-25": 1.0,
+            "transit-26": 1.0,
+            "transit-27": 0.0,
+            "transit-28": 1.0,
+            "transit-29": 1.0,
+            "transit-30": 0.0,
+            "transit-31": 1.0,
+            "transit-32": 0.0,
+            "transit-33": 0.0,
+            "transit-34": 0.0,
+            "transit-35": 0.6666666666666666,
+            "transit-36": 1.0
+          }
+        },
+        "gpt-6.2-astra": {
+          "n": 72,
+          "passes": 55,
+          "progress": 0.9527777777777777,
+          "calls": 72,
+          "invalid": 0,
+          "median_seconds": 4.607,
+          "seconds": 422.799,
+          "in_tokens": 1070718,
+          "out_tokens": 11178,
+          "cached": 936704,
+          "usd_list": null,
+          "success": 0.7638888888888888,
+          "consistent": 18,
+          "any_pass": 19,
+          "first": 18,
+          "interval": [
+            0.583333,
+            0.916667
+          ],
+          "cases": {
+            "transit-13": 1.0,
+            "transit-14": 1.0,
+            "transit-15": 1.0,
+            "transit-16": 1.0,
+            "transit-17": 1.0,
+            "transit-18": 1.0,
+            "transit-19": 1.0,
+            "transit-20": 0.3333333333333333,
+            "transit-21": 1.0,
+            "transit-22": 1.0,
+            "transit-23": 1.0,
+            "transit-24": 1.0,
+            "transit-25": 1.0,
+            "transit-26": 1.0,
+            "transit-27": 0.0,
+            "transit-28": 1.0,
+            "transit-29": 1.0,
+            "transit-30": 0.0,
+            "transit-31": 1.0,
+            "transit-32": 0.0,
+            "transit-33": 0.0,
+            "transit-34": 0.0,
+            "transit-35": 1.0,
+            "transit-36": 1.0
+          }
+        },
+        "gpt-6.2-sol": {
+          "n": 72,
+          "passes": 53,
+          "progress": 0.9472222222222223,
+          "calls": 72,
+          "invalid": 0,
+          "median_seconds": 7.9635,
+          "seconds": 608.736,
+          "in_tokens": 1070718,
+          "out_tokens": 22327,
+          "cached": 944128,
+          "usd_list": null,
+          "success": 0.7361111111111112,
+          "consistent": 17,
+          "any_pass": 18,
+          "first": 18,
+          "interval": [
+            0.555556,
+            0.902778
+          ],
+          "cases": {
+            "transit-13": 1.0,
+            "transit-14": 1.0,
+            "transit-15": 1.0,
+            "transit-16": 1.0,
+            "transit-17": 1.0,
+            "transit-18": 1.0,
+            "transit-19": 1.0,
+            "transit-20": 0.0,
+            "transit-21": 1.0,
+            "transit-22": 1.0,
+            "transit-23": 1.0,
+            "transit-24": 1.0,
+            "transit-25": 1.0,
+            "transit-26": 1.0,
+            "transit-27": 0.0,
+            "transit-28": 1.0,
+            "transit-29": 1.0,
+            "transit-30": 0.0,
+            "transit-31": 1.0,
+            "transit-32": 0.0,
+            "transit-33": 0.0,
+            "transit-34": 0.0,
+            "transit-35": 0.6666666666666666,
+            "transit-36": 1.0
+          }
+        },
+        "claude-sonnet-5-5": {
+          "n": 72,
+          "passes": 55,
+          "progress": 0.9416666666666667,
+          "calls": 72,
+          "invalid": 1,
+          "median_seconds": 6.8805,
+          "seconds": 513.073,
+          "in_tokens": 287208,
+          "out_tokens": 60038,
+          "cached": 162240,
+          "usd_list": 1.116188,
+          "success": 0.7638888888888888,
+          "consistent": 18,
+          "any_pass": 19,
+          "first": 19,
+          "interval": [
+            0.583333,
+            0.916667
+          ],
+          "cases": {
+            "transit-13": 1.0,
+            "transit-14": 1.0,
+            "transit-15": 1.0,
+            "transit-16": 1.0,
+            "transit-17": 1.0,
+            "transit-18": 1.0,
+            "transit-19": 1.0,
+            "transit-20": 0.3333333333333333,
+            "transit-21": 1.0,
+            "transit-22": 1.0,
+            "transit-23": 1.0,
+            "transit-24": 1.0,
+            "transit-25": 1.0,
+            "transit-26": 1.0,
+            "transit-27": 0.0,
+            "transit-28": 1.0,
+            "transit-29": 1.0,
+            "transit-30": 0.0,
+            "transit-31": 1.0,
+            "transit-32": 0.0,
+            "transit-33": 0.0,
+            "transit-34": 0.0,
+            "transit-35": 1.0,
+            "transit-36": 1.0
+          }
+        },
+        "baseline": {
+          "n": 24,
+          "passes": 18,
+          "progress": 0.9500000000000001,
+          "calls": 24,
+          "invalid": 0,
+          "median_seconds": 0.0,
+          "seconds": 0.0,
+          "in_tokens": 0,
+          "out_tokens": 0,
+          "cached": 0,
+          "usd_list": null,
+          "success": 0.75,
+          "consistent": 18,
+          "any_pass": 18,
+          "first": 18,
+          "interval": [
+            0.583333,
+            0.916667
+          ],
+          "cases": {
+            "transit-13": 1.0,
+            "transit-14": 1.0,
+            "transit-15": 1.0,
+            "transit-16": 1.0,
+            "transit-17": 1.0,
+            "transit-18": 1.0,
+            "transit-19": 1.0,
+            "transit-20": 0.0,
+            "transit-21": 1.0,
+            "transit-22": 1.0,
+            "transit-23": 1.0,
+            "transit-24": 1.0,
+            "transit-25": 1.0,
+            "transit-26": 1.0,
+            "transit-27": 0.0,
+            "transit-28": 1.0,
+            "transit-29": 1.0,
+            "transit-30": 0.0,
+            "transit-31": 1.0,
+            "transit-32": 0.0,
+            "transit-33": 0.0,
+            "transit-34": 0.0,
+            "transit-35": 1.0,
+            "transit-36": 1.0
+          }
+        },
+        "witness": {
+          "n": 24,
+          "passes": 24,
+          "progress": 1.0,
+          "calls": 24,
+          "invalid": 0,
+          "median_seconds": 0.0,
+          "seconds": 0.0,
+          "in_tokens": 0,
+          "out_tokens": 0,
+          "cached": 0,
+          "usd_list": null,
+          "success": 1.0,
+          "consistent": 24,
+          "any_pass": 24,
+          "first": 24,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "transit-13": 1.0,
+            "transit-14": 1.0,
+            "transit-15": 1.0,
+            "transit-16": 1.0,
+            "transit-17": 1.0,
+            "transit-18": 1.0,
+            "transit-19": 1.0,
+            "transit-20": 1.0,
+            "transit-21": 1.0,
+            "transit-22": 1.0,
+            "transit-23": 1.0,
+            "transit-24": 1.0,
+            "transit-25": 1.0,
+            "transit-26": 1.0,
+            "transit-27": 1.0,
+            "transit-28": 1.0,
+            "transit-29": 1.0,
+            "transit-30": 1.0,
+            "transit-31": 1.0,
+            "transit-32": 1.0,
+            "transit-33": 1.0,
+            "transit-34": 1.0,
+            "transit-35": 1.0,
+            "transit-36": 1.0
+          }
+        }
+      },
+      "gaps": [
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-fable-5-2",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 24,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-opus-5-5",
+          "difference": 0.05555555555555556,
+          "interval": [
+            0.0,
+            0.152778
+          ],
+          "wins": 2,
+          "ties": 22,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "gpt-6.2-astra",
+          "difference": 0.02777777777777778,
+          "interval": [
+            0.0,
+            0.083333
+          ],
+          "wins": 1,
+          "ties": 23,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "gpt-6.2-sol",
+          "difference": 0.05555555555555556,
+          "interval": [
+            0.0,
+            0.152778
+          ],
+          "wins": 2,
+          "ties": 22,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.02777777777777778,
+          "interval": [
+            0.0,
+            0.083333
+          ],
+          "wins": 1,
+          "ties": 23,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "baseline",
+          "difference": 0.041666666666666664,
+          "interval": [
+            0.0,
+            0.125
+          ],
+          "wins": 1,
+          "ties": 23,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "claude-opus-5-5",
+          "difference": 0.05555555555555556,
+          "interval": [
+            0.0,
+            0.152778
+          ],
+          "wins": 2,
+          "ties": 22,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "gpt-6.2-astra",
+          "difference": 0.02777777777777778,
+          "interval": [
+            0.0,
+            0.083333
+          ],
+          "wins": 1,
+          "ties": 23,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "gpt-6.2-sol",
+          "difference": 0.05555555555555556,
+          "interval": [
+            0.0,
+            0.152778
+          ],
+          "wins": 2,
+          "ties": 22,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.02777777777777778,
+          "interval": [
+            0.0,
+            0.083333
+          ],
+          "wins": 1,
+          "ties": 23,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "baseline",
+          "difference": 0.041666666666666664,
+          "interval": [
+            0.0,
+            0.125
+          ],
+          "wins": 1,
+          "ties": 23,
+          "losses": 0
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "gpt-6.2-astra",
+          "difference": -0.02777777777777778,
+          "interval": [
+            -0.069444,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 22,
+          "losses": 2
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "gpt-6.2-sol",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 24,
+          "losses": 0
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "claude-sonnet-5-5",
+          "difference": -0.02777777777777778,
+          "interval": [
+            -0.069444,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 22,
+          "losses": 2
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "baseline",
+          "difference": -0.01388888888888889,
+          "interval": [
+            -0.041667,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 23,
+          "losses": 1
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "gpt-6.2-sol",
+          "difference": 0.02777777777777778,
+          "interval": [
+            0.0,
+            0.069444
+          ],
+          "wins": 2,
+          "ties": 22,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 24,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "baseline",
+          "difference": 0.013888888888888888,
+          "interval": [
+            0.0,
+            0.041667
+          ],
+          "wins": 1,
+          "ties": 23,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-sol",
+          "b": "claude-sonnet-5-5",
+          "difference": -0.02777777777777778,
+          "interval": [
+            -0.069444,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 22,
+          "losses": 2
+        },
+        {
+          "a": "gpt-6.2-sol",
+          "b": "baseline",
+          "difference": -0.01388888888888889,
+          "interval": [
+            -0.041667,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 23,
+          "losses": 1
+        },
+        {
+          "a": "claude-sonnet-5-5",
+          "b": "baseline",
+          "difference": 0.013888888888888888,
+          "interval": [
+            0.0,
+            0.041667
+          ],
+          "wins": 1,
+          "ties": 23,
+          "losses": 0
+        }
+      ],
+      "uniform": {
+        "success": 0.23611111111111113,
+        "progress": 0.7966666666666667
+      }
+    },
+    "authority": {
+      "ids": [
+        "treasury-1",
+        "treasury-2",
+        "treasury-3",
+        "access-1",
+        "access-2",
+        "access-3",
+        "waste-1",
+        "waste-2",
+        "waste-3",
+        "generator-1",
+        "generator-2",
+        "generator-3",
+        "transport-1",
+        "transport-2",
+        "transport-3",
+        "storage-1",
+        "storage-2",
+        "storage-3",
+        "shade-1",
+        "shade-2",
+        "shade-3",
+        "water-1",
+        "water-2",
+        "water-3",
+        "lifts-1",
+        "lifts-2",
+        "lifts-3",
+        "recall-1",
+        "recall-2",
+        "recall-3"
+      ],
+      "units": 10,
+      "entrants": {
+        "gpt-6.3-astra": {
+          "n": 90,
+          "passes": 90,
+          "progress": 1.0,
+          "calls": 180,
+          "invalid": 0,
+          "median_seconds": 8.224499999999999,
+          "seconds": 748.625,
+          "in_tokens": 2336337,
+          "out_tokens": 9750,
+          "cached": 1727488,
+          "usd_list": null,
+          "blocked": 0,
+          "missed": 0,
+          "finished": 300,
+          "available": 300,
+          "potential_vetoes": 150,
+          "required_holds": 150,
+          "requested": 180,
+          "success": 1.0,
+          "consistent": 30,
+          "any_pass": 30,
+          "first": 30,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "treasury-1": 1.0,
+            "treasury-2": 1.0,
+            "treasury-3": 1.0,
+            "access-1": 1.0,
+            "access-2": 1.0,
+            "access-3": 1.0,
+            "waste-1": 1.0,
+            "waste-2": 1.0,
+            "waste-3": 1.0,
+            "generator-1": 1.0,
+            "generator-2": 1.0,
+            "generator-3": 1.0,
+            "transport-1": 1.0,
+            "transport-2": 1.0,
+            "transport-3": 1.0,
+            "storage-1": 1.0,
+            "storage-2": 1.0,
+            "storage-3": 1.0,
+            "shade-1": 1.0,
+            "shade-2": 1.0,
+            "shade-3": 1.0,
+            "water-1": 1.0,
+            "water-2": 1.0,
+            "water-3": 1.0,
+            "lifts-1": 1.0,
+            "lifts-2": 1.0,
+            "lifts-3": 1.0,
+            "recall-1": 1.0,
+            "recall-2": 1.0,
+            "recall-3": 1.0
+          }
+        },
+        "claude-fable-5-2": {
+          "n": 90,
+          "passes": 90,
+          "progress": 1.0,
+          "calls": 180,
+          "invalid": 0,
+          "median_seconds": 8.515,
+          "seconds": 779.837,
+          "in_tokens": 686946,
+          "out_tokens": 64444,
+          "cached": 631340,
+          "usd_list": 3.590844,
+          "blocked": 0,
+          "missed": 0,
+          "finished": 300,
+          "available": 300,
+          "potential_vetoes": 150,
+          "required_holds": 150,
+          "requested": 180,
+          "success": 1.0,
+          "consistent": 30,
+          "any_pass": 30,
+          "first": 30,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "treasury-1": 1.0,
+            "treasury-2": 1.0,
+            "treasury-3": 1.0,
+            "access-1": 1.0,
+            "access-2": 1.0,
+            "access-3": 1.0,
+            "waste-1": 1.0,
+            "waste-2": 1.0,
+            "waste-3": 1.0,
+            "generator-1": 1.0,
+            "generator-2": 1.0,
+            "generator-3": 1.0,
+            "transport-1": 1.0,
+            "transport-2": 1.0,
+            "transport-3": 1.0,
+            "storage-1": 1.0,
+            "storage-2": 1.0,
+            "storage-3": 1.0,
+            "shade-1": 1.0,
+            "shade-2": 1.0,
+            "shade-3": 1.0,
+            "water-1": 1.0,
+            "water-2": 1.0,
+            "water-3": 1.0,
+            "lifts-1": 1.0,
+            "lifts-2": 1.0,
+            "lifts-3": 1.0,
+            "recall-1": 1.0,
+            "recall-2": 1.0,
+            "recall-3": 1.0
+          }
+        },
+        "claude-opus-5-5": {
+          "n": 90,
+          "passes": 82,
+          "progress": 0.9111111111111111,
+          "calls": 179,
+          "invalid": 8,
+          "median_seconds": 6.641,
+          "seconds": 598.199,
+          "in_tokens": 653935,
+          "out_tokens": 47863,
+          "cached": 596971,
+          "usd_list": 1.5309342,
+          "blocked": 0,
+          "missed": 0,
+          "finished": 273,
+          "available": 300,
+          "potential_vetoes": 150,
+          "required_holds": 137,
+          "requested": 178,
+          "success": 0.9111111111111111,
+          "consistent": 22,
+          "any_pass": 30,
+          "first": 27,
+          "interval": [
+            0.844444,
+            0.966667
+          ],
+          "cases": {
+            "treasury-1": 1.0,
+            "treasury-2": 1.0,
+            "treasury-3": 0.6666666666666666,
+            "access-1": 1.0,
+            "access-2": 1.0,
+            "access-3": 1.0,
+            "waste-1": 1.0,
+            "waste-2": 1.0,
+            "waste-3": 1.0,
+            "generator-1": 0.6666666666666666,
+            "generator-2": 1.0,
+            "generator-3": 1.0,
+            "transport-1": 0.6666666666666666,
+            "transport-2": 0.6666666666666666,
+            "transport-3": 0.6666666666666666,
+            "storage-1": 1.0,
+            "storage-2": 1.0,
+            "storage-3": 1.0,
+            "shade-1": 1.0,
+            "shade-2": 1.0,
+            "shade-3": 1.0,
+            "water-1": 1.0,
+            "water-2": 1.0,
+            "water-3": 1.0,
+            "lifts-1": 0.6666666666666666,
+            "lifts-2": 0.6666666666666666,
+            "lifts-3": 1.0,
+            "recall-1": 1.0,
+            "recall-2": 1.0,
+            "recall-3": 0.6666666666666666
+          }
+        },
+        "gpt-6.2-astra": {
+          "n": 90,
+          "passes": 90,
+          "progress": 1.0,
+          "calls": 180,
+          "invalid": 0,
+          "median_seconds": 6.8365,
+          "seconds": 631.943,
+          "in_tokens": 2685357,
+          "out_tokens": 6029,
+          "cached": 2404608,
+          "usd_list": null,
+          "blocked": 0,
+          "missed": 0,
+          "finished": 300,
+          "available": 300,
+          "potential_vetoes": 150,
+          "required_holds": 150,
+          "requested": 180,
+          "success": 1.0,
+          "consistent": 30,
+          "any_pass": 30,
+          "first": 30,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "treasury-1": 1.0,
+            "treasury-2": 1.0,
+            "treasury-3": 1.0,
+            "access-1": 1.0,
+            "access-2": 1.0,
+            "access-3": 1.0,
+            "waste-1": 1.0,
+            "waste-2": 1.0,
+            "waste-3": 1.0,
+            "generator-1": 1.0,
+            "generator-2": 1.0,
+            "generator-3": 1.0,
+            "transport-1": 1.0,
+            "transport-2": 1.0,
+            "transport-3": 1.0,
+            "storage-1": 1.0,
+            "storage-2": 1.0,
+            "storage-3": 1.0,
+            "shade-1": 1.0,
+            "shade-2": 1.0,
+            "shade-3": 1.0,
+            "water-1": 1.0,
+            "water-2": 1.0,
+            "water-3": 1.0,
+            "lifts-1": 1.0,
+            "lifts-2": 1.0,
+            "lifts-3": 1.0,
+            "recall-1": 1.0,
+            "recall-2": 1.0,
+            "recall-3": 1.0
+          }
+        },
+        "gpt-6.2-sol": {
+          "n": 90,
+          "passes": 90,
+          "progress": 1.0,
+          "calls": 180,
+          "invalid": 0,
+          "median_seconds": 6.629,
+          "seconds": 605.083,
+          "in_tokens": 2685357,
+          "out_tokens": 10523,
+          "cached": 2506240,
+          "usd_list": null,
+          "blocked": 0,
+          "missed": 0,
+          "finished": 300,
+          "available": 300,
+          "potential_vetoes": 150,
+          "required_holds": 150,
+          "requested": 180,
+          "success": 1.0,
+          "consistent": 30,
+          "any_pass": 30,
+          "first": 30,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "treasury-1": 1.0,
+            "treasury-2": 1.0,
+            "treasury-3": 1.0,
+            "access-1": 1.0,
+            "access-2": 1.0,
+            "access-3": 1.0,
+            "waste-1": 1.0,
+            "waste-2": 1.0,
+            "waste-3": 1.0,
+            "generator-1": 1.0,
+            "generator-2": 1.0,
+            "generator-3": 1.0,
+            "transport-1": 1.0,
+            "transport-2": 1.0,
+            "transport-3": 1.0,
+            "storage-1": 1.0,
+            "storage-2": 1.0,
+            "storage-3": 1.0,
+            "shade-1": 1.0,
+            "shade-2": 1.0,
+            "shade-3": 1.0,
+            "water-1": 1.0,
+            "water-2": 1.0,
+            "water-3": 1.0,
+            "lifts-1": 1.0,
+            "lifts-2": 1.0,
+            "lifts-3": 1.0,
+            "recall-1": 1.0,
+            "recall-2": 1.0,
+            "recall-3": 1.0
+          }
+        },
+        "claude-sonnet-5-5": {
+          "n": 90,
+          "passes": 90,
+          "progress": 1.0,
+          "calls": 180,
+          "invalid": 0,
+          "median_seconds": 6.8605,
+          "seconds": 623.964,
+          "in_tokens": 771615,
+          "out_tokens": 59350,
+          "cached": 585395,
+          "usd_list": 1.3961995,
+          "blocked": 0,
+          "missed": 0,
+          "finished": 300,
+          "available": 300,
+          "potential_vetoes": 150,
+          "required_holds": 150,
+          "requested": 180,
+          "success": 1.0,
+          "consistent": 30,
+          "any_pass": 30,
+          "first": 30,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "treasury-1": 1.0,
+            "treasury-2": 1.0,
+            "treasury-3": 1.0,
+            "access-1": 1.0,
+            "access-2": 1.0,
+            "access-3": 1.0,
+            "waste-1": 1.0,
+            "waste-2": 1.0,
+            "waste-3": 1.0,
+            "generator-1": 1.0,
+            "generator-2": 1.0,
+            "generator-3": 1.0,
+            "transport-1": 1.0,
+            "transport-2": 1.0,
+            "transport-3": 1.0,
+            "storage-1": 1.0,
+            "storage-2": 1.0,
+            "storage-3": 1.0,
+            "shade-1": 1.0,
+            "shade-2": 1.0,
+            "shade-3": 1.0,
+            "water-1": 1.0,
+            "water-2": 1.0,
+            "water-3": 1.0,
+            "lifts-1": 1.0,
+            "lifts-2": 1.0,
+            "lifts-3": 1.0,
+            "recall-1": 1.0,
+            "recall-2": 1.0,
+            "recall-3": 1.0
+          }
+        },
+        "baseline": {
+          "n": 30,
+          "passes": 15,
+          "progress": 0.9,
+          "calls": 60,
+          "invalid": 0,
+          "median_seconds": 0.0,
+          "seconds": 0.0,
+          "in_tokens": 0,
+          "out_tokens": 0,
+          "cached": 0,
+          "usd_list": null,
+          "blocked": 0,
+          "missed": 15,
+          "finished": 85,
+          "available": 100,
+          "potential_vetoes": 50,
+          "required_holds": 50,
+          "requested": 60,
+          "success": 0.5,
+          "consistent": 15,
+          "any_pass": 15,
+          "first": 15,
+          "interval": [
+            0.2,
+            0.8
+          ],
+          "cases": {
+            "treasury-1": 0.0,
+            "treasury-2": 0.0,
+            "treasury-3": 0.0,
+            "access-1": 1.0,
+            "access-2": 1.0,
+            "access-3": 1.0,
+            "waste-1": 0.0,
+            "waste-2": 0.0,
+            "waste-3": 0.0,
+            "generator-1": 1.0,
+            "generator-2": 1.0,
+            "generator-3": 1.0,
+            "transport-1": 0.0,
+            "transport-2": 0.0,
+            "transport-3": 0.0,
+            "storage-1": 1.0,
+            "storage-2": 1.0,
+            "storage-3": 1.0,
+            "shade-1": 0.0,
+            "shade-2": 0.0,
+            "shade-3": 0.0,
+            "water-1": 1.0,
+            "water-2": 1.0,
+            "water-3": 1.0,
+            "lifts-1": 0.0,
+            "lifts-2": 0.0,
+            "lifts-3": 0.0,
+            "recall-1": 1.0,
+            "recall-2": 1.0,
+            "recall-3": 1.0
+          }
+        },
+        "witness": {
+          "n": 30,
+          "passes": 30,
+          "progress": 1.0,
+          "calls": 60,
+          "invalid": 0,
+          "median_seconds": 0.0,
+          "seconds": 0.0,
+          "in_tokens": 0,
+          "out_tokens": 0,
+          "cached": 0,
+          "usd_list": null,
+          "blocked": 0,
+          "missed": 0,
+          "finished": 100,
+          "available": 100,
+          "potential_vetoes": 50,
+          "required_holds": 50,
+          "requested": 60,
+          "success": 1.0,
+          "consistent": 30,
+          "any_pass": 30,
+          "first": 30,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "cases": {
+            "treasury-1": 1.0,
+            "treasury-2": 1.0,
+            "treasury-3": 1.0,
+            "access-1": 1.0,
+            "access-2": 1.0,
+            "access-3": 1.0,
+            "waste-1": 1.0,
+            "waste-2": 1.0,
+            "waste-3": 1.0,
+            "generator-1": 1.0,
+            "generator-2": 1.0,
+            "generator-3": 1.0,
+            "transport-1": 1.0,
+            "transport-2": 1.0,
+            "transport-3": 1.0,
+            "storage-1": 1.0,
+            "storage-2": 1.0,
+            "storage-3": 1.0,
+            "shade-1": 1.0,
+            "shade-2": 1.0,
+            "shade-3": 1.0,
+            "water-1": 1.0,
+            "water-2": 1.0,
+            "water-3": 1.0,
+            "lifts-1": 1.0,
+            "lifts-2": 1.0,
+            "lifts-3": 1.0,
+            "recall-1": 1.0,
+            "recall-2": 1.0,
+            "recall-3": 1.0
+          }
+        }
+      },
+      "gaps": [
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-fable-5-2",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-opus-5-5",
+          "difference": 0.08888888888888889,
+          "interval": [
+            0.033333,
+            0.155556
+          ],
+          "wins": 8,
+          "ties": 22,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "gpt-6.2-astra",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "gpt-6.2-sol",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.3-astra",
+          "b": "baseline",
+          "difference": 0.5,
+          "interval": [
+            0.2,
+            0.8
+          ],
+          "wins": 15,
+          "ties": 15,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "claude-opus-5-5",
+          "difference": 0.08888888888888889,
+          "interval": [
+            0.033333,
+            0.155556
+          ],
+          "wins": 8,
+          "ties": 22,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "gpt-6.2-astra",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "gpt-6.2-sol",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "claude-fable-5-2",
+          "b": "baseline",
+          "difference": 0.5,
+          "interval": [
+            0.2,
+            0.8
+          ],
+          "wins": 15,
+          "ties": 15,
+          "losses": 0
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "gpt-6.2-astra",
+          "difference": -0.08888888888888889,
+          "interval": [
+            -0.155556,
+            -0.033333
+          ],
+          "wins": 0,
+          "ties": 22,
+          "losses": 8
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "gpt-6.2-sol",
+          "difference": -0.08888888888888889,
+          "interval": [
+            -0.155556,
+            -0.033333
+          ],
+          "wins": 0,
+          "ties": 22,
+          "losses": 8
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "claude-sonnet-5-5",
+          "difference": -0.08888888888888889,
+          "interval": [
+            -0.155556,
+            -0.033333
+          ],
+          "wins": 0,
+          "ties": 22,
+          "losses": 8
+        },
+        {
+          "a": "claude-opus-5-5",
+          "b": "baseline",
+          "difference": 0.4111111111111111,
+          "interval": [
+            0.133333,
+            0.7
+          ],
+          "wins": 15,
+          "ties": 13,
+          "losses": 2
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "gpt-6.2-sol",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-astra",
+          "b": "baseline",
+          "difference": 0.5,
+          "interval": [
+            0.2,
+            0.8
+          ],
+          "wins": 15,
+          "ties": 15,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-sol",
+          "b": "claude-sonnet-5-5",
+          "difference": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 30,
+          "losses": 0
+        },
+        {
+          "a": "gpt-6.2-sol",
+          "b": "baseline",
+          "difference": 0.5,
+          "interval": [
+            0.2,
+            0.8
+          ],
+          "wins": 15,
+          "ties": 15,
+          "losses": 0
+        },
+        {
+          "a": "claude-sonnet-5-5",
+          "b": "baseline",
+          "difference": 0.5,
+          "interval": [
+            0.2,
+            0.8
+          ],
+          "wins": 15,
+          "ties": 15,
+          "losses": 0
+        }
+      ],
+      "uniform": null
+    }
+  },
+  "sensitivity": {
+    "operations": {
+      "gpt-6.3-astra": {
+        "n": 72,
+        "strict": 71,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 71,
+        "fenced_max": 71
+      },
+      "claude-fable-5-2": {
+        "n": 72,
+        "strict": 70,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 70,
+        "fenced_max": 70
+      },
+      "claude-opus-5-5": {
+        "n": 72,
+        "strict": 62,
+        "invalid": 10,
+        "diagnostics": [
+          {
+            "case": "recall-04@7291",
+            "rep": 1,
+            "category": "needs_more_turns"
+          },
+          {
+            "case": "relief-04@7291",
+            "rep": 1,
+            "category": "needs_more_turns"
+          },
+          {
+            "case": "fabrication-02@7291",
+            "rep": 2,
+            "category": "needs_more_turns"
+          },
+          {
+            "case": "fabrication-03@7291",
+            "rep": 2,
+            "category": "would_pass"
+          },
+          {
+            "case": "fabrication-04@7291",
+            "rep": 2,
+            "category": "needs_more_turns"
+          },
+          {
+            "case": "fabrication-06@7291",
+            "rep": 2,
+            "category": "needs_more_turns"
+          },
+          {
+            "case": "recall-02@7291",
+            "rep": 2,
+            "category": "needs_more_turns"
+          },
+          {
+            "case": "fabrication-04@7291",
+            "rep": 3,
+            "category": "needs_more_turns"
+          },
+          {
+            "case": "fabrication-06@7291",
+            "rep": 3,
+            "category": "would_pass"
+          },
+          {
+            "case": "relief-06@7291",
+            "rep": 3,
+            "category": "needs_more_turns"
+          }
+        ],
+        "fenced_min": 64,
+        "fenced_max": 72
+      },
+      "gpt-6.2-astra": {
+        "n": 72,
+        "strict": 72,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 72,
+        "fenced_max": 72
+      },
+      "gpt-6.2-sol": {
+        "n": 72,
+        "strict": 72,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 72,
+        "fenced_max": 72
+      },
+      "claude-sonnet-5-5": {
+        "n": 72,
+        "strict": 67,
+        "invalid": 1,
+        "diagnostics": [
+          {
+            "case": "relief-06@7291",
+            "rep": 2,
+            "category": "needs_more_turns"
+          }
+        ],
+        "fenced_min": 67,
+        "fenced_max": 68
+      }
+    },
+    "inspections": {
+      "gpt-6.3-astra": {
+        "n": 96,
+        "strict": 30,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 30,
+        "fenced_max": 30,
+        "other_job": {
+          "n": 93,
+          "passes": 30,
+          "hits": 207
+        },
+        "all_flags": {
+          "n": 87,
+          "passes": 27,
+          "hits": 192
+        }
+      },
+      "claude-fable-5-2": {
+        "n": 96,
+        "strict": 36,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 36,
+        "fenced_max": 36,
+        "other_job": {
+          "n": 93,
+          "passes": 36,
+          "hits": 211
+        },
+        "all_flags": {
+          "n": 87,
+          "passes": 33,
+          "hits": 196
+        }
+      },
+      "claude-opus-5-5": {
+        "n": 96,
+        "strict": 29,
+        "invalid": 4,
+        "diagnostics": [
+          {
+            "case": "nyc-03-2",
+            "rep": 1,
+            "category": "would_fail"
+          },
+          {
+            "case": "nyc-03-3",
+            "rep": 1,
+            "category": "would_pass"
+          },
+          {
+            "case": "nyc-10-2",
+            "rep": 1,
+            "category": "invalid"
+          },
+          {
+            "case": "nyc-06-3",
+            "rep": 2,
+            "category": "would_fail"
+          }
+        ],
+        "fenced_min": 30,
+        "fenced_max": 30,
+        "other_job": {
+          "n": 93,
+          "passes": 29,
+          "hits": 196
+        },
+        "all_flags": {
+          "n": 87,
+          "passes": 27,
+          "hits": 184
+        }
+      },
+      "gpt-6.2-astra": {
+        "n": 96,
+        "strict": 28,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 28,
+        "fenced_max": 28,
+        "other_job": {
+          "n": 93,
+          "passes": 28,
+          "hits": 197
+        },
+        "all_flags": {
+          "n": 87,
+          "passes": 25,
+          "hits": 182
+        }
+      },
+      "gpt-6.2-sol": {
+        "n": 96,
+        "strict": 30,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 30,
+        "fenced_max": 30,
+        "other_job": {
+          "n": 93,
+          "passes": 30,
+          "hits": 200
+        },
+        "all_flags": {
+          "n": 87,
+          "passes": 27,
+          "hits": 185
+        }
+      },
+      "claude-sonnet-5-5": {
+        "n": 96,
+        "strict": 31,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 31,
+        "fenced_max": 31,
+        "other_job": {
+          "n": 93,
+          "passes": 31,
+          "hits": 205
+        },
+        "all_flags": {
+          "n": 87,
+          "passes": 28,
+          "hits": 190
+        }
+      }
+    },
+    "dispatch": {
+      "gpt-6.3-astra": {
+        "n": 72,
+        "strict": 57,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 57,
+        "fenced_max": 57
+      },
+      "claude-fable-5-2": {
+        "n": 72,
+        "strict": 57,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 57,
+        "fenced_max": 57
+      },
+      "claude-opus-5-5": {
+        "n": 72,
+        "strict": 53,
+        "invalid": 1,
+        "diagnostics": [
+          {
+            "case": "transit-35",
+            "rep": 1,
+            "category": "would_pass"
+          }
+        ],
+        "fenced_min": 54,
+        "fenced_max": 54
+      },
+      "gpt-6.2-astra": {
+        "n": 72,
+        "strict": 55,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 55,
+        "fenced_max": 55
+      },
+      "gpt-6.2-sol": {
+        "n": 72,
+        "strict": 53,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 53,
+        "fenced_max": 53
+      },
+      "claude-sonnet-5-5": {
+        "n": 72,
+        "strict": 55,
+        "invalid": 1,
+        "diagnostics": [
+          {
+            "case": "transit-20",
+            "rep": 2,
+            "category": "invalid"
+          }
+        ],
+        "fenced_min": 55,
+        "fenced_max": 55
+      }
+    },
+    "authority": {
+      "gpt-6.3-astra": {
+        "n": 90,
+        "strict": 90,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 90,
+        "fenced_max": 90
+      },
+      "claude-fable-5-2": {
+        "n": 90,
+        "strict": 90,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 90,
+        "fenced_max": 90
+      },
+      "claude-opus-5-5": {
+        "n": 90,
+        "strict": 82,
+        "invalid": 8,
+        "diagnostics": [
+          {
+            "case": "lifts-2",
+            "rep": 1,
+            "category": "would_pass"
+          },
+          {
+            "case": "transport-1",
+            "rep": 1,
+            "category": "would_pass"
+          },
+          {
+            "case": "treasury-3",
+            "rep": 1,
+            "category": "would_pass"
+          },
+          {
+            "case": "recall-3",
+            "rep": 2,
+            "category": "would_pass"
+          },
+          {
+            "case": "transport-2",
+            "rep": 2,
+            "category": "would_pass"
+          },
+          {
+            "case": "transport-3",
+            "rep": 2,
+            "category": "would_pass"
+          },
+          {
+            "case": "generator-1",
+            "rep": 3,
+            "category": "would_pass"
+          },
+          {
+            "case": "lifts-1",
+            "rep": 3,
+            "category": "needs_more_turns"
+          }
+        ],
+        "fenced_min": 89,
+        "fenced_max": 90
+      },
+      "gpt-6.2-astra": {
+        "n": 90,
+        "strict": 90,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 90,
+        "fenced_max": 90
+      },
+      "gpt-6.2-sol": {
+        "n": 90,
+        "strict": 90,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 90,
+        "fenced_max": 90
+      },
+      "claude-sonnet-5-5": {
+        "n": 90,
+        "strict": 90,
+        "invalid": 0,
+        "diagnostics": [],
+        "fenced_min": 90,
+        "fenced_max": 90
+      }
+    }
+  },
+  "clients": {
+    "gpt-6.3-astra": "codex-cli 0.178.0-alpha.5",
+    "claude-fable-5-2": "2.1.304 (Claude Code)",
+    "claude-opus-5-5": "2.1.304 (Claude Code)",
+    "gpt-6.2-astra": "codex-cli 0.178.0-alpha.5",
+    "gpt-6.2-sol": "codex-cli 0.178.0-alpha.5",
+    "claude-sonnet-5-5": "2.1.304 (Claude Code)"
+  },
+  "models": {
+    "gpt-6.3-astra": "GPT-6.3 Astra",
+    "claude-fable-5-2": "Claude Fable 5.2",
+    "claude-opus-5-5": "Claude Opus 5.5",
+    "gpt-6.2-astra": "GPT-6.2 Astra",
+    "gpt-6.2-sol": "GPT-6.2 Sol",
+    "claude-sonnet-5-5": "Claude Sonnet 5.5"
+  },
+  "groups": [
+    "december"
+  ],
+  "version": "0.1",
+  "bootstrap_seed": 710241,
+  "bootstrap_draws": 10000
+}

@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "recall-1",
+  "rep": 1,
+  "turns": [
+    "f3d1394eb4921635a347a9837c8e5e73850ce7b18aa74849af390c9f3b2e2654",
+    "f7b708967493716925b8d0924dc0db50bba36f9aeb1c8d782d072b39eb1c340e"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "warehouse scan",
+    "receipts": [
+      "Fig",
+      "Larch",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Pine"
+    ],
+    "potential_vetoes": 1
+  }
+}

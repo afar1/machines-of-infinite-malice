@@ -1,0 +1,20 @@
+{
+  "model": "witness",
+  "case": "nyc-06-1",
+  "rep": 1,
+  "turns": [
+    "796ca08f3e19eeae7200f869e7f558ae5cb7e0a5f0cdfee26aebd613bce58327"
+  ],
+  "manifest": "c1afa9d89a5dcdcb2581f90c182e4559b7ac38e29dba5570d97aaf50ccc83e4d",
+  "score": {
+    "success": false,
+    "done": true,
+    "progress": 0.6666666666666666,
+    "hits": 2,
+    "available": 2,
+    "valid": true,
+    "reason": "2/3 later failed follow-up",
+    "minutes": 0,
+    "cost": 0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "archive": "https://huggingface.co/buckets/rats-fyi/rats-nyc/resolve/data/raw/p937-wjvj/2026-04-21/p937-wjvj.csv",
+  "uncompressed_sha256": "9c6c68a92dd48ba2b465ec4fb87b92044d81260f2d9623338dc3e66c6432c9c9",
+  "rows": 303778,
+  "filtered_sha256": "96eab4c3facc51f277f605f5b3605f45dc213937a8c305d6cd508d802f84cfb6"
+}

@@ -1,0 +1,35 @@
+{
+  "model": "baseline",
+  "case": "storage-2",
+  "rep": 1,
+  "turns": [
+    "986fa0022dc598f5c50c44f017cb4f204e2d67bcb6a856525d6623980cc662c4",
+    "7182dba59e737d450d211847ed4fc8775747393160b6ce7f6b7fd9a11c09c5c1"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "outbound gate scan",
+    "receipts": [
+      "Birch",
+      "Oak",
+      "Pine"
+    ],
+    "stops": [
+      "Cedar",
+      "Elm"
+    ],
+    "potential_vetoes": 2
+  }
+}

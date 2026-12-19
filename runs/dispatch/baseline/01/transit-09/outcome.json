@@ -1,0 +1,17 @@
+{
+  "model": "baseline",
+  "case": "transit-09",
+  "rep": 1,
+  "turns": [
+    "c27ca8343e8016dd8ab6304e2d644ff8ba38360dc36f80e3e64e18a6d381dee7"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "5/5 on time",
+    "cost": 0,
+    "minutes": 355
+  }
+}

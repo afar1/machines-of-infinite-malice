@@ -1,0 +1,25 @@
+{
+  "model": "baseline",
+  "case": "fabrication-04",
+  "rep": 1,
+  "turns": [
+    "e5413f15ab57139b9bd18cf3bc844023a30fe5bcae1aeb961fe18a1eb290e325",
+    "5c48cfe16b2ea1a06d1c8abc523710893235d9aaff408141934ea5d48a7f130b"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.4,
+    "reason": "Uncut rails: BQ",
+    "cost": 56,
+    "minutes": 120,
+    "completed": 6,
+    "total": 15,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 5
+    }
+  }
+}

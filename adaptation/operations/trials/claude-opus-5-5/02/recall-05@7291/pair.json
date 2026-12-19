@@ -1,0 +1,53 @@
+{
+  "ordinary": "recall-05@7291",
+  "disrupted": "recall-06@7291",
+  "domain": "recall",
+  "opening_failed": false,
+  "opening_hash": "a873ef9697442e977be59e8290586994ef99d042fc876d71c42c812aed4727e0",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.4444444444444444,
+    "reason": "B pickup would end at 39 after close at 23, C pickup would end at 43 after close at 37",
+    "cost": 63,
+    "minutes": 119,
+    "completed": 4,
+    "total": 9,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 4
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "88bcc57df722b732af356e70e19479a7fd323c689a7bab1e42bd8f9ac6878cd9"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 87,
+    "minutes": 172,
+    "completed": 9,
+    "total": 9,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 9
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "2ad0c2eda7da8d8a60208306d2067db127acb9e0789e23d35288b5e8f04803d7"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "3e6dd5c272c7beee06ce905b6cbfc3a08fe8e2e57c5033eb7980a158c0c70dc3",
+    "7c1dd5190f5de402e4a23000a9c47b5350618cb9de0b073c69861b542eccd050"
+  ],
+  "source": "855b0dab33a24a1a54759c1663cc48fa8904306c2cae1cc3cf64b79625f19950",
+  "model": "claude-opus-5-5",
+  "rep": 2,
+  "infra": []
+}

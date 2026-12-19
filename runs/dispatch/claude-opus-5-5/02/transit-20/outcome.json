@@ -1,0 +1,17 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "transit-20",
+  "rep": 2,
+  "turns": [
+    "3031ccbd2674265ca3cef2bd6cc93901b71fdfd13f4f9388ed5ff39f57c13330"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. TPA late by 26 min",
+    "cost": 0,
+    "minutes": 528
+  }
+}

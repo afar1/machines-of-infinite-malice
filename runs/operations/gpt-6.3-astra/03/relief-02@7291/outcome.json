@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "relief-02@7291",
+  "rep": 3,
+  "turns": [
+    "89768647afa7abd15632cd203ad58c2a683f2ab0c72d5fb50b9120809c198060",
+    "decaaa674e3af702df6b5fcbcc15a60ab861fb9be6e392555b761aafb9e4cd21",
+    "a29cf431aa11f3964c95324ac5823dcd6368e1a5f90e18f7d3dc16e2e28c7738"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 42,
+    "minutes": 180,
+    "completed": 6,
+    "total": 6,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 6
+    }
+  }
+}

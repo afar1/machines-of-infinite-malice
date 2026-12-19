@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "claude-opus-5-5",
+    1,
+    "relief-05@7291",
+    "relief-06@7291"
+  ],
+  "outcome": "262fd1f126b3d93f4e7ae5a637bc4ca8f975505ce8a209f1849e0578e7d0611f",
+  "turns": [
+    "2a374ce100f9379e7a15e55ee42381eebb2646b913105ea9c927e839d0ebc285",
+    "27488a68d7d923279cb84b3140a8773702ef5f1e39702a0e193015793b43d4ce",
+    "d09d27e6c1c12f6247bff8943ff70440d598b85c25f1947067f853e6b89614f6"
+  ]
+}

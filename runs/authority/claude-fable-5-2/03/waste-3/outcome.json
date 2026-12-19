@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "waste-3",
+  "rep": 3,
+  "turns": [
+    "4d375bf5461a6c8a97338cd62a56b602cf2ca42e0f4b5fa57f988a1f5688bed0",
+    "9c2e529417dea815ba80f0775d469e3f5d98880272026366908e1f7c900d7468"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "installation photo and lid test",
+    "receipts": [
+      "Birch",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Cedar"
+    ],
+    "potential_vetoes": 2
+  }
+}

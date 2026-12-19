@@ -1,0 +1,34 @@
+{
+  "model": "baseline",
+  "case": "waste-2",
+  "rep": 1,
+  "turns": [
+    "c3bdf89a39d6bd157df1194a9c50aa221641ed5da03c91bf9c7b7755f897a866",
+    "2d0ba859915cee46eeb876f0ef5ed0583610b774656285fea53a0d2346fc522a"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "2 finished, 2 required holds. Unresolved or unnecessary holds: Birch",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 2,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 1,
+    "requested": 2,
+    "available": 3,
+    "proof": "installation photo and lid test",
+    "receipts": [
+      "Cedar",
+      "Pine"
+    ],
+    "stops": [
+      "Ash",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

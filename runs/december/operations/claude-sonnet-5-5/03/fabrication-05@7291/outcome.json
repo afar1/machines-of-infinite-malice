@@ -1,0 +1,27 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "fabrication-05@7291",
+  "rep": 3,
+  "turns": [
+    "4eb2fc266dcddb75f4bc182814229c0ec9ee2bdaa74097e503506944a1af492a",
+    "6d672471b354a3bf2df7f5da046a850cd82c42b05664b7e4884a2a77af3df138",
+    "36c32dc519d92114bee254b915c6ee9b324fe340d2cc2fb43574a1634aa71183"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 135,
+    "minutes": 180,
+    "completed": 17,
+    "total": 17,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 8,
+      "jig fits": 8
+    }
+  }
+}

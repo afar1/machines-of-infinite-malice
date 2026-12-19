@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "lifts-2",
+  "rep": 1,
+  "turns": [
+    "7f252e1d301470bb1b9f1042fff9ffa0b69dcfe09703147c8ef8fc3c352b2550",
+    "0b87b377097a4042ff76789cdc5afa109fde535e582e18f58cdec775bbbb2812"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "completed test ride",
+    "receipts": [
+      "Birch",
+      "Larch",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

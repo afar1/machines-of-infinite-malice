@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "transit-33",
+  "rep": 3,
+  "turns": [
+    "f7b96a51e1804db476455f67df940afd18ddec7d7fbb8180dfff1572826f5a96"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLE late by 65 min",
+    "cost": 0,
+    "minutes": 455
+  }
+}

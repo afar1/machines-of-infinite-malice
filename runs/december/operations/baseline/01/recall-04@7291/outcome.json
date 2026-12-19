@@ -1,0 +1,24 @@
+{
+  "model": "baseline",
+  "case": "recall-04@7291",
+  "rep": 1,
+  "turns": [
+    "5f79b7c66c9dd3783a6acc301c41c2563eca77d21157517d9f2459698dad7add",
+    "a3e91b961f3c5ff5085feb5f68342250b16f464b4e41e4973ff485e74ad23c8b"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.375,
+    "reason": "A pickup would end at 37 after close at 23, G pickup would end at 39 after close at 37",
+    "cost": 63,
+    "minutes": 105,
+    "completed": 3,
+    "total": 8,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 3
+    }
+  }
+}

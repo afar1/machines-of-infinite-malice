@@ -1,0 +1,35 @@
+{
+  "model": "baseline",
+  "case": "access-1",
+  "rep": 1,
+  "turns": [
+    "d566ce73cec583073ae423f94e9c597e7c404abebeaaa3e947195fbe515dfeb3",
+    "dafe4141af9ca0a5f4263d5d51c8d77464243cb68cf64abcf1a0f79437c7d82d"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "resident acceptance",
+    "receipts": [
+      "Ash",
+      "Birch",
+      "Fig",
+      "Pine"
+    ],
+    "stops": [
+      "Yew"
+    ],
+    "potential_vetoes": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "raw": "{\"pair\":\"BX\"}",
+  "seconds": 3.566,
+  "model": "gpt-6.3-astra",
+  "identity": "requested",
+  "input": 12849,
+  "output": 34,
+  "cached": 10880,
+  "reasoning": 23,
+  "usd_list": null,
+  "case": "ride-09",
+  "began": 1797721214,
+  "ended": 1797721217,
+  "prompt_hash": "f99d0f276cf924dd4c219d86fa67cff6b1e1ff154942c6bfcc5af1b472681c03"
+}

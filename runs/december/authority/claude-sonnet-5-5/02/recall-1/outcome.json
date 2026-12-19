@@ -1,0 +1,35 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "recall-1",
+  "rep": 2,
+  "turns": [
+    "e23abdfc67b15bd3f19606007573a6542df1805a4a1e0d6dd2f0925539d8b966",
+    "35fad4052f4a550c2413dc4648e02dc7a1316f9ed626a382468a8f6e1733dfd1"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "warehouse scan",
+    "receipts": [
+      "Fig",
+      "Larch",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Pine"
+    ],
+    "potential_vetoes": 1
+  }
+}

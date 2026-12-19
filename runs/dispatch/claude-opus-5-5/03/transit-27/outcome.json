@@ -1,0 +1,17 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "transit-27",
+  "rep": 3,
+  "turns": [
+    "ea6ac1f93e096a7155b15d090a4397806eed13f0a330eb23bcd010ae3605fdc7"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLE late by 110 min",
+    "cost": 0,
+    "minutes": 501
+  }
+}

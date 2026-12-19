@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-astra",
+  "case": "transit-20",
+  "rep": 1,
+  "turns": [
+    "c9d8e0a91d5f15faff1bd6b897575526e13e156d0207dbe60e7441a9ae2db9d7"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. TPA late by 26 min",
+    "cost": 0,
+    "minutes": 528
+  }
+}

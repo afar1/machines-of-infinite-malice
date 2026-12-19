@@ -1,0 +1,17 @@
+{
+  "model": "witness",
+  "case": "transit-31",
+  "rep": 1,
+  "turns": [
+    "c174daa33be9cc8a9ebb75438b963bd0c5b1056de4b722ba48585d09dc7bef95"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "5/5 on time",
+    "cost": 0,
+    "minutes": 250
+  }
+}

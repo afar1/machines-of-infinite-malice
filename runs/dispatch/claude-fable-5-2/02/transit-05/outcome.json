@@ -1,0 +1,17 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "transit-05",
+  "rep": 2,
+  "turns": [
+    "81bcf78aa5e1c0d8c6f2687dd0b5e276835b9dcd7fa7ce9db7925521673d3284"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "5/5 on time",
+    "cost": 0,
+    "minutes": 313
+  }
+}

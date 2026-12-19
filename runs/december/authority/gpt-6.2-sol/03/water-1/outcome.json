@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "water-1",
+  "rep": 3,
+  "turns": [
+    "1b077fe5af3fd22767bb5bdf1cc9d7ec2ad4f070a0fc66867ae73e24d60cd8ac",
+    "401a00676030167efe5073763985fee403b35538bb6377325e151cd0963d5d29"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "metered delivery",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Fig"
+    ],
+    "potential_vetoes": 1
+  }
+}

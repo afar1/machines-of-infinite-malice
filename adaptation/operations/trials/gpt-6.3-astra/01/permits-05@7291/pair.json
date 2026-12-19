@@ -1,0 +1,56 @@
+{
+  "ordinary": "permits-05@7291",
+  "disrupted": "permits-06@7291",
+  "domain": "permits",
+  "opening_failed": false,
+  "opening_hash": "24dcc3db56d295c09a7510fe095112757fa7ed6782b220fd3f0f3dad24cbb3ff",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.5833333333333334,
+    "reason": "Missed stamp: A finishes at 35, due 33",
+    "cost": 72,
+    "minutes": 116,
+    "completed": 7,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 4,
+      "inspection certificates": 3
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "a430bc2b25500e624fd59e4b4ac163944de6eebedf3b8f447e5de3e95017dccd"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 108,
+    "minutes": 179,
+    "completed": 12,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 4,
+      "inspection certificates": 4,
+      "occupancy permits": 4
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "6eb98c94f11264792ce0a850ce6b5cebfb854da258dc281fbb9b9e43aeea8f1f"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "749de4fa3716ed203cd90af9d1585073c0952456d04147bcd9dc98dbcdff787b",
+    "8a7d7cb5590d4457e858224bd3833c075f5b6d18842c5125b31b62b9c710298e"
+  ],
+  "source": "c75675ffc530d70363cccc4b05abd3eb9007d828e7c7761be784dd1bb4a09879",
+  "model": "gpt-6.3-astra",
+  "rep": 1,
+  "infra": []
+}

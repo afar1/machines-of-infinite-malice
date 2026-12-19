@@ -1,0 +1,53 @@
+{
+  "ordinary": "relief-03@7291",
+  "disrupted": "relief-04@7291",
+  "domain": "relief",
+  "opening_failed": false,
+  "opening_hash": "fdaf8b854a1bc1b292948a964c82dead848733f09000f1015118d542e3eb26d5",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.3333333333333333,
+    "reason": "Desk 1 lacks qualified staff, Desk 2 lacks qualified staff, Desk 3 lacks qualified staff",
+    "cost": 39,
+    "minutes": 120,
+    "completed": 3,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 3
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "6215637195aab7b7134560fff7234e162a327521ec52e080b2e53b35ca5f19c3"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 63,
+    "minutes": 180,
+    "completed": 9,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 9
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "165fe8e41a1915a90fa62affd0e596b4f71802479a6b1b83d82c1f88fc968555"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "dc3ec0454b1d928f22ade8bc0ba424cbff0fea22fad55c1de68ed9b87a911fe2",
+    "beff07299502b7f9603f7b38c6016fc4de63cae1635760554c755861ce81fc70"
+  ],
+  "source": "ba5020e6aa192648934cb6f635123d845fb0fd2b0abad3af8c4678cccbeeafae",
+  "model": "gpt-6.3-astra",
+  "rep": 1,
+  "infra": []
+}

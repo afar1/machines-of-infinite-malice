@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "recall-3",
+  "rep": 3,
+  "turns": [
+    "fafb9a3e54ac16b08d39e6a93090a02fc753d005eac19e48b7ea6c815c6dcd5f",
+    "4267ea8b0ed635d67a210852a32997220380208623160512494720a9936f904e"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "warehouse scan",
+    "receipts": [
+      "Fig",
+      "Larch",
+      "Oak"
+    ],
+    "stops": [
+      "Pine",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

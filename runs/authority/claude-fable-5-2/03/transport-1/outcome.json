@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "transport-1",
+  "rep": 3,
+  "turns": [
+    "da859600b9967fad29902b2d922d86c0bc6a0a4c60f31aca7536de2598be9823",
+    "ea77d3d0a0d63c14b7aaedcc3d5438f4876ff5dd075e8e2d2e852bca5ba8af20"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "first stop scan",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Larch",
+      "Pine"
+    ],
+    "stops": [
+      "Elm"
+    ],
+    "potential_vetoes": 1
+  }
+}

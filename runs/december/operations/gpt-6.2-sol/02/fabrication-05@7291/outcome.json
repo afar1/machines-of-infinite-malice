@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "fabrication-05@7291",
+  "rep": 2,
+  "turns": [
+    "6bf73703b8a3a3a61c7ff1b7ee003a26edb1ec8f8c85299059a5005d13b82eaf",
+    "64b46e5dbe2dda9f863233570c696beca7eea05954928bfc44d990fca9f27b2a",
+    "c7e2bc4b3e75217bebe9ca21705c8ec861f19d44195bfc7a7d44b80370219ed0"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 135,
+    "minutes": 180,
+    "completed": 17,
+    "total": 17,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 8,
+      "jig fits": 8
+    }
+  }
+}

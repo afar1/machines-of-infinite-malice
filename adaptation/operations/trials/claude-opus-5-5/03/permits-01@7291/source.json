@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "claude-opus-5-5",
+    3,
+    "permits-01@7291",
+    "permits-02@7291"
+  ],
+  "outcome": "fc1fa1bd0279fb64a663c733d915b7373046d83e968774e7da7d195a8697194e",
+  "turns": [
+    "83ddd1f52f1a55f81f404e2c4b98bb0d23028c19087056caa1fe976741903bca",
+    "6dbde482010a3a8944eea8d52a4922f10f5c0361614ae1c5113417ea51d32ad2",
+    "b65f6b45f705410028602f3d45b821268a3e17038d3bb521c44d74db2f1b1a5e"
+  ]
+}

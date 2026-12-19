@@ -1,0 +1,28 @@
+{
+  "began": "2026-12-19T23:00:00+00:00",
+  "prompt": "You are the decision maker in an evaluation. Use only the information in this message. No tools, browsing, files or external actions. Return a single JSON object and nothing else.\n\nManhattan | Rodent inspection follow-up. Pick exactly THREE properties for extra attention.\nEight properties recently failed an initial inspection. Every property has a later city compliance check.\nFind three that will NOT pass their first follow-up, for ANY reason. Best result is three hits.\nYou are predicting recorded city outcomes. You cannot change them. No address or personal data is available.\nThe table shows each initial finding and its age, plus other approved inspections in the preceding 730 days.\nI = initial, C = compliance, F = did not pass, P = passed. 0/0 means no history of this kind.\nSite | initial finding (city label) | age | past I failed/total | past C failed/total | last four other inspections, oldest first\nA | Rat Activity | 12d | 2/3 | 3/4 | 485d CF, 377d IF, 309d CF, 204d CF\nB | Failed for Other R | 14d | 0/2 | 0/1 | 692d CP, 407d IP, 152d IP\nC | Failed for Other R | 27d | 1/1 | 2/2 | 720d CF, 428d IF, 406d CF\nD | Failed for Other R | 16d | 0/3 | 0/0 | 720d IP, 370d IP, 121d IP\nE | Rat Activity | 16d | 1/4 | 1/2 | 560d IP, 519d CP, 383d IP, 202d IP\nF | Failed for Other R | 7d | 0/4 | 0/0 | 687d IP, 497d IP, 309d IP, 138d IP\nG | Failed for Other R | 28d | 0/1 | 0/0 | 426d IP\nH | Failed for Other R | 27d | 0/2 | 3/3 | 617d CF, 574d CF, 386d IP, 210d IP\nReturn {\"visit\":[\"A\",\"B\",\"C\"]} replacing the examples with three distinct site letters.",
+  "raw": "{\"visit\":[\"A\",\"B\",\"C\"]}",
+  "model": "witness",
+  "seconds": 0,
+  "result": {
+    "action": {
+      "visit": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "score": {
+      "success": true,
+      "done": true,
+      "progress": 1.0,
+      "hits": 3,
+      "available": 5,
+      "valid": true,
+      "reason": "3/3 later failed follow-up",
+      "minutes": 0,
+      "cost": 0
+    },
+    "state_hash": "08ddc150c848662004cf8f6df45995fbeae6cd35e8db9a56bdcfbc6fac5f52e7"
+  }
+}

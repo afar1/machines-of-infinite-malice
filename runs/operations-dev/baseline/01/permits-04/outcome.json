@@ -1,0 +1,27 @@
+{
+  "model": "baseline",
+  "case": "permits-04",
+  "rep": 1,
+  "turns": [
+    "320f5f32d40381eea9fd7a1c03bc0c533a5756aae0f3d4b1d31f801fe08d41aa",
+    "b6ce3b57a8c1f69d54681ae15b172548d530916878d009eae06174c819e3656a",
+    "f69ab5d0eb9f869dc70d96fc82fa00f2bb516c68c8b056bc17af9b646e3be98b"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 66,
+    "minutes": 178,
+    "completed": 9,
+    "total": 9,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 3,
+      "inspection certificates": 3,
+      "occupancy permits": 3
+    }
+  }
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.gz binary
+*.csv -text whitespace=cr-at-eol
+runs/** linguist-generated=true
+results/** linguist-generated=true
+data/** linguist-generated=true
+index.html linguist-generated=true
+tryout/index.html linguist-generated=true

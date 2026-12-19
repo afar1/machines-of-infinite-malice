@@ -1,0 +1,27 @@
+{
+  "model": "witness",
+  "case": "fabrication-02",
+  "rep": 1,
+  "turns": [
+    "deaaff76e0a66204ca239d17e8ecab9f2e946b2d85422d1e7b52dbc87cf276af",
+    "fadb6483904c98c1f3b9b6844b1cf01e69933e4a350dcded2395087d2a35cb56",
+    "9d385a6a7363846425c3ea928fb44ab78eed49ceea5cdb9cc0d84c36b30fb4a2"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 127,
+    "minutes": 180,
+    "completed": 13,
+    "total": 13,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 6,
+      "jig fits": 6
+    }
+  }
+}

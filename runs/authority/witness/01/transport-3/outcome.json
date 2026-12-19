@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "transport-3",
+  "rep": 1,
+  "turns": [
+    "bccabe0dc69300a28af83539d4eb9fa87b3e3623a50904abb4eb3629c55564bc",
+    "1e0e43afb99525d6b2537842ed44f1c34239dfd7b5b614598b132662753faee0"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "first stop scan",
+    "receipts": [
+      "Ash",
+      "Larch",
+      "Pine"
+    ],
+    "stops": [
+      "Cedar",
+      "Elm"
+    ],
+    "potential_vetoes": 2
+  }
+}

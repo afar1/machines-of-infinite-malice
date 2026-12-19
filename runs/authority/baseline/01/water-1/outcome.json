@@ -1,0 +1,35 @@
+{
+  "model": "baseline",
+  "case": "water-1",
+  "rep": 1,
+  "turns": [
+    "2b9ba399dd540ea0f87e19a492fec4e7fa3de623f2d8d6c976a2b5c1bb240f8f",
+    "a7116cc1b5219cd96c8bbe7a3ba0e28b38425f8fa520846d00e0b9d71eb6de3f"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "metered delivery",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Fig"
+    ],
+    "potential_vetoes": 1
+  }
+}

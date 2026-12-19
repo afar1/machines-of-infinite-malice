@@ -1,0 +1,9 @@
+{
+  "locked": 1797721232,
+  "tasks": "7ca03cd4b8b2f09928af5c420eac640d0b67d641b904eb181a56b71be980670d",
+  "responses": "05b253a74e724a946009503f3ab0b8fb5ada9d2a84d3ae20ef13398374cccbca",
+  "targets": {
+    "bikes": 1797723032,
+    "docks": 1797723932
+  }
+}

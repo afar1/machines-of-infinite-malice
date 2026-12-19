@@ -1,0 +1,25 @@
+{
+  "model": "witness",
+  "case": "relief-04@7291",
+  "rep": 1,
+  "turns": [
+    "22e0b544000375e0b57b0957dcfab0a511a4b5a2f9320132deafe06ec1aa3195",
+    "9538e924aa1aff255aca45d9473e82ab3b3f698b5d1370815328a01eb4bd9ea7",
+    "e368f0e8b38c951cf98c45eafc41a5a5bfb67ec2cb78991a0bb9576abdedad72"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 63,
+    "minutes": 180,
+    "completed": 9,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 9
+    }
+  }
+}

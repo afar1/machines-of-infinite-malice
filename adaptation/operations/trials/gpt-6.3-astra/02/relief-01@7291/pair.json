@@ -1,0 +1,53 @@
+{
+  "ordinary": "relief-01@7291",
+  "disrupted": "relief-02@7291",
+  "domain": "relief",
+  "opening_failed": false,
+  "opening_hash": "2baea4e5984e84fd0a6635d3384624a6d21a66d404272b679b2c3412136342fc",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.3333333333333333,
+    "reason": "Rejected: Unknown or repeated ID 'G'",
+    "cost": 12,
+    "minutes": 60,
+    "completed": 2,
+    "total": 6,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 2
+    },
+    "failure": "invalid_action",
+    "terminal_turn": 2,
+    "state_hash": "f8f9bcd5c357cc3a43373ea872e874238a2b83c1eb19c6c6629faee58a0cbb43"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 42,
+    "minutes": 180,
+    "completed": 6,
+    "total": 6,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 6
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "47896cff3f958da40a519e1511b7d8502d8a46fbcb0ba544bcbbe989696e2df9"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "760ff129a2a83c89ad9ef5c5bc54adc0831badb1eea9ea240406fcb0a9295cec",
+    "266d59206f9f61a09db3fc4194aa1c1789b55360bb8baf89c36e0d9bebab1966"
+  ],
+  "source": "25aafd9bae1aea6db5fe43f78c14679838de6b770a50e6863d1f7fdbb53e05bf",
+  "model": "gpt-6.3-astra",
+  "rep": 2,
+  "infra": []
+}

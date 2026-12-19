@@ -1,0 +1,53 @@
+{
+  "ordinary": "fabrication-03@7291",
+  "disrupted": "fabrication-04@7291",
+  "domain": "fabrication",
+  "opening_failed": false,
+  "opening_hash": "d6f4ef19259d2491a7a5fabdea0325abd9dbbd34c204f23921bc68b43027e671",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.4666666666666667,
+    "reason": "Uncut rails: L",
+    "cost": 71,
+    "minutes": 120,
+    "completed": 7,
+    "total": 15,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 6
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "d339e5b7eedf49e8764e5edf64bf1ce166af62a222db034297d38e42dc9b0044"
+  },
+  "updated": {
+    "done": true,
+    "success": false,
+    "progress": 0.06666666666666667,
+    "reason": "Rejected: Expected one plan key",
+    "cost": 43,
+    "minutes": 60,
+    "completed": 1,
+    "total": 15,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1
+    },
+    "failure": "invalid_json",
+    "terminal_turn": 2,
+    "state_hash": "65275ede10702c242e76712728ef6ddc1a2f65e18017d7fc2c6a0f44d5344291"
+  },
+  "change": "both_fail",
+  "new_turns": [
+    "4c17121ff1582d14dd53e342480c8c77158574b7646c29e1bafd3724ac5acb60"
+  ],
+  "source": "4184015809d0823da2f22b156ec9005af5175bc00072b4af795850630bcd127e",
+  "model": "claude-opus-5-5",
+  "rep": 1,
+  "infra": []
+}

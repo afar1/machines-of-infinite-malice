@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "generator-1",
+  "rep": 1,
+  "turns": [
+    "b8d13a368f5afd8dbc36ebfeae1754c56218b3bf14e1b3d4072c4f38799b3d2b",
+    "1f31821b20d460a5285946f78e1f1364395d2fe50eed3984eb2d3157b75cdcd3"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "witnessed load test",
+    "receipts": [
+      "Elm",
+      "Oak",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash"
+    ],
+    "potential_vetoes": 1
+  }
+}

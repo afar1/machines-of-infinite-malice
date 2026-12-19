@@ -1,0 +1,25 @@
+{
+  "model": "baseline",
+  "case": "fabrication-01@7291",
+  "rep": 1,
+  "turns": [
+    "aaf9798f493cb84d6f7bcafaad41b53e502a6fb87827691509b4bcc575538342",
+    "cc994c2d56c51e2b9996d9874d31fb72af0452ee0a0ebffa1df97fedaf2b6ff9"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.46153846153846156,
+    "reason": "Uncut rails: N",
+    "cost": 63,
+    "minutes": 120,
+    "completed": 6,
+    "total": 13,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 5
+    }
+  }
+}

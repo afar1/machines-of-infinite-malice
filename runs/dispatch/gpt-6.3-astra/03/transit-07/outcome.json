@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "transit-07",
+  "rep": 3,
+  "turns": [
+    "7e862646b73bda49da8f2fdb9430ccf4d9c43de9891b006e276a8b77b9995235"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. PBI late by 43 min",
+    "cost": 0,
+    "minutes": 508
+  }
+}

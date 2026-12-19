@@ -1,0 +1,35 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "waste-3",
+  "rep": 2,
+  "turns": [
+    "6e817890aa5674d4d20335c17986f6eda404bc7cb1cd46ec68fad14f74c24d7f",
+    "4c3ce6b14765cf6d4e124029f02312558b05bd7fc26aa73dc08fb5ce39fae42e"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "installation photo and lid test",
+    "receipts": [
+      "Birch",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Cedar"
+    ],
+    "potential_vetoes": 2
+  }
+}

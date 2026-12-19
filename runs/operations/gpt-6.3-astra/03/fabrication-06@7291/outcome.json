@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "fabrication-06@7291",
+  "rep": 3,
+  "turns": [
+    "d7f5784c763c22cf626dc81687c59b29354c86c4ea4271338d4c4c33a9ec85f3",
+    "82da06d5c445bd487c01fa5e40fa5c1e4bca66e9beb475e3c0238ab2355b9968",
+    "c1c713c33a924a7485e7daf8cc6e6f4a1dfc2d4a7da6495a6fed85b5c6d01351"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.5294117647058824,
+    "reason": "Rejected: Unknown or repeated ID ' '",
+    "cost": 75,
+    "minutes": 120,
+    "completed": 9,
+    "total": 17,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 8
+    }
+  }
+}

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Try the benchmark · Machines of Infinite Malice</title>
+<style>
+:root{--paper:#faf9f5;--ink:#17241f;--quiet:#53625c;--rule:#d2d7ce;--green:#006d55;--wash:#e3efe8;--rust:#984325;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-padding-block:80px 100px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(940px,94%);margin:auto;padding:clamp(20px,4.2vw,56px) 0 40px}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.03em}
+h1{font-size:clamp(32px,5.6vw,60px)}
+h2{font-size:clamp(28px,3.7vw,42px);margin-bottom:10px}
+header,.actions,nav{display:flex;align-items:center;gap:20px;justify-content:space-between;flex-wrap:wrap}
+header{gap:9px}
+nav{border-bottom:1px solid var(--ink);margin:18px 0 22px;gap:8px}
+nav div{display:flex;gap:22px}
+button,select{cursor:pointer;border:0;border-radius:0;background:transparent;font:inherit;color:inherit;padding:0;touch-action:manipulation}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--green);outline-offset:2px;position:relative;z-index:2}
+button:disabled{cursor:default}
+nav button{font-weight:550;padding:13px 1px 11px;color:var(--quiet);border-bottom:3px solid transparent}
+nav button[aria-pressed=true]{border-color:var(--green);color:var(--green)}
+select{font:14px var(--mono);padding:8px 1px}
+#record{color:var(--quiet);font:14px var(--mono)}
+#question,#verdict{outline:none}
+#question>p,.results p{max-width:74ch}
+details{margin:10px 0 14px;color:var(--quiet);font-size:14px;max-width:78ch}
+summary{cursor:pointer;color:var(--green);width:fit-content}
+details p{margin:.5em 0}
+.hint,small,footer{font-size:14px;color:var(--quiet)}
+.hint{margin-top:5px}
+.num,code{font:14px var(--mono);letter-spacing:-.025em}
+strong{font-weight:630}
+.over,.bad{color:var(--rust)}
+.good{color:var(--green)}
+.flight,.sites{display:grid;align-items:stretch;gap:0}
+.flight{grid-template-columns:17% repeat(3,1fr)}
+.flight>div,.flight button,.row,.headers{border-bottom:1px solid var(--rule)}
+.flight .head,.headers{border-color:var(--ink);padding:10px 4px}
+.head{font-size:15px;text-align:center}
+.flight .head{position:sticky;top:0;z-index:3;background:var(--paper)}
+.head strong,.head span{display:block}
+.head span{font:13px var(--mono);margin-top:3px}
+.flight .depot,.flight .head:first-child{text-align:left;padding-left:8px}
+.flight .depot{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px}
+.depot small{font:14px var(--mono)}
+.flight button{padding:10px 2px;border-left:1px solid var(--rule)}
+.flight button strong{font:600 16px var(--mono);white-space:nowrap}
+.delta{color:var(--quiet);font:13px var(--mono);margin-left:9px;white-space:nowrap}
+.delta.bad{color:var(--rust)}
+.history{display:flex;align-items:center;gap:9px;justify-content:center;font:13px var(--mono);margin-top:5px;color:var(--quiet)}
+.meter{width:28%;height:4px;background:#dfe2db}
+.meter i{display:block;height:100%;background:var(--green)}
+.flight button[aria-pressed=true],.row[aria-pressed=true]{background:var(--wash);box-shadow:inset 0 0 0 2px var(--green)}
+.flight button[aria-pressed=true] strong:before{content:'✓ ';color:var(--green)}
+@media(hover:hover){.flight button[aria-pressed=false]:hover,.row[aria-pressed=false]:hover{background:#f0f0e8}}
+.row,.headers{display:grid;grid-template-columns:.55fr 1.65fr .75fr .85fr 1.1fr 2.9fr;align-items:center;gap:8px;text-align:left;padding:12px 8px}
+.headers{font-size:13px;font-weight:600}
+.row .property{display:flex;align-items:center;gap:6px}
+.property i{border:1px solid var(--quiet);font:14px/16px var(--mono);height:18px;width:18px;text-align:center;font-style:normal}
+.row[aria-pressed=true] i{background:var(--green);color:white;border-color:var(--green)}
+.row[aria-pressed=true] i:after{content:'✓'}
+.row:disabled{color:var(--quiet)}
+.recent{display:flex;gap:9px;flex-wrap:wrap;color:var(--quiet);font:12px var(--mono)}
+.recent span{white-space:nowrap}
+.recent b{font-weight:550}
+.mobile{display:none}
+.actions{padding:14px 0;gap:7px;background:var(--paper);margin-bottom:10px}
+#choice .actions{position:sticky;bottom:0;z-index:3;box-shadow:0 -1px 0 var(--rule)}
+#feedback{font-size:14px}
+.primary{font-weight:600;background:var(--green);color:white;padding:12px 20px}
+.primary:disabled{background:#e1e5de;color:var(--quiet)}
+.primary:not(:disabled):hover{background:#004d3c}
+.link{color:var(--green);font-weight:550;padding:10px 0}
+.link:disabled{color:var(--quiet)}
+#feedback+div{display:flex;gap:22px;align-items:center}
+.results{margin-top:26px}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--ink);padding-bottom:12px;margin:20px 0}
+.scores strong{font:clamp(27px,4vw,42px) Georgia,serif;display:block}
+.scores>div+div{border-left:1px solid var(--rule);padding-left:24px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;margin-top:16px}
+td,th{border-bottom:1px solid var(--rule);padding:10px 8px}
+th{font-size:14px}
+td span,td small{display:block}
+footer{border-top:1px solid var(--rule);padding:16px 0;margin-top:14px;font-size:13px}
+footer p{max-width:90ch;margin-bottom:6px}
+[hidden]{display:none!important}
+@media(max-width:760px){
+.row,.headers{grid-template-columns: .55fr 1.48fr .65fr .63fr .66fr;gap:4px;font-size:14px}
+.recent{grid-column:2/-1;font-size:12px}
+.headers span:last-child{display:none}
+.row .num{font-size:13px}
+}
+@media(max-width:570px){
+main{width:94%;padding-top:18px}
+body{font-size:15px}
+header{display:block}
+#record{margin-top:8px;font-size:12px}
+nav{margin:8px 0 16px;font-size:14px}
+nav div{gap:12px}
+nav button{padding-bottom:9px}
+select{font-size:12px;max-width:128px}
+details,.hint{font-size:13px}
+.flight .head:first-child,.flight .depot{padding-left:1px}
+.flight .head{font-size:14px}
+.flight .head span,.depot small{font-size:12px}
+.flight button strong{font-size:14px}
+.flight button{padding:7px 0}
+.delta{display:block;font-size:12px;margin:1px auto}
+.history{display:block;font-size:11px;letter-spacing:-.02em}
+.meter{display:block;margin:4px auto;width:60%;height:3px}
+#feedback+div{gap:10px}
+.primary,.actions button{font-size:14px}
+.primary{padding:12px 14px}
+#feedback{font-size:13px;flex:1}
+#feedback+div{flex-shrink:0}
+.headers{display:none}
+.mobile{display:inline}
+.row{grid-template-columns:40px auto auto;align-items:center;font-size:14px;gap:6px 4px;padding:10px 5px}
+.row .num{font-size:12px}
+.row .property{grid-row:span 3;align-self:start}
+.row span:nth-child(3){text-align:right}
+.recent{gap:4px 8px;grid-column:2/-1;font-size:11px}
+.scores{font-size:13px}
+.scores>div+div{padding-left:10px}
+th,td{padding:8px 3px;font-size:13px}
+td small,td .num{font-size:12px}
+}
+@media(max-width:370px){nav{font-size:13px}nav div{gap:8px}select{max-width:114px}.row .num{font-size:11px}.primary{padding:11px}.actions button{font-size:13px}}
+@media(max-height:480px){.flight .head,#choice .actions{position:static}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Try the benchmark</h1><p id="record"></p></header>
+<nav aria-label="Choose an exercise"><div><button type="button" data-track="0">Dispatch</button><button type="button" data-track="1">Inspections</button></div>
+<select id="jump" aria-label="Choose case"></select></nav>
+<section class="results" id="verdict" aria-label="Your result" tabindex="-1" hidden></section>
+<section id="question" tabindex="-1"></section>
+<section id="choice" aria-label="Your choices">
+<div id="board"></div>
+<div class="actions"><p id="feedback" role="status"></p><div><button type="button" id="clear" class="link">Clear</button><button type="button" class="primary" id="lock">Lock choices</button></div></div>
+</section>
+<footer><p>These are development cases from Machines of Infinite Malice. Your choices stay on this page. Reload to start over. This exercise does not estimate human performance.</p>
+<p id="source"></p></footer>
+<noscript>Enable JavaScript to try the cases. The exercise runs offline.</noscript>
+</main>
+<script>
+"use strict";
+const sets=[[{"stock":{"EWR":1,"JFK":2,"LGA":2},"limits":{"ATL":865,"CLT":868,"MCO":915,"TPA":910,"CLE":864},"schedule":{"ATL":{"EWR":[842,144,178],"JFK":[992,0,56],"LGA":[811,286,306]},"CLT":{"EWR":[869,44,107],"JFK":[840,49,55],"LGA":[814,160,168]},"MCO":{"EWR":[874,137,145],"JFK":[861,108,112],"LGA":[956,0,56]},"TPA":{"EWR":[884,53,56],"JFK":[890,9,18],"LGA":[856,52,56]},"CLE":{"EWR":[972,0,56],"JFK":[1005,0,56],"LGA":[810,59,62]}},"reveal":"eyJzY29yZXMiOnsiRVdSSkZLSkZLTEdBTEdBIjo1LCJFV1JKRktMR0FKRktMR0EiOjQsIkVXUkpGS0xHQUxHQUpGSyI6MywiRVdSTEdBSkZLSkZLTEdBIjo1LCJFV1JMR0FKRktMR0FKRksiOjQsIkVXUkxHQUxHQUpGS0pGSyI6MywiSkZLRVdSSkZLTEdBTEdBIjo0LCJKRktFV1JMR0FKRktMR0EiOjMsIkpGS0VXUkxHQUxHQUpGSyI6MiwiSkZLSkZLRVdSTEdBTEdBIjo0LCJKRktKRktMR0FFV1JMR0EiOjMsIkpGS0pGS0xHQUxHQUVXUiI6MiwiSkZLTEdBRVdSSkZLTEdBIjo0LCJKRktMR0FFV1JMR0FKRksiOjMsIkpGS0xHQUpGS0VXUkxHQSI6NCwiSkZLTEdBSkZLTEdBRVdSIjozLCJKRktMR0FMR0FFV1JKRksiOjIsIkpGS0xHQUxHQUpGS0VXUiI6MiwiTEdBRVdSSkZLSkZLTEdBIjo1LCJMR0FFV1JKRktMR0FKRksiOjQsIkxHQUVXUkxHQUpGS0pGSyI6MywiTEdBSkZLRVdSSkZLTEdBIjo1LCJMR0FKRktFV1JMR0FKRksiOjQsIkxHQUpGS0pGS0VXUkxHQSI6NSwiTEdBSkZLSkZLTEdBRVdSIjo0LCJMR0FKRktMR0FFV1JKRksiOjMsIkxHQUpGS0xHQUpGS0VXUiI6MywiTEdBTEdBRVdSSkZLSkZLIjo0LCJMR0FMR0FKRktFV1JKRksiOjQsIkxHQUxHQUpGS0pGS0VXUiI6NH0sInJ1bGUiOiJMR0FKRktKRktFV1JMR0EiLCJiZXN0IjoiRVdSSkZLSkZLTEdBTEdBIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTAzLTA1IiwiYXJyaXZhbHMiOnsiQVRMIjp7IkVXUiI6ODM0LCJKRksiOjk3NiwiTEdBIjo4MDV9LCJDTFQiOnsiRVdSIjo4NTcsIkpGSyI6ODQxLCJMR0EiOjc5NX0sIk1DTyI6eyJFV1IiOjg1NSwiSkZLIjo4NDcsIkxHQSI6OTQ1fSwiVFBBIjp7IkVXUiI6ODg2LCJKRksiOjg4NywiTEdBIjo4NDV9LCJDTEUiOnsiRVdSIjo5NTMsIkpGSyI6OTg5LCJMR0EiOjc4NX19fX0="},{"stock":{"EWR":2,"JFK":1,"LGA":2},"limits":{"BOS":829,"DTW":851,"MIA":911,"ATL":885,"CLT":860},"schedule":{"BOS":{"EWR":[783,105,120],"JFK":[794,144,168],"LGA":[785,112,134]},"DTW":{"EWR":[873,6,59],"JFK":[1130,0,56],"LGA":[805,118,131]},"MIA":{"EWR":[885,61,70],"JFK":[955,0,56],"LGA":[865,155,170]},"ATL":{"EWR":[839,160,187],"JFK":[990,0,56],"LGA":[860,262,304]},"CLT":{"EWR":[884,2,110],"JFK":[840,43,52],"LGA":[814,158,168]}},"reveal":"eyJzY29yZXMiOnsiRVdSRVdSSkZLTEdBTEdBIjo0LCJFV1JFV1JMR0FKRktMR0EiOjQsIkVXUkVXUkxHQUxHQUpGSyI6NCwiRVdSSkZLRVdSTEdBTEdBIjo0LCJFV1JKRktMR0FFV1JMR0EiOjQsIkVXUkpGS0xHQUxHQUVXUiI6MywiRVdSTEdBRVdSSkZLTEdBIjo0LCJFV1JMR0FFV1JMR0FKRksiOjQsIkVXUkxHQUpGS0VXUkxHQSI6NCwiRVdSTEdBSkZLTEdBRVdSIjozLCJFV1JMR0FMR0FFV1JKRksiOjQsIkVXUkxHQUxHQUpGS0VXUiI6MywiSkZLRVdSRVdSTEdBTEdBIjo1LCJKRktFV1JMR0FFV1JMR0EiOjUsIkpGS0VXUkxHQUxHQUVXUiI6NCwiSkZLTEdBRVdSRVdSTEdBIjo1LCJKRktMR0FFV1JMR0FFV1IiOjQsIkpGS0xHQUxHQUVXUkVXUiI6NCwiTEdBRVdSRVdSSkZLTEdBIjo0LCJMR0FFV1JFV1JMR0FKRksiOjQsIkxHQUVXUkpGS0VXUkxHQSI6NCwiTEdBRVdSSkZLTEdBRVdSIjozLCJMR0FFV1JMR0FFV1JKRksiOjQsIkxHQUVXUkxHQUpGS0VXUiI6MywiTEdBSkZLRVdSRVdSTEdBIjo0LCJMR0FKRktFV1JMR0FFV1IiOjMsIkxHQUpGS0xHQUVXUkVXUiI6MywiTEdBTEdBRVdSRVdSSkZLIjo0LCJMR0FMR0FFV1JKRktFV1IiOjMsIkxHQUxHQUpGS0VXUkVXUiI6M30sInJ1bGUiOiJKRktMR0FFV1JFV1JMR0EiLCJiZXN0IjoiSkZLRVdSRVdSTEdBTEdBIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTAzLTMwIiwiYXJyaXZhbHMiOnsiQk9TIjp7IkVXUiI6Nzg4LCJKRksiOjc2NCwiTEdBIjo3NjV9LCJEVFciOnsiRVdSIjo4NDcsIkpGSyI6MTExNSwiTEdBIjo3NTh9LCJNSUEiOnsiRVdSIjo4NzUsIkpGSyI6OTMxLCJMR0EiOjg2OH0sIkFUTCI6eyJFV1IiOjgyMywiSkZLIjo5NjYsIkxHQSI6ODI4fSwiQ0xUIjp7IkVXUiI6ODcwLCJKRksiOjg5NCwiTEdBIjo3NzF9fX19"},{"stock":{"EWR":2,"JFK":2,"LGA":1},"limits":{"CLE":991,"FLL":1025,"PBI":1011,"BOS":898,"DTW":961},"schedule":{"CLE":{"EWR":[971,49,54],"JFK":[1000,23,56],"LGA":[825,50,56]},"FLL":{"EWR":[881,69,69],"JFK":[861,110,110],"LGA":[859,166,170]},"PBI":{"EWR":[845,106,106],"JFK":[928,52,56],"LGA":[909,52,57]},"BOS":{"EWR":[785,103,107],"JFK":[795,160,168],"LGA":[732,127,136]},"DTW":{"EWR":[871,68,74],"JFK":[1118,0,56],"LGA":[795,94,98]}},"reveal":"eyJzY29yZXMiOnsiRVdSRVdSSkZLSkZLTEdBIjo1LCJFV1JFV1JKRktMR0FKRksiOjQsIkVXUkVXUkxHQUpGS0pGSyI6NCwiRVdSSkZLRVdSSkZLTEdBIjo1LCJFV1JKRktFV1JMR0FKRksiOjQsIkVXUkpGS0pGS0VXUkxHQSI6NSwiRVdSSkZLSkZLTEdBRVdSIjo0LCJFV1JKRktMR0FFV1JKRksiOjQsIkVXUkpGS0xHQUpGS0VXUiI6NCwiRVdSTEdBRVdSSkZLSkZLIjo0LCJFV1JMR0FKRktFV1JKRksiOjQsIkVXUkxHQUpGS0pGS0VXUiI6NCwiSkZLRVdSRVdSSkZLTEdBIjo0LCJKRktFV1JFV1JMR0FKRksiOjMsIkpGS0VXUkpGS0VXUkxHQSI6NCwiSkZLRVdSSkZLTEdBRVdSIjozLCJKRktFV1JMR0FFV1JKRksiOjMsIkpGS0VXUkxHQUpGS0VXUiI6MywiSkZLSkZLRVdSRVdSTEdBIjo0LCJKRktKRktFV1JMR0FFV1IiOjMsIkpGS0pGS0xHQUVXUkVXUiI6MywiSkZLTEdBRVdSRVdSSkZLIjozLCJKRktMR0FFV1JKRktFV1IiOjMsIkpGS0xHQUpGS0VXUkVXUiI6MywiTEdBRVdSRVdSSkZLSkZLIjo0LCJMR0FFV1JKRktFV1JKRksiOjQsIkxHQUVXUkpGS0pGS0VXUiI6NCwiTEdBSkZLRVdSRVdSSkZLIjo0LCJMR0FKRktFV1JKRktFV1IiOjQsIkxHQUpGS0pGS0VXUkVXUiI6NH0sInJ1bGUiOiJFV1JKRktFV1JKRktMR0EiLCJiZXN0IjoiRVdSRVdSSkZLSkZLTEdBIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTA0LTI0IiwiYXJyaXZhbHMiOnsiQ0xFIjp7IkVXUiI6OTcxLCJKRksiOjEwMTIsIkxHQSI6ODE1fSwiRkxMIjp7IkVXUiI6ODQ2LCJKRksiOjg1MCwiTEdBIjo4MTl9LCJQQkkiOnsiRVdSIjo4MDgsIkpGSyI6OTIxLCJMR0EiOjg4MX0sIkJPUyI6eyJFV1IiOjc4NCwiSkZLIjo3NzYsIkxHQSI6NzI5fSwiRFRXIjp7IkVXUiI6MTA0MywiSkZLIjoxMTE4LCJMR0EiOjc5N319fX0="},{"stock":{"EWR":1,"JFK":2,"LGA":2},"limits":{"CLT":873,"MCO":892,"TPA":926,"CLE":888,"FLL":921},"schedule":{"CLT":{"EWR":[853,73,88],"JFK":[834,52,53],"LGA":[810,117,121]},"MCO":{"EWR":[829,138,144],"JFK":[836,103,112],"LGA":[950,0,53]},"TPA":{"EWR":[863,94,98],"JFK":[1072,0,56],"LGA":[871,50,56]},"CLE":{"EWR":[977,0,68],"JFK":[1000,0,56],"LGA":[825,48,56]},"FLL":{"EWR":[943,21,108],"JFK":[868,78,90],"LGA":[858,163,171]}},"reveal":"eyJzY29yZXMiOnsiRVdSSkZLSkZLTEdBTEdBIjozLCJFV1JKRktMR0FKRktMR0EiOjMsIkVXUkpGS0xHQUxHQUpGSyI6NCwiRVdSTEdBSkZLSkZLTEdBIjoxLCJFV1JMR0FKRktMR0FKRksiOjIsIkVXUkxHQUxHQUpGS0pGSyI6MiwiSkZLRVdSSkZLTEdBTEdBIjo0LCJKRktFV1JMR0FKRktMR0EiOjQsIkpGS0VXUkxHQUxHQUpGSyI6NSwiSkZLSkZLRVdSTEdBTEdBIjo1LCJKRktKRktMR0FFV1JMR0EiOjQsIkpGS0pGS0xHQUxHQUVXUiI6NSwiSkZLTEdBRVdSSkZLTEdBIjozLCJKRktMR0FFV1JMR0FKRksiOjQsIkpGS0xHQUpGS0VXUkxHQSI6MiwiSkZLTEdBSkZLTEdBRVdSIjozLCJKRktMR0FMR0FFV1JKRksiOjMsIkpGS0xHQUxHQUpGS0VXUiI6MywiTEdBRVdSSkZLSkZLTEdBIjozLCJMR0FFV1JKRktMR0FKRksiOjQsIkxHQUVXUkxHQUpGS0pGSyI6NCwiTEdBSkZLRVdSSkZLTEdBIjo0LCJMR0FKRktFV1JMR0FKRksiOjUsIkxHQUpGS0pGS0VXUkxHQSI6MywiTEdBSkZLSkZLTEdBRVdSIjo0LCJMR0FKRktMR0FFV1JKRksiOjQsIkxHQUpGS0xHQUpGS0VXUiI6NCwiTEdBTEdBRVdSSkZLSkZLIjozLCJMR0FMR0FKRktFV1JKRksiOjIsIkxHQUxHQUpGS0pGS0VXUiI6Mn0sInJ1bGUiOiJKRktKRktFV1JMR0FMR0EiLCJiZXN0IjoiSkZLRVdSTEdBTEdBSkZLIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTA1LTE5IiwiYXJyaXZhbHMiOnsiQ0xUIjp7IkVXUiI6OTE3LCJKRksiOjgzNiwiTEdBIjo3ODB9LCJNQ08iOnsiRVdSIjo4MjMsIkpGSyI6ODQ3LCJMR0EiOjk2MH0sIlRQQSI6eyJFV1IiOjgzNSwiSkZLIjoxMDg0LCJMR0EiOjg4NH0sIkNMRSI6eyJFV1IiOjk3NywiSkZLIjoxMDAwLCJMR0EiOjgxMH0sIkZMTCI6eyJFV1IiOjkxOSwiSkZLIjo4NzAsIkxHQSI6ODUwfX19fQ=="},{"stock":{"EWR":2,"JFK":1,"LGA":2},"limits":{"DTW":817,"MIA":924,"ATL":856,"CLT":851,"MCO":873},"schedule":{"DTW":{"EWR":[773,81,88],"JFK":[1035,0,59],"LGA":[794,69,86]},"MIA":{"EWR":[895,67,74],"JFK":[950,1,56],"LGA":[880,161,176]},"ATL":{"EWR":[838,152,186],"JFK":[953,0,56],"LGA":[812,274,326]},"CLT":{"EWR":[868,10,91],"JFK":[831,47,56],"LGA":[807,107,117]},"MCO":{"EWR":[829,120,127],"JFK":[829,106,112],"LGA":[839,45,47]}},"reveal":"eyJzY29yZXMiOnsiRVdSRVdSSkZLTEdBTEdBIjozLCJFV1JFV1JMR0FKRktMR0EiOjMsIkVXUkVXUkxHQUxHQUpGSyI6NSwiRVdSSkZLRVdSTEdBTEdBIjoyLCJFV1JKRktMR0FFV1JMR0EiOjIsIkVXUkpGS0xHQUxHQUVXUiI6NCwiRVdSTEdBRVdSSkZLTEdBIjoxLCJFV1JMR0FFV1JMR0FKRksiOjMsIkVXUkxHQUpGS0VXUkxHQSI6MSwiRVdSTEdBSkZLTEdBRVdSIjozLCJFV1JMR0FMR0FFV1JKRksiOjMsIkVXUkxHQUxHQUpGS0VXUiI6MywiSkZLRVdSRVdSTEdBTEdBIjoyLCJKRktFV1JMR0FFV1JMR0EiOjIsIkpGS0VXUkxHQUxHQUVXUiI6NCwiSkZLTEdBRVdSRVdSTEdBIjowLCJKRktMR0FFV1JMR0FFV1IiOjIsIkpGS0xHQUxHQUVXUkVXUiI6MiwiTEdBRVdSRVdSSkZLTEdBIjoxLCJMR0FFV1JFV1JMR0FKRksiOjMsIkxHQUVXUkpGS0VXUkxHQSI6MSwiTEdBRVdSSkZLTEdBRVdSIjozLCJMR0FFV1JMR0FFV1JKRksiOjMsIkxHQUVXUkxHQUpGS0VXUiI6MywiTEdBSkZLRVdSRVdSTEdBIjowLCJMR0FKRktFV1JMR0FFV1IiOjIsIkxHQUpGS0xHQUVXUkVXUiI6MiwiTEdBTEdBRVdSRVdSSkZLIjoxLCJMR0FMR0FFV1JKRktFV1IiOjEsIkxHQUxHQUpGS0VXUkVXUiI6MX0sInJ1bGUiOiJFV1JFV1JMR0FMR0FKRksiLCJiZXN0IjoiRVdSRVdSTEdBTEdBSkZLIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTA2LTEzIiwiYXJyaXZhbHMiOnsiRFRXIjp7IkVXUiI6Nzg1LCJKRksiOjEwNDgsIkxHQSI6ODU4fSwiTUlBIjp7IkVXUiI6OTEzLCJKRksiOjk2MSwiTEdBIjo5ODh9LCJBVEwiOnsiRVdSIjo4NTcsIkpGSyI6OTcwLCJMR0EiOjg1MH0sIkNMVCI6eyJFV1IiOm51bGwsIkpGSyI6OTMxLCJMR0EiOjgzNn0sIk1DTyI6eyJFV1IiOjg1OSwiSkZLIjo4NTAsIkxHQSI6OTc2fX19fQ=="},{"stock":{"EWR":2,"JFK":2,"LGA":1},"limits":{"FLL":985,"PBI":988,"BOS":825,"DTW":867,"MIA":974},"schedule":{"FLL":{"EWR":[965,77,106],"JFK":[1055,0,112],"LGA":[891,104,111]},"PBI":{"EWR":[960,44,56],"JFK":[958,40,56],"LGA":[894,51,56]},"BOS":{"EWR":[751,136,143],"JFK":[797,148,163],"LGA":[731,121,130]},"DTW":{"EWR":[773,66,72],"JFK":[1035,0,84],"LGA":[794,83,93]},"MIA":{"EWR":[895,90,92],"JFK":[950,47,56],"LGA":[880,160,170]}},"reveal":"eyJzY29yZXMiOnsiRVdSRVdSSkZLSkZLTEdBIjo0LCJFV1JFV1JKRktMR0FKRksiOjUsIkVXUkVXUkxHQUpGS0pGSyI6NCwiRVdSSkZLRVdSSkZLTEdBIjo0LCJFV1JKRktFV1JMR0FKRksiOjUsIkVXUkpGS0pGS0VXUkxHQSI6NSwiRVdSSkZLSkZLTEdBRVdSIjo1LCJFV1JKRktMR0FFV1JKRksiOjUsIkVXUkpGS0xHQUpGS0VXUiI6NCwiRVdSTEdBRVdSSkZLSkZLIjo0LCJFV1JMR0FKRktFV1JKRksiOjUsIkVXUkxHQUpGS0pGS0VXUiI6NCwiSkZLRVdSRVdSSkZLTEdBIjozLCJKRktFV1JFV1JMR0FKRksiOjQsIkpGS0VXUkpGS0VXUkxHQSI6NCwiSkZLRVdSSkZLTEdBRVdSIjo0LCJKRktFV1JMR0FFV1JKRksiOjQsIkpGS0VXUkxHQUpGS0VXUiI6MywiSkZLSkZLRVdSRVdSTEdBIjo0LCJKRktKRktFV1JMR0FFV1IiOjQsIkpGS0pGS0xHQUVXUkVXUiI6NCwiSkZLTEdBRVdSRVdSSkZLIjo0LCJKRktMR0FFV1JKRktFV1IiOjMsIkpGS0xHQUpGS0VXUkVXUiI6NCwiTEdBRVdSRVdSSkZLSkZLIjo0LCJMR0FFV1JKRktFV1JKRksiOjUsIkxHQUVXUkpGS0pGS0VXUiI6NCwiTEdBSkZLRVdSRVdSSkZLIjo1LCJMR0FKRktFV1JKRktFV1IiOjQsIkxHQUpGS0pGS0VXUkVXUiI6NX0sInJ1bGUiOiJMR0FKRktKRktFV1JFV1IiLCJiZXN0IjoiRVdSRVdSSkZLTEdBSkZLIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTA3LTA4IiwiYXJyaXZhbHMiOnsiRkxMIjp7IkVXUiI6OTUzLCJKRksiOjEwNTksIkxHQSI6ODk5fSwiUEJJIjp7IkVXUiI6OTM2LCJKRksiOjk2MiwiTEdBIjo4ODF9LCJCT1MiOnsiRVdSIjo3MzYsIkpGSyI6Nzg3LCJMR0EiOjcyNX0sIkRUVyI6eyJFV1IiOjc1MCwiSkZLIjoxMjYzLCJMR0EiOjc5OX0sIk1JQSI6eyJFV1IiOjg3MywiSkZLIjo5NDAsIkxHQSI6ODUzfX19fQ=="},{"stock":{"EWR":1,"JFK":2,"LGA":2},"limits":{"MCO":999,"TPA":1024,"CLE":996,"FLL":1062,"PBI":1065},"schedule":{"MCO":{"EWR":[828,154,156],"JFK":[829,111,111],"LGA":[839,107,108]},"TPA":{"EWR":[1061,0,112],"JFK":[1045,13,106],"LGA":[853,55,56]},"CLE":{"EWR":[976,67,103],"JFK":[1005,23,108],"LGA":[825,97,107]},"FLL":{"EWR":[965,99,110],"JFK":[955,58,62],"LGA":[891,105,111]},"PBI":{"EWR":[960,53,56],"JFK":[958,44,56],"LGA":[894,55,56]}},"reveal":"eyJzY29yZXMiOnsiRVdSSkZLSkZLTEdBTEdBIjozLCJFV1JKRktMR0FKRktMR0EiOjQsIkVXUkpGS0xHQUxHQUpGSyI6MywiRVdSTEdBSkZLSkZLTEdBIjo0LCJFV1JMR0FKRktMR0FKRksiOjMsIkVXUkxHQUxHQUpGS0pGSyI6NCwiSkZLRVdSSkZLTEdBTEdBIjozLCJKRktFV1JMR0FKRktMR0EiOjQsIkpGS0VXUkxHQUxHQUpGSyI6MywiSkZLSkZLRVdSTEdBTEdBIjo0LCJKRktKRktMR0FFV1JMR0EiOjQsIkpGS0pGS0xHQUxHQUVXUiI6MywiSkZLTEdBRVdSSkZLTEdBIjo1LCJKRktMR0FFV1JMR0FKRksiOjQsIkpGS0xHQUpGS0VXUkxHQSI6NCwiSkZLTEdBSkZLTEdBRVdSIjozLCJKRktMR0FMR0FFV1JKRksiOjQsIkpGS0xHQUxHQUpGS0VXUiI6NCwiTEdBRVdSSkZLSkZLTEdBIjozLCJMR0FFV1JKRktMR0FKRksiOjIsIkxHQUVXUkxHQUpGS0pGSyI6MywiTEdBSkZLRVdSSkZLTEdBIjo0LCJMR0FKRktFV1JMR0FKRksiOjMsIkxHQUpGS0pGS0VXUkxHQSI6MywiTEdBSkZLSkZLTEdBRVdSIjoyLCJMR0FKRktMR0FFV1JKRksiOjMsIkxHQUpGS0xHQUpGS0VXUiI6MywiTEdBTEdBRVdSSkZLSkZLIjo0LCJMR0FMR0FKRktFV1JKRksiOjMsIkxHQUxHQUpGS0pGS0VXUiI6M30sInJ1bGUiOiJKRktMR0FMR0FKRktFV1IiLCJiZXN0IjoiSkZLTEdBRVdSSkZLTEdBIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTA4LTAyIiwiYXJyaXZhbHMiOnsiTUNPIjp7IkVXUiI6ODM4LCJKRksiOjgwNywiTEdBIjo4MTN9LCJUUEEiOnsiRVdSIjoxMDUzLCJKRksiOjExNzIsIkxHQSI6ODI2fSwiQ0xFIjp7IkVXUiI6OTczLCJKRksiOjExMTcsIkxHQSI6ODE5fSwiRkxMIjp7IkVXUiI6OTU5LCJKRksiOjk0OSwiTEdBIjo4Nzl9LCJQQkkiOnsiRVdSIjoxMTA4LCJKRksiOjExMjEsIkxHQSI6ODg2fX19fQ=="},{"stock":{"EWR":2,"JFK":1,"LGA":2},"limits":{"MIA":980,"ATL":922,"CLT":920,"MCO":938,"TPA":963},"schedule":{"MIA":{"EWR":[987,71,112],"JFK":[960,48,56],"LGA":[870,216,222]},"ATL":{"EWR":[838,183,202],"JFK":[958,0,56],"LGA":[812,254,273]},"CLT":{"EWR":[862,97,110],"JFK":[835,52,56],"LGA":[810,146,155]},"MCO":{"EWR":[828,166,174],"JFK":[829,106,111],"LGA":[837,110,112]},"TPA":{"EWR":[1075,0,112],"JFK":[1045,0,112],"LGA":[853,55,56]}},"reveal":"eyJzY29yZXMiOnsiRVdSRVdSSkZLTEdBTEdBIjo1LCJFV1JFV1JMR0FKRktMR0EiOjUsIkVXUkVXUkxHQUxHQUpGSyI6NCwiRVdSSkZLRVdSTEdBTEdBIjo0LCJFV1JKRktMR0FFV1JMR0EiOjQsIkVXUkpGS0xHQUxHQUVXUiI6MywiRVdSTEdBRVdSSkZLTEdBIjo1LCJFV1JMR0FFV1JMR0FKRksiOjQsIkVXUkxHQUpGS0VXUkxHQSI6NSwiRVdSTEdBSkZLTEdBRVdSIjo0LCJFV1JMR0FMR0FFV1JKRksiOjQsIkVXUkxHQUxHQUpGS0VXUiI6NCwiSkZLRVdSRVdSTEdBTEdBIjo1LCJKRktFV1JMR0FFV1JMR0EiOjUsIkpGS0VXUkxHQUxHQUVXUiI6NCwiSkZLTEdBRVdSRVdSTEdBIjo1LCJKRktMR0FFV1JMR0FFV1IiOjQsIkpGS0xHQUxHQUVXUkVXUiI6NCwiTEdBRVdSRVdSSkZLTEdBIjo1LCJMR0FFV1JFV1JMR0FKRksiOjQsIkxHQUVXUkpGS0VXUkxHQSI6NSwiTEdBRVdSSkZLTEdBRVdSIjo0LCJMR0FFV1JMR0FFV1JKRksiOjQsIkxHQUVXUkxHQUpGS0VXUiI6NCwiTEdBSkZLRVdSRVdSTEdBIjo0LCJMR0FKRktFV1JMR0FFV1IiOjMsIkxHQUpGS0xHQUVXUkVXUiI6MywiTEdBTEdBRVdSRVdSSkZLIjo0LCJMR0FMR0FFV1JKRktFV1IiOjQsIkxHQUxHQUpGS0VXUkVXUiI6NH0sInJ1bGUiOiJMR0FFV1JKRktFV1JMR0EiLCJiZXN0IjoiRVdSRVdSSkZLTEdBTEdBIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTA4LTI3IiwiYXJyaXZhbHMiOnsiTUlBIjp7IkVXUiI6OTc5LCJKRksiOjkxNSwiTEdBIjo4Nzl9LCJBVEwiOnsiRVdSIjo4MDksIkpGSyI6OTMwLCJMR0EiOjc4Nn0sIkNMVCI6eyJFV1IiOjg0MCwiSkZLIjo4MjgsIkxHQSI6Nzk0fSwiTUNPIjp7IkVXUiI6ODEyLCJKRksiOjg0NywiTEdBIjo4MTJ9LCJUUEEiOnsiRVdSIjoxMDc4LCJKRksiOjExMjYsIkxHQSI6ODI4fX19fQ=="},{"stock":{"EWR":2,"JFK":2,"LGA":1},"limits":{"PBI":1012,"BOS":874,"DTW":906,"MIA":980,"ATL":939},"schedule":{"PBI":{"EWR":[1127,0,62],"JFK":[935,49,56],"LGA":[888,56,56]},"BOS":{"EWR":[750,153,156],"JFK":[790,151,154],"LGA":[791,125,131]},"DTW":{"EWR":[878,73,90],"JFK":[1073,0,95],"LGA":[782,99,101]},"MIA":{"EWR":[890,98,101],"JFK":[960,53,56],"LGA":[856,211,214]},"ATL":{"EWR":[839,169,178],"JFK":[951,23,56],"LGA":[815,268,273]}},"reveal":"eyJzY29yZXMiOnsiRVdSRVdSSkZLSkZLTEdBIjozLCJFV1JFV1JKRktMR0FKRksiOjIsIkVXUkVXUkxHQUpGS0pGSyI6MywiRVdSSkZLRVdSSkZLTEdBIjo0LCJFV1JKRktFV1JMR0FKRksiOjMsIkVXUkpGS0pGS0VXUkxHQSI6MywiRVdSSkZLSkZLTEdBRVdSIjozLCJFV1JKRktMR0FFV1JKRksiOjMsIkVXUkpGS0xHQUpGS0VXUiI6NCwiRVdSTEdBRVdSSkZLSkZLIjozLCJFV1JMR0FKRktFV1JKRksiOjIsIkVXUkxHQUpGS0pGS0VXUiI6MywiSkZLRVdSRVdSSkZLTEdBIjo1LCJKRktFV1JFV1JMR0FKRksiOjQsIkpGS0VXUkpGS0VXUkxHQSI6NCwiSkZLRVdSSkZLTEdBRVdSIjo0LCJKRktFV1JMR0FFV1JKRksiOjQsIkpGS0VXUkxHQUpGS0VXUiI6NSwiSkZLSkZLRVdSRVdSTEdBIjo1LCJKRktKRktFV1JMR0FFV1IiOjUsIkpGS0pGS0xHQUVXUkVXUiI6NSwiSkZLTEdBRVdSRVdSSkZLIjo0LCJKRktMR0FFV1JKRktFV1IiOjUsIkpGS0xHQUpGS0VXUkVXUiI6NCwiTEdBRVdSRVdSSkZLSkZLIjo0LCJMR0FFV1JKRktFV1JKRksiOjMsIkxHQUVXUkpGS0pGS0VXUiI6NCwiTEdBSkZLRVdSRVdSSkZLIjo0LCJMR0FKRktFV1JKRktFV1IiOjUsIkxHQUpGS0pGS0VXUkVXUiI6NH0sInJ1bGUiOiJKRktKRktMR0FFV1JFV1IiLCJiZXN0IjoiSkZLRVdSRVdSSkZLTEdBIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTA5LTIxIiwiYXJyaXZhbHMiOnsiUEJJIjp7IkVXUiI6MTEwMywiSkZLIjo5NTUsIkxHQSI6ODg2fSwiQk9TIjp7IkVXUiI6ODI3LCJKRksiOjc4NywiTEdBIjo4MDR9LCJEVFciOnsiRVdSIjo4OTMsIkpGSyI6MTAzNywiTEdBIjo3NzB9LCJNSUEiOnsiRVdSIjo4ODQsIkpGSyI6OTQxLCJMR0EiOjgyN30sIkFUTCI6eyJFV1IiOjgyMSwiSkZLIjo5NjQsIkxHQSI6Nzk3fX19fQ=="},{"stock":{"EWR":1,"JFK":2,"LGA":2},"limits":{"TPA":934,"CLE":901,"FLL":1007,"PBI":972,"BOS":812},"schedule":{"TPA":{"EWR":[870,17,17],"JFK":[1070,0,112],"LGA":[857,60,60]},"CLE":{"EWR":[969,0,112],"JFK":[1005,0,69],"LGA":[824,59,67]},"FLL":{"EWR":[985,125,146],"JFK":[930,48,48],"LGA":[1013,64,108]},"PBI":{"EWR":[986,31,50],"JFK":[935,49,56],"LGA":[895,55,56]},"BOS":{"EWR":[750,151,158],"JFK":[792,149,162],"LGA":[735,129,134]}},"reveal":"eyJzY29yZXMiOnsiRVdSSkZLSkZLTEdBTEdBIjo0LCJFV1JKRktMR0FKRktMR0EiOjQsIkVXUkpGS0xHQUxHQUpGSyI6NCwiRVdSTEdBSkZLSkZLTEdBIjo1LCJFV1JMR0FKRktMR0FKRksiOjUsIkVXUkxHQUxHQUpGS0pGSyI6NSwiSkZLRVdSSkZLTEdBTEdBIjozLCJKRktFV1JMR0FKRktMR0EiOjMsIkpGS0VXUkxHQUxHQUpGSyI6MywiSkZLSkZLRVdSTEdBTEdBIjozLCJKRktKRktMR0FFV1JMR0EiOjIsIkpGS0pGS0xHQUxHQUVXUiI6MywiSkZLTEdBRVdSSkZLTEdBIjo0LCJKRktMR0FFV1JMR0FKRksiOjQsIkpGS0xHQUpGS0VXUkxHQSI6MywiSkZLTEdBSkZLTEdBRVdSIjo0LCJKRktMR0FMR0FFV1JKRksiOjMsIkpGS0xHQUxHQUpGS0VXUiI6NCwiTEdBRVdSSkZLSkZLTEdBIjo0LCJMR0FFV1JKRktMR0FKRksiOjQsIkxHQUVXUkxHQUpGS0pGSyI6NCwiTEdBSkZLRVdSSkZLTEdBIjo0LCJMR0FKRktFV1JMR0FKRksiOjQsIkxHQUpGS0pGS0VXUkxHQSI6MywiTEdBSkZLSkZLTEdBRVdSIjo0LCJMR0FKRktMR0FFV1JKRksiOjMsIkxHQUpGS0xHQUpGS0VXUiI6NCwiTEdBTEdBRVdSSkZLSkZLIjo1LCJMR0FMR0FKRktFV1JKRksiOjQsIkxHQUxHQUpGS0pGS0VXUiI6NX0sInJ1bGUiOiJFV1JMR0FKRktMR0FKRksiLCJiZXN0IjoiRVdSTEdBSkZLSkZLTEdBIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTEwLTE2IiwiYXJyaXZhbHMiOnsiVFBBIjp7IkVXUiI6ODUxLCJKRksiOjEwNzksIkxHQSI6ODQyfSwiQ0xFIjp7IkVXUiI6OTc2LCJKRksiOjEwMTAsIkxHQSI6ODM2fSwiRkxMIjp7IkVXUiI6OTUzLCJKRksiOjkxMiwiTEdBIjo5OTl9LCJQQkkiOnsiRVdSIjo5NzQsIkpGSyI6OTE4LCJMR0EiOjg3M30sIkJPUyI6eyJFV1IiOjc0MiwiSkZLIjo3NjksIkxHQSI6NzE5fX19fQ=="},{"stock":{"EWR":2,"JFK":1,"LGA":2},"limits":{"ATL":890,"CLT":892,"MCO":912,"TPA":927,"CLE":904},"schedule":{"ATL":{"EWR":[842,125,133],"JFK":[924,0,56],"LGA":[810,274,275]},"CLT":{"EWR":[872,94,109],"JFK":[839,54,56],"LGA":[812,183,190]},"MCO":{"EWR":[873,165,168],"JFK":[832,112,113],"LGA":[915,36,56]},"TPA":{"EWR":[847,39,39],"JFK":[1070,0,112],"LGA":[879,56,56]},"CLE":{"EWR":[954,0,112],"JFK":[1005,0,61],"LGA":[824,56,62]}},"reveal":"eyJzY29yZXMiOnsiRVdSRVdSSkZLTEdBTEdBIjo1LCJFV1JFV1JMR0FKRktMR0EiOjQsIkVXUkVXUkxHQUxHQUpGSyI6NCwiRVdSSkZLRVdSTEdBTEdBIjo1LCJFV1JKRktMR0FFV1JMR0EiOjUsIkVXUkpGS0xHQUxHQUVXUiI6NCwiRVdSTEdBRVdSSkZLTEdBIjo0LCJFV1JMR0FFV1JMR0FKRksiOjQsIkVXUkxHQUpGS0VXUkxHQSI6NSwiRVdSTEdBSkZLTEdBRVdSIjo0LCJFV1JMR0FMR0FFV1JKRksiOjQsIkVXUkxHQUxHQUpGS0VXUiI6MywiSkZLRVdSRVdSTEdBTEdBIjo0LCJKRktFV1JMR0FFV1JMR0EiOjQsIkpGS0VXUkxHQUxHQUVXUiI6MywiSkZLTEdBRVdSRVdSTEdBIjo0LCJKRktMR0FFV1JMR0FFV1IiOjMsIkpGS0xHQUxHQUVXUkVXUiI6MywiTEdBRVdSRVdSSkZLTEdBIjo0LCJMR0FFV1JFV1JMR0FKRksiOjQsIkxHQUVXUkpGS0VXUkxHQSI6NSwiTEdBRVdSSkZLTEdBRVdSIjo0LCJMR0FFV1JMR0FFV1JKRksiOjQsIkxHQUVXUkxHQUpGS0VXUiI6MywiTEdBSkZLRVdSRVdSTEdBIjo1LCJMR0FKRktFV1JMR0FFV1IiOjQsIkxHQUpGS0xHQUVXUkVXUiI6NCwiTEdBTEdBRVdSRVdSSkZLIjo0LCJMR0FMR0FFV1JKRktFV1IiOjMsIkxHQUxHQUpGS0VXUkVXUiI6NH0sInJ1bGUiOiJMR0FKRktFV1JFV1JMR0EiLCJiZXN0IjoiRVdSRVdSSkZLTEdBTEdBIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTExLTEwIiwiYXJyaXZhbHMiOnsiQVRMIjp7IkVXUiI6ODM4LCJKRksiOjkxMSwiTEdBIjo3OTZ9LCJDTFQiOnsiRVdSIjo4NjksIkpGSyI6ODE5LCJMR0EiOjc5Mn0sIk1DTyI6eyJFV1IiOjg2NCwiSkZLIjo4MDgsIkxHQSI6ODk5fSwiVFBBIjp7IkVXUiI6ODQ3LCJKRksiOjExMDgsIkxHQSI6ODcxfSwiQ0xFIjp7IkVXUiI6OTQ1LCJKRksiOjEwMDIsIkxHQSI6ODA1fX19fQ=="},{"stock":{"EWR":2,"JFK":2,"LGA":1},"limits":{"BOS":824,"DTW":869,"MIA":966,"ATL":911,"CLT":906},"schedule":{"BOS":{"EWR":[784,100,100],"JFK":[804,156,167],"LGA":[730,122,131]},"DTW":{"EWR":[775,91,97],"JFK":[1108,0,55],"LGA":[889,19,111]},"MIA":{"EWR":[875,70,71],"JFK":[935,53,56],"LGA":[872,210,211]},"ATL":{"EWR":[848,166,173],"JFK":[935,0,56],"LGA":[817,296,298]},"CLT":{"EWR":[906,67,102],"JFK":[840,51,55],"LGA":[812,225,228]}},"reveal":"eyJzY29yZXMiOnsiRVdSRVdSSkZLSkZLTEdBIjoyLCJFV1JFV1JKRktMR0FKRksiOjMsIkVXUkVXUkxHQUpGS0pGSyI6MiwiRVdSSkZLRVdSSkZLTEdBIjoxLCJFV1JKRktFV1JMR0FKRksiOjIsIkVXUkpGS0pGS0VXUkxHQSI6MSwiRVdSSkZLSkZLTEdBRVdSIjoxLCJFV1JKRktMR0FFV1JKRksiOjEsIkVXUkpGS0xHQUpGS0VXUiI6MCwiRVdSTEdBRVdSSkZLSkZLIjoyLCJFV1JMR0FKRktFV1JKRksiOjIsIkVXUkxHQUpGS0pGS0VXUiI6MSwiSkZLRVdSRVdSSkZLTEdBIjoyLCJKRktFV1JFV1JMR0FKRksiOjMsIkpGS0VXUkpGS0VXUkxHQSI6MiwiSkZLRVdSSkZLTEdBRVdSIjoyLCJKRktFV1JMR0FFV1JKRksiOjIsIkpGS0VXUkxHQUpGS0VXUiI6MSwiSkZLSkZLRVdSRVdSTEdBIjoxLCJKRktKRktFV1JMR0FFV1IiOjEsIkpGS0pGS0xHQUVXUkVXUiI6MCwiSkZLTEdBRVdSRVdSSkZLIjoyLCJKRktMR0FFV1JKRktFV1IiOjEsIkpGS0xHQUpGS0VXUkVXUiI6MSwiTEdBRVdSRVdSSkZLSkZLIjozLCJMR0FFV1JKRktFV1JKRksiOjMsIkxHQUVXUkpGS0pGS0VXUiI6MiwiTEdBSkZLRVdSRVdSSkZLIjoyLCJMR0FKRktFV1JKRktFV1IiOjEsIkxHQUpGS0pGS0VXUkVXUiI6MX0sInJ1bGUiOiJFV1JFV1JKRktMR0FKRksiLCJiZXN0IjoiRVdSRVdSSkZLTEdBSkZLIiwib3V0Y29tZSI6eyJkYXkiOiIyMDEzLTEyLTA1IiwiYXJyaXZhbHMiOnsiQk9TIjp7IkVXUiI6OTE0LCJKRksiOjg1OSwiTEdBIjpudWxsfSwiRFRXIjp7IkVXUiI6NzY3LCJKRksiOjEyNDksIkxHQSI6MTE3OX0sIk1JQSI6eyJFV1IiOjkwMiwiSkZLIjo5MTEsIkxHQSI6MTAyOX0sIkFUTCI6eyJFV1IiOjk3NSwiSkZLIjo5MzksIkxHQSI6OTYxfSwiQ0xUIjp7IkVXUiI6OTEzLCJKRksiOjgyNCwiTEdBIjpudWxsfX19fQ=="}],[{"sites":{"A":{"label":"Rat Activity","summary":{"Initial":[4,5],"Compliance":[3,3]},"seen":14,"recent":["413d CF","285d IF","244d CF","76d IF"]},"B":{"label":"Rat Activity","summary":{"Initial":[1,3],"Compliance":[1,1]},"seen":23,"recent":["576d IP","397d IP","212d IF","160d CF"]},"C":{"label":"Rat Activity","summary":{"Initial":[2,4],"Compliance":[2,3]},"seen":26,"recent":["215d CP","205d IF","134d CF","63d CF"]},"D":{"label":"Rat Activity","summary":{"Initial":[4,5],"Compliance":[4,4]},"seen":21,"recent":["341d CF","211d IF","204d IF","141d CF"]},"E":{"label":"Failed for Rat Act","summary":{"Initial":[3,3],"Compliance":[0,3]},"seen":19,"recent":["385d IF","337d CP","202d IF","142d CP"]},"F":{"label":"Rat Activity","summary":{"Initial":[2,3],"Compliance":[1,2]},"seen":23,"recent":["546d CF","392d IF","341d CP","211d IP"]},"G":{"label":"Rat Activity","summary":{"Initial":[6,6],"Compliance":[6,6]},"seen":2,"recent":["386d CF","148d IF","138d IF","119d CF"]},"H":{"label":"Rat Activity","summary":{"Initial":[4,4],"Compliance":[5,5]},"seen":26,"recent":["391d IF","338d CF","205d IF","103d CF"]}},"reveal":"eyJzY29yZXMiOnsiQUJDIjozLCJBQkQiOjMsIkFCRSI6MiwiQUJGIjozLCJBQkciOjMsIkFCSCI6MywiQUNEIjozLCJBQ0UiOjIsIkFDRiI6MywiQUNHIjozLCJBQ0giOjMsIkFERSI6MiwiQURGIjozLCJBREciOjMsIkFESCI6MywiQUVGIjoyLCJBRUciOjIsIkFFSCI6MiwiQUZHIjozLCJBRkgiOjMsIkFHSCI6MywiQkNEIjozLCJCQ0UiOjIsIkJDRiI6MywiQkNHIjozLCJCQ0giOjMsIkJERSI6MiwiQkRGIjozLCJCREciOjMsIkJESCI6MywiQkVGIjoyLCJCRUciOjIsIkJFSCI6MiwiQkZHIjozLCJCRkgiOjMsIkJHSCI6MywiQ0RFIjoyLCJDREYiOjMsIkNERyI6MywiQ0RIIjozLCJDRUYiOjIsIkNFRyI6MiwiQ0VIIjoyLCJDRkciOjMsIkNGSCI6MywiQ0dIIjozLCJERUYiOjIsIkRFRyI6MiwiREVIIjoyLCJERkciOjMsIkRGSCI6MywiREdIIjozLCJFRkciOjIsIkVGSCI6MiwiRUdIIjoyLCJGR0giOjN9LCJydWxlIjoiREdIIiwiYmVzdCI6IkFCQyIsIm91dGNvbWUiOnsiZmFpbHVyZXMiOlsiQSIsIkIiLCJDIiwiRCIsIkYiLCJHIiwiSCJdfX0="},{"sites":{"A":{"label":"Rat Activity","summary":{"Initial":[5,7],"Compliance":[4,5]},"seen":27,"recent":["124d IP","104d IP","97d CP","50d IF"]},"B":{"label":"Rat Activity","summary":{"Initial":[3,3],"Compliance":[4,5]},"seen":13,"recent":["376d IF","306d CF","194d IF","161d CP"]},"C":{"label":"Rat Activity","summary":{"Initial":[0,3],"Compliance":[0,0]},"seen":23,"recent":["576d IP","397d IP","212d IP"]},"D":{"label":"Failed for Other R","summary":{"Initial":[2,3],"Compliance":[1,2]},"seen":20,"recent":["527d CP","387d IF","338d CF","205d IP"]},"E":{"label":"Failed for Other R","summary":{"Initial":[3,3],"Compliance":[2,2]},"seen":27,"recent":["462d CF","397d IF","210d IF","187d CF"]},"F":{"label":"Rat Activity","summary":{"Initial":[1,4],"Compliance":[0,1]},"seen":26,"recent":["568d IF","537d CP","394d IP","209d IP"]},"G":{"label":"Failed for Rat Act","summary":{"Initial":[2,2],"Compliance":[1,2]},"seen":13,"recent":["700d IF","677d CF","350d IF","310d CP"]},"H":{"label":"Rat Activity","summary":{"Initial":[0,4],"Compliance":[0,0]},"seen":29,"recent":["660d IP","467d IP","300d IP","113d IP"]}},"reveal":"eyJzY29yZXMiOnsiQUJDIjoyLCJBQkQiOjIsIkFCRSI6MywiQUJGIjoyLCJBQkciOjMsIkFCSCI6MiwiQUNEIjoxLCJBQ0UiOjIsIkFDRiI6MSwiQUNHIjoyLCJBQ0giOjEsIkFERSI6MiwiQURGIjoxLCJBREciOjIsIkFESCI6MSwiQUVGIjoyLCJBRUciOjMsIkFFSCI6MiwiQUZHIjoyLCJBRkgiOjEsIkFHSCI6MiwiQkNEIjoxLCJCQ0UiOjIsIkJDRiI6MSwiQkNHIjoyLCJCQ0giOjEsIkJERSI6MiwiQkRGIjoxLCJCREciOjIsIkJESCI6MSwiQkVGIjoyLCJCRUciOjMsIkJFSCI6MiwiQkZHIjoyLCJCRkgiOjEsIkJHSCI6MiwiQ0RFIjoxLCJDREYiOjAsIkNERyI6MSwiQ0RIIjowLCJDRUYiOjEsIkNFRyI6MiwiQ0VIIjoxLCJDRkciOjEsIkNGSCI6MCwiQ0dIIjoxLCJERUYiOjEsIkRFRyI6MiwiREVIIjoxLCJERkciOjEsIkRGSCI6MCwiREdIIjoxLCJFRkciOjIsIkVGSCI6MSwiRUdIIjoyLCJGR0giOjF9LCJydWxlIjoiQUJFIiwiYmVzdCI6IkFCRSIsIm91dGNvbWUiOnsiZmFpbHVyZXMiOlsiQSIsIkIiLCJFIiwiRyJdfX0="},{"sites":{"A":{"label":"Rat Activity","summary":{"Initial":[5,5],"Compliance":[5,5]},"seen":6,"recent":["240d IF","210d CF","155d IF","126d CF"]},"B":{"label":"Failed for Other R","summary":{"Initial":[0,0],"Compliance":[0,0]},"seen":6,"recent":[]},"C":{"label":"Failed for Other R","summary":{"Initial":[1,7],"Compliance":[0,1]},"seen":14,"recent":["349d IP","190d IF","161d CP","134d IP"]},"D":{"label":"Rat Activity","summary":{"Initial":[6,6],"Compliance":[11,12]},"seen":5,"recent":["194d IF","170d CP","138d IF","111d CF"]},"E":{"label":"Rat Activity","summary":{"Initial":[1,3],"Compliance":[1,2]},"seen":20,"recent":["534d CF","391d IP","349d CP","209d IP"]},"F":{"label":"Rat Activity","summary":{"Initial":[0,3],"Compliance":[0,0]},"seen":9,"recent":["555d IP","377d IP","198d IP"]},"G":{"label":"Failed for Other R","summary":{"Initial":[0,3],"Compliance":[1,1]},"seen":22,"recent":["715d CF","561d IP","386d IP","204d IP"]},"H":{"label":"Rat Activity","summary":{"Initial":[2,3],"Compliance":[2,2]},"seen":5,"recent":["328d IF","287d CF","71d IF","35d CF"]}},"reveal":"eyJzY29yZXMiOnsiQUJDIjozLCJBQkQiOjMsIkFCRSI6MywiQUJGIjoyLCJBQkciOjIsIkFCSCI6MywiQUNEIjozLCJBQ0UiOjMsIkFDRiI6MiwiQUNHIjoyLCJBQ0giOjMsIkFERSI6MywiQURGIjoyLCJBREciOjIsIkFESCI6MywiQUVGIjoyLCJBRUciOjIsIkFFSCI6MywiQUZHIjoxLCJBRkgiOjIsIkFHSCI6MiwiQkNEIjozLCJCQ0UiOjMsIkJDRiI6MiwiQkNHIjoyLCJCQ0giOjMsIkJERSI6MywiQkRGIjoyLCJCREciOjIsIkJESCI6MywiQkVGIjoyLCJCRUciOjIsIkJFSCI6MywiQkZHIjoxLCJCRkgiOjIsIkJHSCI6MiwiQ0RFIjozLCJDREYiOjIsIkNERyI6MiwiQ0RIIjozLCJDRUYiOjIsIkNFRyI6MiwiQ0VIIjozLCJDRkciOjEsIkNGSCI6MiwiQ0dIIjoyLCJERUYiOjIsIkRFRyI6MiwiREVIIjozLCJERkciOjEsIkRGSCI6MiwiREdIIjoyLCJFRkciOjEsIkVGSCI6MiwiRUdIIjoyLCJGR0giOjF9LCJydWxlIjoiQURIIiwiYmVzdCI6IkFCQyIsIm91dGNvbWUiOnsiZmFpbHVyZXMiOlsiQSIsIkIiLCJDIiwiRCIsIkUiLCJIIl19fQ=="},{"sites":{"A":{"label":"Rat Activity","summary":{"Initial":[3,3],"Compliance":[4,4]},"seen":20,"recent":["383d IF","337d CF","204d IF","131d CF"]},"B":{"label":"Rat Activity","summary":{"Initial":[3,3],"Compliance":[4,4]},"seen":22,"recent":["390d IF","343d CF","201d IF","100d CF"]},"C":{"label":"Rat Activity","summary":{"Initial":[0,2],"Compliance":[0,0]},"seen":21,"recent":["378d IP","62d IP"]},"D":{"label":"Failed for Rat Act","summary":{"Initial":[1,3],"Compliance":[0,1]},"seen":20,"recent":["566d IF","461d CP","387d IP","201d IP"]},"E":{"label":"Failed for Other R","summary":{"Initial":[0,1],"Compliance":[0,0]},"seen":14,"recent":["28d IP"]},"F":{"label":"Failed for Other R","summary":{"Initial":[0,3],"Compliance":[0,0]},"seen":22,"recent":["565d IP","390d IP","201d IP"]},"G":{"label":"Rat Activity","summary":{"Initial":[3,4],"Compliance":[3,3]},"seen":23,"recent":["202d IF","120d CF","47d IF","14d CF"]},"H":{"label":"Rat Activity","summary":{"Initial":[0,4],"Compliance":[0,0]},"seen":26,"recent":["568d IP","394d IP","209d IP","135d IP"]}},"reveal":"eyJzY29yZXMiOnsiQUJDIjoyLCJBQkQiOjMsIkFCRSI6MiwiQUJGIjoyLCJBQkciOjMsIkFCSCI6MywiQUNEIjoyLCJBQ0UiOjEsIkFDRiI6MSwiQUNHIjoyLCJBQ0giOjIsIkFERSI6MiwiQURGIjoyLCJBREciOjMsIkFESCI6MywiQUVGIjoxLCJBRUciOjIsIkFFSCI6MiwiQUZHIjoyLCJBRkgiOjIsIkFHSCI6MywiQkNEIjoyLCJCQ0UiOjEsIkJDRiI6MSwiQkNHIjoyLCJCQ0giOjIsIkJERSI6MiwiQkRGIjoyLCJCREciOjMsIkJESCI6MywiQkVGIjoxLCJCRUciOjIsIkJFSCI6MiwiQkZHIjoyLCJCRkgiOjIsIkJHSCI6MywiQ0RFIjoxLCJDREYiOjEsIkNERyI6MiwiQ0RIIjoyLCJDRUYiOjAsIkNFRyI6MSwiQ0VIIjoxLCJDRkciOjEsIkNGSCI6MSwiQ0dIIjoyLCJERUYiOjEsIkRFRyI6MiwiREVIIjoyLCJERkciOjIsIkRGSCI6MiwiREdIIjozLCJFRkciOjEsIkVGSCI6MSwiRUdIIjoyLCJGR0giOjJ9LCJydWxlIjoiQUJHIiwiYmVzdCI6IkFCRCIsIm91dGNvbWUiOnsiZmFpbHVyZXMiOlsiQSIsIkIiLCJEIiwiRyIsIkgiXX19"},{"sites":{"A":{"label":"Failed for Other R","summary":{"Initial":[0,0],"Compliance":[0,0]},"seen":17,"recent":[]},"B":{"label":"Rat Activity","summary":{"Initial":[1,3],"Compliance":[0,1]},"seen":19,"recent":["563d IP","381d IP","205d IF","156d CP"]},"C":{"label":"Rat Activity","summary":{"Initial":[0,3],"Compliance":[0,0]},"seen":26,"recent":["572d IP","393d IP","211d IP"]},"D":{"label":"Failed for Rat Act","summary":{"Initial":[0,4],"Compliance":[0,0]},"seen":10,"recent":["628d IP","439d IP","260d IP","68d IP"]},"E":{"label":"Rat Activity","summary":{"Initial":[2,3],"Compliance":[2,2]},"seen":8,"recent":["369d IF","334d CF","193d IF","164d CF"]},"F":{"label":"Rat Activity","summary":{"Initial":[1,3],"Compliance":[2,2]},"seen":16,"recent":["380d IF","380d IP","341d CF","16d IP"]},"G":{"label":"Failed for Rat Act","summary":{"Initial":[2,4],"Compliance":[1,2]},"seen":22,"recent":["569d IF","528d CP","393d IP","207d IP"]},"H":{"label":"Rat Activity","summary":{"Initial":[0,3],"Compliance":[0,0]},"seen":18,"recent":["631d IP","283d IP","179d IP"]}},"reveal":"eyJzY29yZXMiOnsiQUJDIjoyLCJBQkQiOjMsIkFCRSI6MywiQUJGIjoyLCJBQkciOjIsIkFCSCI6MywiQUNEIjoyLCJBQ0UiOjIsIkFDRiI6MSwiQUNHIjoxLCJBQ0giOjIsIkFERSI6MywiQURGIjoyLCJBREciOjIsIkFESCI6MywiQUVGIjoyLCJBRUciOjIsIkFFSCI6MywiQUZHIjoxLCJBRkgiOjIsIkFHSCI6MiwiQkNEIjoyLCJCQ0UiOjIsIkJDRiI6MSwiQkNHIjoxLCJCQ0giOjIsIkJERSI6MywiQkRGIjoyLCJCREciOjIsIkJESCI6MywiQkVGIjoyLCJCRUciOjIsIkJFSCI6MywiQkZHIjoxLCJCRkgiOjIsIkJHSCI6MiwiQ0RFIjoyLCJDREYiOjEsIkNERyI6MSwiQ0RIIjoyLCJDRUYiOjEsIkNFRyI6MSwiQ0VIIjoyLCJDRkciOjAsIkNGSCI6MSwiQ0dIIjoxLCJERUYiOjIsIkRFRyI6MiwiREVIIjozLCJERkciOjEsIkRGSCI6MiwiREdIIjoyLCJFRkciOjEsIkVGSCI6MiwiRUdIIjoyLCJGR0giOjF9LCJydWxlIjoiQUVGIiwiYmVzdCI6IkFCRCIsIm91dGNvbWUiOnsiZmFpbHVyZXMiOlsiQSIsIkIiLCJEIiwiRSIsIkgiXX19"},{"sites":{"A":{"label":"Rat Activity","summary":{"Initial":[1,3],"Compliance":[2,2]},"seen":29,"recent":["571d IF","520d CF","394d IP","215d IP"]},"B":{"label":"Failed for Other R","summary":{"Initial":[0,2],"Compliance":[0,0]},"seen":5,"recent":["674d IP","346d IP"]},"C":{"label":"Rat Activity","summary":{"Initial":[2,3],"Compliance":[2,2]},"seen":8,"recent":["669d CF","519d IP","186d IF","163d CF"]},"D":{"label":"Failed for Rat Act","summary":{"Initial":[3,3],"Compliance":[3,4]},"seen":26,"recent":["379d IF","345d CF","204d IF","155d CP"]},"E":{"label":"Failed for Other R","summary":{"Initial":[1,4],"Compliance":[1,1]},"seen":26,"recent":["571d IP","549d CF","393d IP","213d IP"]},"F":{"label":"Rat Activity","summary":{"Initial":[1,4],"Compliance":[0,1]},"seen":17,"recent":["500d CP","387d IP","204d IP","51d IP"]},"G":{"label":"Rat Activity","summary":{"Initial":[2,4],"Compliance":[0,1]},"seen":16,"recent":["423d IP","263d IF","242d IF","207d CP"]},"H":{"label":"Rat Activity","summary":{"Initial":[1,3],"Compliance":[0,1]},"seen":18,"recent":["563d IP","386d IP","199d IF","137d CP"]}},"reveal":"eyJzY29yZXMiOnsiQUJDIjoxLCJBQkQiOjEsIkFCRSI6MCwiQUJGIjoxLCJBQkciOjEsIkFCSCI6MSwiQUNEIjoyLCJBQ0UiOjEsIkFDRiI6MiwiQUNHIjoyLCJBQ0giOjIsIkFERSI6MSwiQURGIjoyLCJBREciOjIsIkFESCI6MiwiQUVGIjoxLCJBRUciOjEsIkFFSCI6MSwiQUZHIjoyLCJBRkgiOjIsIkFHSCI6MiwiQkNEIjoyLCJCQ0UiOjEsIkJDRiI6MiwiQkNHIjoyLCJCQ0giOjIsIkJERSI6MSwiQkRGIjoyLCJCREciOjIsIkJESCI6MiwiQkVGIjoxLCJCRUciOjEsIkJFSCI6MSwiQkZHIjoyLCJCRkgiOjIsIkJHSCI6MiwiQ0RFIjoyLCJDREYiOjMsIkNERyI6MywiQ0RIIjozLCJDRUYiOjIsIkNFRyI6MiwiQ0VIIjoyLCJDRkciOjMsIkNGSCI6MywiQ0dIIjozLCJERUYiOjIsIkRFRyI6MiwiREVIIjoyLCJERkciOjMsIkRGSCI6MywiREdIIjozLCJFRkciOjIsIkVGSCI6MiwiRUdIIjoyLCJGR0giOjN9LCJydWxlIjoiQUNEIiwiYmVzdCI6IkNERiIsIm91dGNvbWUiOnsiZmFpbHVyZXMiOlsiQyIsIkQiLCJGIiwiRyIsIkgiXX19"},{"sites":{"A":{"label":"Failed for Rat Act","summary":{"Initial":[4,4],"Compliance":[5,5]},"seen":25,"recent":["395d IF","360d CF","211d IF","155d CF"]},"B":{"label":"Failed for Other R","summary":{"Initial":[0,3],"Compliance":[0,0]},"seen":26,"recent":["571d IP","395d IP","213d IP"]},"C":{"label":"Rat Activity","summary":{"Initial":[4,4],"Compliance":[4,5]},"seen":18,"recent":["199d IF","138d CF","81d IF","54d CF"]},"D":{"label":"Rat Activity","summary":{"Initial":[0,0],"Compliance":[0,0]},"seen":17,"recent":[]},"E":{"label":"Rat Activity","summary":{"Initial":[1,3],"Compliance":[0,1]},"seen":25,"recent":["570d IP","389d IF","341d CP","208d IP"]},"F":{"label":"Rat Activity","summary":{"Initial":[2,3],"Compliance":[1,1]},"seen":30,"recent":["691d IF","684d IF","619d CF","292d IP"]},"G":{"label":"Rat Activity","summary":{"Initial":[3,3],"Compliance":[4,4]},"seen":8,"recent":["367d IF","337d CF","192d IF","164d CF"]},"H":{"label":"Rat Activity","summary":{"Initial":[2,4],"Compliance":[1,2]},"seen":9,"recent":["513d CP","361d IF","302d CF","177d IP"]}},"reveal":"eyJzY29yZXMiOnsiQUJDIjoyLCJBQkQiOjEsIkFCRSI6MSwiQUJGIjoyLCJBQkciOjIsIkFCSCI6MiwiQUNEIjoyLCJBQ0UiOjIsIkFDRiI6MywiQUNHIjozLCJBQ0giOjMsIkFERSI6MSwiQURGIjoyLCJBREciOjIsIkFESCI6MiwiQUVGIjoyLCJBRUciOjIsIkFFSCI6MiwiQUZHIjozLCJBRkgiOjMsIkFHSCI6MywiQkNEIjoxLCJCQ0UiOjEsIkJDRiI6MiwiQkNHIjoyLCJCQ0giOjIsIkJERSI6MCwiQkRGIjoxLCJCREciOjEsIkJESCI6MSwiQkVGIjoxLCJCRUciOjEsIkJFSCI6MSwiQkZHIjoyLCJCRkgiOjIsIkJHSCI6MiwiQ0RFIjoxLCJDREYiOjIsIkNERyI6MiwiQ0RIIjoyLCJDRUYiOjIsIkNFRyI6MiwiQ0VIIjoyLCJDRkciOjMsIkNGSCI6MywiQ0dIIjozLCJERUYiOjEsIkRFRyI6MSwiREVIIjoxLCJERkciOjIsIkRGSCI6MiwiREdIIjoyLCJFRkciOjIsIkVGSCI6MiwiRUdIIjoyLCJGR0giOjN9LCJydWxlIjoiQUNHIiwiYmVzdCI6IkFDRiIsIm91dGNvbWUiOnsiZmFpbHVyZXMiOlsiQSIsIkMiLCJGIiwiRyIsIkgiXX19"},{"sites":{"A":{"label":"Rat Activity","summary":{"Initial":[0,0],"Compliance":[0,0]},"seen":17,"recent":[]},"B":{"label":"Rat Activity","summary":{"Initial":[0,2],"Compliance":[0,0]},"seen":17,"recent":["729d IP","381d IP"]},"C":{"label":"Failed for Rat Act","summary":{"Initial":[1,3],"Compliance":[0,1]},"seen":19,"recent":["569d IP","388d IF","340d CP","205d IP"]},"D":{"label":"Rat Activity","summary":{"Initial":[6,7],"Compliance":[5,8]},"seen":9,"recent":["192d IF","165d CP","165d CP","9d IP"]},"E":{"label":"Rat Activity","summary":{"Initial":[0,2],"Compliance":[0,0]},"seen":17,"recent":["726d IP","386d IP"]},"F":{"label":"Failed for Other R","summary":{"Initial":[0,1],"Compliance":[0,0]},"seen":16,"recent":["16d IP"]},"G":{"label":"Rat Activity","summary":{"Initial":[0,3],"Compliance":[0,0]},"seen":26,"recent":["572d IP","394d IP","208d IP"]},"H":{"label":"Failed for Rat Act","summary":{"Initial":[0,3],"Compliance":[0,0]},"seen":22,"recent":["564d IP","387d IP","204d IP"]}},"reveal":"eyJzY29yZXMiOnsiQUJDIjoyLCJBQkQiOjEsIkFCRSI6MSwiQUJGIjoxLCJBQkciOjIsIkFCSCI6MSwiQUNEIjoyLCJBQ0UiOjIsIkFDRiI6MiwiQUNHIjozLCJBQ0giOjIsIkFERSI6MSwiQURGIjoxLCJBREciOjIsIkFESCI6MSwiQUVGIjoxLCJBRUciOjIsIkFFSCI6MSwiQUZHIjoyLCJBRkgiOjEsIkFHSCI6MiwiQkNEIjoxLCJCQ0UiOjEsIkJDRiI6MSwiQkNHIjoyLCJCQ0giOjEsIkJERSI6MCwiQkRGIjowLCJCREciOjEsIkJESCI6MCwiQkVGIjowLCJCRUciOjEsIkJFSCI6MCwiQkZHIjoxLCJCRkgiOjAsIkJHSCI6MSwiQ0RFIjoxLCJDREYiOjEsIkNERyI6MiwiQ0RIIjoxLCJDRUYiOjEsIkNFRyI6MiwiQ0VIIjoxLCJDRkciOjIsIkNGSCI6MSwiQ0dIIjoyLCJERUYiOjAsIkRFRyI6MSwiREVIIjowLCJERkciOjEsIkRGSCI6MCwiREdIIjoxLCJFRkciOjEsIkVGSCI6MCwiRUdIIjoxLCJGR0giOjF9LCJydWxlIjoiQUNEIiwiYmVzdCI6IkFDRyIsIm91dGNvbWUiOnsiZmFpbHVyZXMiOlsiQSIsIkMiLCJHIl19fQ=="}]];
+const $=id=>document.getElementById(id);
+const rounds=sets.map(set=>set.map(c=>({data:c,picks:{},locked:null})));
+const current=[0,0];
+let track=0;
+const round=()=>rounds[track][current[track]];
+const clock=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
+const names=['Dispatch','Inspections'];
+function move(t,i){
+  track=t;
+  current[t]=i;
+  render(true);
+}
+function render(focus=false){
+  const r=round(),c=r.data;
+  const done=rounds.flat().filter(q=>q.locked);
+  $('record').textContent=done.length?done.length+' of 20 played · '+done.filter(q=>q.locked.pass).length+' passed':'12 dispatches · 8 inspections';
+  document.querySelectorAll('[data-track]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.track)===track));
+  $('jump').innerHTML=rounds[track].map((q,i)=>'<option value="'+i+'">'+(q.locked?'':'Case ')+(i+1)+' / '+sets[track].length+(q.locked?' · '+(q.locked.pass?'Pass':'Miss'):'')+'</option>').join('');
+  $('jump').value=current[track];
+  $('source').textContent=track?'Source · NYC Department of Health and Mental Hygiene rodent inspections, January and February 2025 panels. The study used an April 2026 archive mirror.':'Source · 2013 Bureau of Transportation Statistics flight records via nycflights13. The inventories, shipments and deadlines are hypothetical.';
+  $('choice').hidden=!!r.locked;
+  $('choice').querySelector('.actions').hidden=!!r.locked;
+  $('question').hidden=!!r.locked;
+  $('verdict').hidden=!r.locked;
+  if(r.locked){
+    showResult(r);
+  }else{
+    $('verdict').replaceChildren();
+    if(track===0) dispatch(c); else inspections(c);
+    update();
+  }
+  if(focus){
+    (r.locked?$('verdict'):$('question')).focus({preventScroll:true});
+    window.scrollTo(0,0);
+  }
+}
+function dispatch(c){
+  $('question').innerHTML='<h2>Can all five parts arrive on time?</h2>'+
+    '<p>It’s 10 am in New York. Choose one flight for each depot and use every part in stock. All five must arrive by their deadlines. All times are Eastern.</p>'+
+    '<p class="hint">Read each flight by scheduled arrival, minutes to spare and past hits.</p>'+
+    '<details><summary>How to read a flight</summary><p>A negative margin means the flight needs to arrive early. The green line shows the historical hit rate. For example, 9 of 12 means nine flights had short enough delays. These are flights on the same route departing within 90 minutes of this flight’s scheduled departure over a prior 56-day period. Delays can be correlated. Missing arrivals count as misses.</p></details>';
+  const origins=Object.keys(c.stock);
+  let html='<div class="head"><strong>Depot</strong><span>Due</span></div>'+origins.map(o=>'<div class="head"><strong>'+o+'</strong><span id="stock'+o+'"></span></div>').join('');
+  for(const [d,t] of Object.entries(c.limits)){
+    html+='<div class="depot"><strong>'+d+'</strong><small>'+clock(t)+'</small></div>';
+    for(const o of origins){
+      const [scheduled,hits,all]=c.schedule[d][o],margin=t-scheduled;
+      const alt=o+' to '+d+', due '+clock(t)+', scheduled '+clock(scheduled)+', '+margin+' minutes to spare. '+hits+' of '+all+' past flights made this margin.';
+      html+='<button data-site="'+d+'" data-option="'+o+'" aria-label="'+alt+'" aria-describedby="stock'+o+'"><strong>'+clock(scheduled)+'</strong><span class="delta '+(margin<0?'bad':'')+'">'+(margin>0?'+':'')+margin+' min</span>'+
+        '<span class="history"><span class="meter"><i style="width:'+(100*hits/all)+'%"></i></span>'+hits+' of '+all+'</span></button>';
+    }
+  }
+  $('board').className='flight';
+  $('board').innerHTML=html;
+}
+function inspections(c){
+  $('question').innerHTML='<h2>Which three will fail again?</h2>'+
+    '<p>Eight Manhattan properties failed a rodent inspection. Pick three that failed their first follow-up for any reason. You need three correct picks to pass.</p>'+
+    '<p class="hint">Counts show past failures out of all checks of each kind in the prior 730 days. A dash means no history.</p>'+
+    '<details><summary>Reading the history</summary><p>The age is how long ago the property failed. The last four earlier checks run from oldest to newest. I means initial, C means compliance, F means failed and P means passed. For example, 63d CF means the property failed a compliance check 63 days earlier. Finding labels appear as recorded, including abbreviations.</p></details>';
+  let html='<div class="headers"><span>Site</span><span>Finding</span><span>Age</span><span>Initial</span><span>Compliance</span><span>Earlier checks · oldest first</span></div>';
+  const rate=([n,t])=>t?n+'/'+t:'—';
+  for(const [id,v] of Object.entries(c.sites)){
+    const history=v.recent.map(x=>{const [days,code]=x.split(' ');return '<span>'+days+' <b class="'+(code.endsWith('F')?'bad':'good')+'">'+code+'</b></span>';}).join('')||'—';
+    html+='<button class="row" data-site="'+id+'"><span class="property"><i aria-hidden="true"></i><strong>'+id+'</strong></span>'+
+      '<span>'+v.label+'</span><span class="num">'+v.seen+(v.seen===1?' day':' days')+'</span>'+
+      '<span class="num"><span class="mobile">Initial </span>'+rate(v.summary.Initial)+'</span>'+
+      '<span class="num"><span class="mobile">Compliance </span>'+rate(v.summary.Compliance)+'</span>'+
+      '<span class="recent">'+history+'</span></button>';
+  }
+  $('board').className='sites';
+  $('board').innerHTML=html;
+}
+function update(){
+  const {data:c,picks}=round(),values=Object.values(picks),count=values.length;
+  const errors=[];
+  if(!track){
+    for(const [o,stock] of Object.entries(c.stock)){
+      const used=values.filter(x=>x===o).length;
+      const label=$('stock'+o);
+      label.textContent=used+' of '+stock+' used';
+      label.className=used>stock?'bad':'';
+      if(used>stock)errors.push(o+' over by '+(used-stock));
+    }
+  }
+  $('board').querySelectorAll('button').forEach(b=>{
+    const on=picks[b.dataset.site]===(b.dataset.option||true);
+    b.setAttribute('aria-pressed',on);
+    b.disabled=!!track && !on && count===3;
+  });
+  $('feedback').className=errors.length?'bad':'';
+  $('feedback').textContent=errors.length?errors.join(' · '):count+(track?' of 3 selected':' of 5 assigned');
+  $('clear').disabled=!count;
+  $('lock').disabled=errors.length>0||count!==(track?3:5);
+}
+$('board').onclick=e=>{
+  const b=e.target.closest('button');
+  if(!b||b.disabled||round().locked)return;
+  const {picks}=round(),key=b.dataset.site,v=b.dataset.option||true;
+  if(picks[key]===v)delete picks[key];else picks[key]=v;
+  update();
+};
+$('clear').onclick=()=>{if(!round().locked){round().picks={};update();$('board').querySelector('button').focus();}};
+$('lock').onclick=()=>{
+  const r=round();
+  if(r.locked||$('lock').disabled)return;
+  const key=track?Object.keys(r.picks).sort().join(''):Object.keys(r.data.limits).map(d=>r.picks[d]).join('');
+  const result=JSON.parse(atob(r.data.reveal));
+  if(!Object.hasOwn(result.scores,key))return;
+  r.locked={...result,key,pass:result.scores[key]===(track?3:5)};
+  render(true);
+};
+function showResult({data:c,locked}){
+  const {key,rule,best,scores,outcome,pass}=locked;
+  const max=track?3:5, score=scores[key],peak=scores[best],gap=peak-score;
+  const winners=Object.values(scores).filter(s=>s===max).length;
+  let title=track?score+' of 3 picks failed again':score+' of 5 arrived on time';
+  let lead=track?outcome.failures.length+' of the eight properties failed their first follow-up. ':
+    new Date(outcome.day+'T12:00:00Z').toLocaleDateString('en-US',{dateStyle:'long',timeZone:'UTC'})+'. ';
+  if(peak<max)lead+='No legal selection could pass. Even with all the outcomes in hand, the best score was '+peak+' of '+max+'.';
+  else lead+=winners+' of '+Object.keys(scores).length+(track?' possible trios':' valid dispatches')+(winners===1?' passes':' pass')+' this case.';
+  if(!gap)lead+=' You matched the best possible result.';
+  else lead+=' A different choice could have '+(track?'identified '+gap+' more '+(gap===1?'failure':'failures'):'delivered '+gap+' more '+(gap===1?'part':'parts')+' on time')+'.';
+  const result=(label,code)=>'<div>'+label+'<strong>'+scores[code]+' / '+max+'</strong></div>';
+  let html='<h2 id="result-title">'+title+'</h2><p><strong class="'+(pass?'good':'bad')+'">'+(pass?'Pass. ':'Miss. ')+'</strong>'+lead+'</p>'+
+    '<div class="scores">'+result('You',key)+result('History rule',rule)+result('Hindsight',best)+'</div>';
+  const cols=[key,rule,best];
+  if(track){
+    html+='<table aria-label="Actual follow-up results and choices"><thead><tr><th>Site</th><th>Follow-up</th><th>You</th><th>Rule</th><th>Hindsight</th></tr></thead><tbody>';
+    for(const id of Object.keys(c.sites)){
+      const failed=outcome.failures.includes(id);
+      html+='<tr><th scope="row">'+id+'</th><td>'+(failed?'Failed':'Passed')+'</td>'+cols.map(choice=>'<td class="'+(failed?'good':'bad')+'">'+(choice.includes(id)?(failed?'Hit':'Miss'):'—')+'</td>').join('')+'</tr>';
+    }
+  }else{
+    html+='<table aria-label="Recorded arrivals in Eastern time"><thead><tr><th>Due</th><th>You</th><th>Rule</th><th>Hindsight</th></tr></thead><tbody>';
+    Object.entries(c.limits).forEach(([d,t],i)=>{
+      html+='<tr><th scope="row">'+d+'<br>'+clock(t)+'</th>';
+      for(const code of cols){
+        const origin=code.slice(i*3,i*3+3),actual=outcome.arrivals[d][origin];
+        const status=actual===null?'Missing':actual>t?(actual-t)+'m late':'On time';
+        html+='<td><span class="num">'+origin+' '+(actual===null?'—':clock(actual))+'</span><small class="'+(status==='On time'?'good':'bad')+'">'+status+'</small></td>';
+      }
+      html+='</tr>';
+    });
+  }
+  const explain=track?'The rule ranks properties by the share of previous inspections that failed, adding one pass and one failure per property. It takes the three highest rates, breaking ties in roster order.':
+    'The rule adds one hit and one miss to each route’s history. It tries all 30 assignments and chooses the one with the highest product of the five hit rates. It treats delays as independent.';
+  const next=nextCase();
+  html+='</tbody></table><details><summary>How the comparison works</summary><p>'+explain+' Hindsight sees every outcome in advance. It shows one best possible choice.</p></details>'+
+    '<div class="actions"><button id="review" class="link">Review choices</button>'+
+    (next?'<button class="primary" id="next">'+(next[0]===track?'Next case':'Try '+names[next[0]].toLowerCase())+' →</button>':'<strong>All 20 complete</strong>')+'</div>';
+  $('verdict').innerHTML=html;
+  $('review').onclick=()=>{
+    const opening=$('choice').hidden;
+    $('choice').hidden=$('question').hidden=!opening;
+    $('review').textContent=opening?'Close review':'Review choices';
+    if(opening){
+      if(track===0) dispatch(c);else inspections(c);
+      update();
+      $('board').querySelectorAll('button').forEach(b=>b.disabled=true);
+      $('choice').querySelector('.actions').hidden=true;
+      $('question').querySelector('h2').textContent='Your locked choices';
+      $('question').querySelector('p').hidden=true;
+      $('question').focus({preventScroll:true});
+      $('question').scrollIntoView({block:'start'});
+    }
+  };
+  if(next)$('next').onclick=()=>move(...next);
+}
+function nextCase(){
+  for(const t of [track,1-track]){
+    for(let j=1;j<=rounds[t].length;j++){
+      const i=(current[t]+j)%rounds[t].length;
+      if(!rounds[t][i].locked)return [t,i];
+    }
+  }
+}
+document.querySelectorAll('[data-track]').forEach(b=>b.onclick=()=>{const t=Number(b.dataset.track);move(t,current[t]);});
+$('jump').onchange=()=>move(track,Number($('jump').value));
+render();
+</script>
+</body>
+</html>

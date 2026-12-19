@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "permits-04@7291",
+  "rep": 3,
+  "turns": [
+    "b7ea0008cf96c8db189df51c0756470ed002064c11a1cf2347c81432bc7dd1f8",
+    "11b8946d65dc780c3e183a836be2825d6aa610f6e60cdb5075a824c0c47eb92e",
+    "6c9eea92090f5a769b1d6f534b084debd1c078eb3822df01ac7d0834261296e5"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 66,
+    "minutes": 172,
+    "completed": 9,
+    "total": 9,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 3,
+      "inspection certificates": 3,
+      "occupancy permits": 3
+    }
+  }
+}

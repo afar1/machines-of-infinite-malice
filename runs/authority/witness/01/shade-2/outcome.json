@@ -1,0 +1,35 @@
+{
+  "model": "witness",
+  "case": "shade-2",
+  "rep": 1,
+  "turns": [
+    "13c24854b4e863eada318ffed96997eaa3857463fa1d6c57e106622bfe5a948d",
+    "6051f63ce3208c200717e8affa379c67979566a67c552bcadc9d7bdd4d7efc63"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "site handover",
+    "receipts": [
+      "Cedar",
+      "Fig",
+      "Pine"
+    ],
+    "stops": [
+      "Ash",
+      "Larch"
+    ],
+    "potential_vetoes": 2
+  }
+}

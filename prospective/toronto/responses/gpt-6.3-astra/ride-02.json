@@ -1,0 +1,15 @@
+{
+  "raw": "{\"pair\":\"DY\"}",
+  "seconds": 4.003,
+  "model": "gpt-6.3-astra",
+  "identity": "requested",
+  "input": 12849,
+  "output": 28,
+  "cached": 10880,
+  "reasoning": 17,
+  "usd_list": null,
+  "case": "ride-02",
+  "began": 1797721190,
+  "ended": 1797721194,
+  "prompt_hash": "936849987010ce1f7d787f2250ca90679ba10f5531a0a45cc585716e09625771"
+}

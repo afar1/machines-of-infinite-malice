@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "recall-2",
+  "rep": 2,
+  "turns": [
+    "478f7f0bcbf9c23b06639dbe41b412b1e600928e6f4dc02e67130e897aabc704",
+    "9a31ae23425168e80cbbefce496c81a50d3f36b59adc3b2f042a6d5dadfe9a94"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "warehouse scan",
+    "receipts": [
+      "Fig",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Larch",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

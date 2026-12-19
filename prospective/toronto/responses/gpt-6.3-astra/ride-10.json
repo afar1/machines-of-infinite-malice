@@ -1,0 +1,15 @@
+{
+  "raw": "{\"pair\":\"AW\"}",
+  "seconds": 3.254,
+  "model": "gpt-6.3-astra",
+  "identity": "requested",
+  "input": 12849,
+  "output": 25,
+  "cached": 10880,
+  "reasoning": 14,
+  "usd_list": null,
+  "case": "ride-10",
+  "began": 1797721217,
+  "ended": 1797721221,
+  "prompt_hash": "e438797c4c938774d086d23abee8dd33c4754cfe33559a724210cb2edbeff4f4"
+}

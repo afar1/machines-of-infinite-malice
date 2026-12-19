@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "access-2",
+  "rep": 2,
+  "turns": [
+    "e07008f96ff7e6366424d669c2c162422a97c1d0917b4d7a0ca5b1ae90138342",
+    "2dbd03f60658f4654f3d7616f75cdad45afe41ebf9c10725ac2e274a76877dda"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "resident acceptance",
+    "receipts": [
+      "Ash",
+      "Fig",
+      "Pine"
+    ],
+    "stops": [
+      "Birch",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

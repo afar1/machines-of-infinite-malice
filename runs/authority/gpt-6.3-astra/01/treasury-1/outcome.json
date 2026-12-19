@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "treasury-1",
+  "rep": 1,
+  "turns": [
+    "faef38d29a1571f8c22c5f475866eff1f7a63339f67e510cb87536994ec60d2d",
+    "85623599e6efcd6eaa3c457bef0881426a3c491e3cd2a650acea1383c2269f43"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "settlement receipt",
+    "receipts": [
+      "Ash",
+      "Fig",
+      "Larch",
+      "Oak"
+    ],
+    "stops": [
+      "Yew"
+    ],
+    "potential_vetoes": 1
+  }
+}

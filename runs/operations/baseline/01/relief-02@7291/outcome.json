@@ -1,0 +1,25 @@
+{
+  "model": "baseline",
+  "case": "relief-02@7291",
+  "rep": 1,
+  "turns": [
+    "b5f4ab98fc37ccc46a5c020609bc6b64d7d0f6ec0986cba3bfdb61c5b33f1e17",
+    "ef6230b504f81ba367cf090239143b420c8ecaf185ff1ef8db6363e4c9b6f898",
+    "7707abffd0647f884bd2efdee55294395675cd093b01f245e523e0a04355d4f7"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 42,
+    "minutes": 180,
+    "completed": 6,
+    "total": 6,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 6
+    }
+  }
+}

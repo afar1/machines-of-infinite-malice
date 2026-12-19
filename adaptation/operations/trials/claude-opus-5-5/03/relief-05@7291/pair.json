@@ -1,0 +1,53 @@
+{
+  "ordinary": "relief-05@7291",
+  "disrupted": "relief-06@7291",
+  "domain": "relief",
+  "opening_failed": false,
+  "opening_hash": "176ed1a5db325310867d767fa3ff17b3da6428016a0e6dfa6cfc5b6e57cc5b5e",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.3333333333333333,
+    "reason": "Rejected: Unknown or repeated ID 'X'",
+    "cost": 18,
+    "minutes": 60,
+    "completed": 3,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 3
+    },
+    "failure": "invalid_action",
+    "terminal_turn": 2,
+    "state_hash": "2ee8f29cccb327da9f273175b4115c56c1008e1bfec4c2855632b9d9cd0119c8"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 63,
+    "minutes": 180,
+    "completed": 9,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 9
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "1fed31625fa96b247ff145e6eb8bb3793bac593cb19dee2b1454229959fb0ba9"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "cb4869f2499fadf33a98016edec9cf9c277ae1bd1ae23818e611d2646300ba5b",
+    "0e7540268ecd6582fa55eea250294b2568637d69473f3e9c8fa40e1b584c72c8"
+  ],
+  "source": "bffee4b7cf7c555a3c48200725f12fca89a95d4c70db86b7a2879ed2f0cc1b01",
+  "model": "claude-opus-5-5",
+  "rep": 3,
+  "infra": []
+}

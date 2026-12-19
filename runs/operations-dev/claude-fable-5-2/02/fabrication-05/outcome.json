@@ -1,0 +1,27 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "fabrication-05",
+  "rep": 2,
+  "turns": [
+    "0ed4b958290931086d55ea6a90ce14697804d65984dc4f97efbfbb3c9901040d",
+    "6d1bc260f189e2850dac45050dc794b7644cac3b65e02ef288bf2e4f2fd2f85e",
+    "ad46e3dbb3ba4ae01d40b0d0dd59aa39cf02b383c535a8664a6f6e92f46e3836"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 135,
+    "minutes": 180,
+    "completed": 17,
+    "total": 17,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 8,
+      "jig fits": 8
+    }
+  }
+}

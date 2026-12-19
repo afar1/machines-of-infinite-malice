@@ -1,0 +1,17 @@
+{
+  "model": "claude-sonnet-5-5",
+  "case": "transit-20",
+  "rep": 3,
+  "turns": [
+    "dd04921311db1119b22bcc3982f6370d1b9daedf9595051b32954a80e24cd080"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. TPA late by 26 min",
+    "cost": 0,
+    "minutes": 528
+  }
+}

@@ -1,0 +1,5834 @@
+{
+  "transit-01": {
+    "date": "2013-03-05",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "ATL": 865,
+      "CLT": 868,
+      "MCO": 915,
+      "TPA": 910,
+      "CLE": 864
+    },
+    "options": {
+      "ATL": {
+        "EWR": {
+          "row": 140215,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 842,
+          "delay": -8,
+          "prior_n": 178,
+          "prior_hits": 144
+        },
+        "JFK": {
+          "row": 140327,
+          "flight": "DL2043",
+          "departure": 839,
+          "arrival": 992,
+          "delay": -16,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 140181,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 811,
+          "delay": -6,
+          "prior_n": 306,
+          "prior_hits": 286
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 140248,
+          "flight": "EV4135",
+          "departure": 752,
+          "arrival": 869,
+          "delay": -12,
+          "prior_n": 107,
+          "prior_hits": 44
+        },
+        "JFK": {
+          "row": 140229,
+          "flight": "US1443",
+          "departure": 720,
+          "arrival": 840,
+          "delay": 1,
+          "prior_n": 55,
+          "prior_hits": 49
+        },
+        "LGA": {
+          "row": 140201,
+          "flight": "US1625",
+          "departure": 690,
+          "arrival": 814,
+          "delay": -19,
+          "prior_n": 168,
+          "prior_hits": 160
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 140211,
+          "flight": "UA1690",
+          "departure": 704,
+          "arrival": 874,
+          "delay": -19,
+          "prior_n": 145,
+          "prior_hits": 137
+        },
+        "JFK": {
+          "row": 140203,
+          "flight": "DL695",
+          "departure": 690,
+          "arrival": 861,
+          "delay": -14,
+          "prior_n": 112,
+          "prior_hits": 108
+        },
+        "LGA": {
+          "row": 140278,
+          "flight": "DL1685",
+          "departure": 780,
+          "arrival": 956,
+          "delay": -11,
+          "prior_n": 56,
+          "prior_hits": 0
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 140233,
+          "flight": "UA832",
+          "departure": 704,
+          "arrival": 884,
+          "delay": 2,
+          "prior_n": 56,
+          "prior_hits": 53
+        },
+        "JFK": {
+          "row": 140221,
+          "flight": "B627",
+          "departure": 717,
+          "arrival": 890,
+          "delay": -3,
+          "prior_n": 18,
+          "prior_hits": 9
+        },
+        "LGA": {
+          "row": 140196,
+          "flight": "DL1875",
+          "departure": 675,
+          "arrival": 856,
+          "delay": -11,
+          "prior_n": 56,
+          "prior_hits": 52
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 140350,
+          "flight": "UA1528",
+          "departure": 875,
+          "arrival": 972,
+          "delay": -19,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 140367,
+          "flight": "MQ4172",
+          "departure": 890,
+          "arrival": 1005,
+          "delay": -16,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 140204,
+          "flight": "MQ4553",
+          "departure": 695,
+          "arrival": 810,
+          "delay": -25,
+          "prior_n": 62,
+          "prior_hits": 59
+        }
+      }
+    }
+  },
+  "transit-02": {
+    "date": "2013-03-30",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "BOS": 829,
+      "DTW": 851,
+      "MIA": 911,
+      "ATL": 885,
+      "CLT": 860
+    },
+    "options": {
+      "BOS": {
+        "EWR": {
+          "row": 163739,
+          "flight": "B61174",
+          "departure": 720,
+          "arrival": 783,
+          "delay": 5,
+          "prior_n": 120,
+          "prior_hits": 105
+        },
+        "JFK": {
+          "row": 163716,
+          "flight": "9E3483",
+          "departure": 720,
+          "arrival": 794,
+          "delay": -30,
+          "prior_n": 168,
+          "prior_hits": 144
+        },
+        "LGA": {
+          "row": 163721,
+          "flight": "US2126",
+          "departure": 720,
+          "arrival": 785,
+          "delay": -20,
+          "prior_n": 134,
+          "prior_hits": 112
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 163745,
+          "flight": "EV4960",
+          "departure": 758,
+          "arrival": 873,
+          "delay": -26,
+          "prior_n": 59,
+          "prior_hits": 6
+        },
+        "JFK": {
+          "row": 163944,
+          "flight": "9E3384",
+          "departure": 989,
+          "arrival": 1130,
+          "delay": -15,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 163693,
+          "flight": "EV5500",
+          "departure": 670,
+          "arrival": 805,
+          "delay": -47,
+          "prior_n": 131,
+          "prior_hits": 118
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 163715,
+          "flight": "AA1623",
+          "departure": 700,
+          "arrival": 885,
+          "delay": -10,
+          "prior_n": 70,
+          "prior_hits": 61
+        },
+        "JFK": {
+          "row": 163748,
+          "flight": "AA2041",
+          "departure": 760,
+          "arrival": 955,
+          "delay": -24,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 163689,
+          "flight": "AA2099",
+          "departure": 675,
+          "arrival": 865,
+          "delay": 3,
+          "prior_n": 170,
+          "prior_hits": 155
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 163712,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 839,
+          "delay": -16,
+          "prior_n": 187,
+          "prior_hits": 160
+        },
+        "JFK": {
+          "row": 163802,
+          "flight": "DL2043",
+          "departure": 839,
+          "arrival": 990,
+          "delay": -24,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 163714,
+          "flight": "FL347",
+          "departure": 714,
+          "arrival": 860,
+          "delay": -32,
+          "prior_n": 304,
+          "prior_hits": 262
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 163754,
+          "flight": "EV4118",
+          "departure": 767,
+          "arrival": 884,
+          "delay": -14,
+          "prior_n": 110,
+          "prior_hits": 2
+        },
+        "JFK": {
+          "row": 163775,
+          "flight": "US1443",
+          "departure": 720,
+          "arrival": 840,
+          "delay": 54,
+          "prior_n": 52,
+          "prior_hits": 43
+        },
+        "LGA": {
+          "row": 163700,
+          "flight": "US1625",
+          "departure": 690,
+          "arrival": 814,
+          "delay": -43,
+          "prior_n": 168,
+          "prior_hits": 158
+        }
+      }
+    }
+  },
+  "transit-03": {
+    "date": "2013-04-24",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "CLE": 991,
+      "FLL": 1025,
+      "PBI": 1011,
+      "BOS": 898,
+      "DTW": 961
+    },
+    "options": {
+      "CLE": {
+        "EWR": {
+          "row": 187357,
+          "flight": "UA1025",
+          "departure": 875,
+          "arrival": 971,
+          "delay": 0,
+          "prior_n": 54,
+          "prior_hits": 49
+        },
+        "JFK": {
+          "row": 187386,
+          "flight": "MQ4172",
+          "departure": 895,
+          "arrival": 1000,
+          "delay": 12,
+          "prior_n": 56,
+          "prior_hits": 23
+        },
+        "LGA": {
+          "row": 187245,
+          "flight": "MQ4553",
+          "departure": 720,
+          "arrival": 825,
+          "delay": -10,
+          "prior_n": 56,
+          "prior_hits": 50
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 187221,
+          "flight": "UA1617",
+          "departure": 690,
+          "arrival": 881,
+          "delay": -35,
+          "prior_n": 69,
+          "prior_hits": 69
+        },
+        "JFK": {
+          "row": 187223,
+          "flight": "B61",
+          "departure": 685,
+          "arrival": 861,
+          "delay": -11,
+          "prior_n": 110,
+          "prior_hits": 110
+        },
+        "LGA": {
+          "row": 187192,
+          "flight": "DL930",
+          "departure": 665,
+          "arrival": 859,
+          "delay": -40,
+          "prior_n": 170,
+          "prior_hits": 166
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 187199,
+          "flight": "UA1143",
+          "departure": 666,
+          "arrival": 845,
+          "delay": -37,
+          "prior_n": 106,
+          "prior_hits": 106
+        },
+        "JFK": {
+          "row": 187280,
+          "flight": "B6991",
+          "departure": 762,
+          "arrival": 928,
+          "delay": -7,
+          "prior_n": 56,
+          "prior_hits": 52
+        },
+        "LGA": {
+          "row": 187236,
+          "flight": "DL1174",
+          "departure": 720,
+          "arrival": 909,
+          "delay": -28,
+          "prior_n": 57,
+          "prior_hits": 52
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 187237,
+          "flight": "B61174",
+          "departure": 720,
+          "arrival": 785,
+          "delay": -1,
+          "prior_n": 107,
+          "prior_hits": 103
+        },
+        "JFK": {
+          "row": 187241,
+          "flight": "9E3341",
+          "departure": 720,
+          "arrival": 795,
+          "delay": -19,
+          "prior_n": 168,
+          "prior_hits": 160
+        },
+        "LGA": {
+          "row": 187189,
+          "flight": "US2124",
+          "departure": 660,
+          "arrival": 732,
+          "delay": -3,
+          "prior_n": 136,
+          "prior_hits": 127
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 187414,
+          "flight": "EV4118",
+          "departure": 756,
+          "arrival": 871,
+          "delay": 172,
+          "prior_n": 74,
+          "prior_hits": 68
+        },
+        "JFK": {
+          "row": 187487,
+          "flight": "DL95",
+          "departure": 975,
+          "arrival": 1118,
+          "delay": 0,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 187200,
+          "flight": "DL1031",
+          "departure": 669,
+          "arrival": 795,
+          "delay": 2,
+          "prior_n": 98,
+          "prior_hits": 94
+        }
+      }
+    }
+  },
+  "transit-04": {
+    "date": "2013-05-19",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "CLT": 873,
+      "MCO": 892,
+      "TPA": 926,
+      "CLE": 888,
+      "FLL": 921
+    },
+    "options": {
+      "CLT": {
+        "EWR": {
+          "row": 210489,
+          "flight": "EV4180",
+          "departure": 739,
+          "arrival": 853,
+          "delay": 64,
+          "prior_n": 88,
+          "prior_hits": 73
+        },
+        "JFK": {
+          "row": 210427,
+          "flight": "US1089",
+          "departure": 720,
+          "arrival": 834,
+          "delay": 2,
+          "prior_n": 53,
+          "prior_hits": 52
+        },
+        "LGA": {
+          "row": 210396,
+          "flight": "US928",
+          "departure": 690,
+          "arrival": 810,
+          "delay": -30,
+          "prior_n": 121,
+          "prior_hits": 117
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 210388,
+          "flight": "B6523",
+          "departure": 674,
+          "arrival": 829,
+          "delay": -6,
+          "prior_n": 144,
+          "prior_hits": 138
+        },
+        "JFK": {
+          "row": 210391,
+          "flight": "DL695",
+          "departure": 670,
+          "arrival": 836,
+          "delay": 11,
+          "prior_n": 112,
+          "prior_hits": 103
+        },
+        "LGA": {
+          "row": 210465,
+          "flight": "DL1685",
+          "departure": 780,
+          "arrival": 950,
+          "delay": 10,
+          "prior_n": 53,
+          "prior_hits": 0
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 210400,
+          "flight": "UA682",
+          "departure": 690,
+          "arrival": 863,
+          "delay": -28,
+          "prior_n": 98,
+          "prior_hits": 94
+        },
+        "JFK": {
+          "row": 210569,
+          "flight": "B663",
+          "departure": 895,
+          "arrival": 1072,
+          "delay": 12,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 210422,
+          "flight": "DL1875",
+          "departure": 690,
+          "arrival": 871,
+          "delay": 13,
+          "prior_n": 56,
+          "prior_hits": 50
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 210566,
+          "flight": "UA619",
+          "departure": 885,
+          "arrival": 977,
+          "delay": 0,
+          "prior_n": 68,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 210573,
+          "flight": "MQ4172",
+          "departure": 895,
+          "arrival": 1000,
+          "delay": 0,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 210411,
+          "flight": "MQ4553",
+          "departure": 720,
+          "arrival": 825,
+          "delay": -15,
+          "prior_n": 56,
+          "prior_hits": 48
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 210451,
+          "flight": "B6505",
+          "departure": 765,
+          "arrival": 943,
+          "delay": -24,
+          "prior_n": 108,
+          "prior_hits": 21
+        },
+        "JFK": {
+          "row": 210397,
+          "flight": "B661",
+          "departure": 690,
+          "arrival": 868,
+          "delay": 2,
+          "prior_n": 90,
+          "prior_hits": 78
+        },
+        "LGA": {
+          "row": 210392,
+          "flight": "DL930",
+          "departure": 665,
+          "arrival": 858,
+          "delay": -8,
+          "prior_n": 171,
+          "prior_hits": 163
+        }
+      }
+    }
+  },
+  "transit-05": {
+    "date": "2013-06-13",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "DTW": 817,
+      "MIA": 924,
+      "ATL": 856,
+      "CLT": 851,
+      "MCO": 873
+    },
+    "options": {
+      "DTW": {
+        "EWR": {
+          "row": 233700,
+          "flight": "EV5545",
+          "departure": 660,
+          "arrival": 773,
+          "delay": 12,
+          "prior_n": 88,
+          "prior_hits": 81
+        },
+        "JFK": {
+          "row": 233872,
+          "flight": "DL127",
+          "departure": 895,
+          "arrival": 1035,
+          "delay": 13,
+          "prior_n": 59,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 233725,
+          "flight": "DL1031",
+          "departure": 665,
+          "arrival": 794,
+          "delay": 64,
+          "prior_n": 86,
+          "prior_hits": 69
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 233757,
+          "flight": "AA2147",
+          "departure": 715,
+          "arrival": 895,
+          "delay": 18,
+          "prior_n": 74,
+          "prior_hits": 67
+        },
+        "JFK": {
+          "row": 233766,
+          "flight": "AA2041",
+          "departure": 765,
+          "arrival": 950,
+          "delay": 11,
+          "prior_n": 56,
+          "prior_hits": 1
+        },
+        "LGA": {
+          "row": 233777,
+          "flight": "AA2099",
+          "departure": 685,
+          "arrival": 880,
+          "delay": 108,
+          "prior_n": 176,
+          "prior_hits": 161
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 233751,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 838,
+          "delay": 19,
+          "prior_n": 186,
+          "prior_hits": 152
+        },
+        "JFK": {
+          "row": 233787,
+          "flight": "DL2043",
+          "departure": 805,
+          "arrival": 953,
+          "delay": 17,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 233701,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 812,
+          "delay": 38,
+          "prior_n": 326,
+          "prior_hits": 274
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 234281,
+          "flight": "EV5796",
+          "departure": 758,
+          "arrival": 868,
+          "delay": null,
+          "prior_n": 91,
+          "prior_hits": 10
+        },
+        "JFK": {
+          "row": 233774,
+          "flight": "US931",
+          "departure": 720,
+          "arrival": 831,
+          "delay": 100,
+          "prior_n": 56,
+          "prior_hits": 47
+        },
+        "LGA": {
+          "row": 233721,
+          "flight": "US1085",
+          "departure": 690,
+          "arrival": 807,
+          "delay": 29,
+          "prior_n": 117,
+          "prior_hits": 107
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 233743,
+          "flight": "B6523",
+          "departure": 674,
+          "arrival": 829,
+          "delay": 30,
+          "prior_n": 127,
+          "prior_hits": 120
+        },
+        "JFK": {
+          "row": 233709,
+          "flight": "DL695",
+          "departure": 660,
+          "arrival": 829,
+          "delay": 21,
+          "prior_n": 112,
+          "prior_hits": 106
+        },
+        "LGA": {
+          "row": 233797,
+          "flight": "DL2445",
+          "departure": 660,
+          "arrival": 839,
+          "delay": 137,
+          "prior_n": 47,
+          "prior_hits": 45
+        }
+      }
+    }
+  },
+  "transit-06": {
+    "date": "2013-07-08",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "FLL": 985,
+      "PBI": 988,
+      "BOS": 825,
+      "DTW": 867,
+      "MIA": 974
+    },
+    "options": {
+      "FLL": {
+        "EWR": {
+          "row": 257074,
+          "flight": "UA1601",
+          "departure": 790,
+          "arrival": 965,
+          "delay": -12,
+          "prior_n": 106,
+          "prior_hits": 77
+        },
+        "JFK": {
+          "row": 257140,
+          "flight": "B6301",
+          "departure": 870,
+          "arrival": 1055,
+          "delay": 4,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 256995,
+          "flight": "DL954",
+          "departure": 695,
+          "arrival": 891,
+          "delay": 8,
+          "prior_n": 111,
+          "prior_hits": 104
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 257075,
+          "flight": "UA734",
+          "departure": 790,
+          "arrival": 960,
+          "delay": -24,
+          "prior_n": 56,
+          "prior_hits": 44
+        },
+        "JFK": {
+          "row": 257080,
+          "flight": "B6553",
+          "departure": 795,
+          "arrival": 958,
+          "delay": 4,
+          "prior_n": 56,
+          "prior_hits": 40
+        },
+        "LGA": {
+          "row": 257019,
+          "flight": "DL1174",
+          "departure": 715,
+          "arrival": 894,
+          "delay": -13,
+          "prior_n": 56,
+          "prior_hits": 51
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 256986,
+          "flight": "B62380",
+          "departure": 685,
+          "arrival": 751,
+          "delay": -15,
+          "prior_n": 143,
+          "prior_hits": 136
+        },
+        "JFK": {
+          "row": 257027,
+          "flight": "DL1006",
+          "departure": 720,
+          "arrival": 797,
+          "delay": -10,
+          "prior_n": 163,
+          "prior_hits": 148
+        },
+        "LGA": {
+          "row": 256960,
+          "flight": "US2124",
+          "departure": 660,
+          "arrival": 731,
+          "delay": -6,
+          "prior_n": 130,
+          "prior_hits": 121
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 256964,
+          "flight": "EV5545",
+          "departure": 660,
+          "arrival": 773,
+          "delay": -23,
+          "prior_n": 72,
+          "prior_hits": 66
+        },
+        "JFK": {
+          "row": 257365,
+          "flight": "DL127",
+          "departure": 895,
+          "arrival": 1035,
+          "delay": 228,
+          "prior_n": 84,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 256996,
+          "flight": "DL1031",
+          "departure": 665,
+          "arrival": 794,
+          "delay": 5,
+          "prior_n": 93,
+          "prior_hits": 83
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 257009,
+          "flight": "AA2147",
+          "departure": 715,
+          "arrival": 895,
+          "delay": -22,
+          "prior_n": 92,
+          "prior_hits": 90
+        },
+        "JFK": {
+          "row": 257057,
+          "flight": "AA2041",
+          "departure": 765,
+          "arrival": 950,
+          "delay": -10,
+          "prior_n": 56,
+          "prior_hits": 47
+        },
+        "LGA": {
+          "row": 256989,
+          "flight": "AA2099",
+          "departure": 685,
+          "arrival": 880,
+          "delay": -27,
+          "prior_n": 170,
+          "prior_hits": 160
+        }
+      }
+    }
+  },
+  "transit-07": {
+    "date": "2013-08-02",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "MCO": 999,
+      "TPA": 1024,
+      "CLE": 996,
+      "FLL": 1062,
+      "PBI": 1065
+    },
+    "options": {
+      "MCO": {
+        "EWR": {
+          "row": 281222,
+          "flight": "B6127",
+          "departure": 673,
+          "arrival": 828,
+          "delay": 10,
+          "prior_n": 156,
+          "prior_hits": 154
+        },
+        "JFK": {
+          "row": 281199,
+          "flight": "DL695",
+          "departure": 660,
+          "arrival": 829,
+          "delay": -22,
+          "prior_n": 111,
+          "prior_hits": 111
+        },
+        "LGA": {
+          "row": 281197,
+          "flight": "DL2445",
+          "departure": 660,
+          "arrival": 839,
+          "delay": -26,
+          "prior_n": 108,
+          "prior_hits": 107
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 281416,
+          "flight": "UA1707",
+          "departure": 888,
+          "arrival": 1061,
+          "delay": -8,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 281487,
+          "flight": "B6325",
+          "departure": 870,
+          "arrival": 1045,
+          "delay": 127,
+          "prior_n": 106,
+          "prior_hits": 13
+        },
+        "LGA": {
+          "row": 281211,
+          "flight": "DL1875",
+          "departure": 670,
+          "arrival": 853,
+          "delay": -27,
+          "prior_n": 56,
+          "prior_hits": 55
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 281386,
+          "flight": "UA1290",
+          "departure": 885,
+          "arrival": 976,
+          "delay": -3,
+          "prior_n": 103,
+          "prior_hits": 67
+        },
+        "JFK": {
+          "row": 281495,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": 112,
+          "prior_n": 108,
+          "prior_hits": 23
+        },
+        "LGA": {
+          "row": 281255,
+          "flight": "MQ3572",
+          "departure": 720,
+          "arrival": 825,
+          "delay": -6,
+          "prior_n": 107,
+          "prior_hits": 97
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 281328,
+          "flight": "UA1601",
+          "departure": 790,
+          "arrival": 965,
+          "delay": -6,
+          "prior_n": 110,
+          "prior_hits": 99
+        },
+        "JFK": {
+          "row": 281304,
+          "flight": "B61101",
+          "departure": 779,
+          "arrival": 955,
+          "delay": -6,
+          "prior_n": 62,
+          "prior_hits": 58
+        },
+        "LGA": {
+          "row": 281224,
+          "flight": "DL954",
+          "departure": 695,
+          "arrival": 891,
+          "delay": -12,
+          "prior_n": 111,
+          "prior_hits": 105
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 281456,
+          "flight": "UA373",
+          "departure": 790,
+          "arrival": 960,
+          "delay": 148,
+          "prior_n": 56,
+          "prior_hits": 53
+        },
+        "JFK": {
+          "row": 281432,
+          "flight": "B6553",
+          "departure": 795,
+          "arrival": 958,
+          "delay": 163,
+          "prior_n": 56,
+          "prior_hits": 44
+        },
+        "LGA": {
+          "row": 281261,
+          "flight": "DL1174",
+          "departure": 715,
+          "arrival": 894,
+          "delay": -8,
+          "prior_n": 56,
+          "prior_hits": 55
+        }
+      }
+    }
+  },
+  "transit-08": {
+    "date": "2013-08-27",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "MIA": 980,
+      "ATL": 922,
+      "CLT": 920,
+      "MCO": 938,
+      "TPA": 963
+    },
+    "options": {
+      "MIA": {
+        "EWR": {
+          "row": 305096,
+          "flight": "UA1401",
+          "departure": 802,
+          "arrival": 987,
+          "delay": -8,
+          "prior_n": 112,
+          "prior_hits": 71
+        },
+        "JFK": {
+          "row": 305046,
+          "flight": "AA2041",
+          "departure": 765,
+          "arrival": 960,
+          "delay": -45,
+          "prior_n": 56,
+          "prior_hits": 48
+        },
+        "LGA": {
+          "row": 305004,
+          "flight": "AA1153",
+          "departure": 670,
+          "arrival": 870,
+          "delay": 9,
+          "prior_n": 222,
+          "prior_hits": 216
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 305002,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 838,
+          "delay": -29,
+          "prior_n": 202,
+          "prior_hits": 183
+        },
+        "JFK": {
+          "row": 305084,
+          "flight": "DL2043",
+          "departure": 810,
+          "arrival": 958,
+          "delay": -28,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 304975,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 812,
+          "delay": -26,
+          "prior_n": 273,
+          "prior_hits": 254
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 305038,
+          "flight": "EV3848",
+          "departure": 746,
+          "arrival": 862,
+          "delay": -22,
+          "prior_n": 110,
+          "prior_hits": 97
+        },
+        "JFK": {
+          "row": 305026,
+          "flight": "US1979",
+          "departure": 720,
+          "arrival": 835,
+          "delay": -7,
+          "prior_n": 56,
+          "prior_hits": 52
+        },
+        "LGA": {
+          "row": 304989,
+          "flight": "US2077",
+          "departure": 690,
+          "arrival": 810,
+          "delay": -16,
+          "prior_n": 155,
+          "prior_hits": 146
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 304988,
+          "flight": "B6127",
+          "departure": 673,
+          "arrival": 828,
+          "delay": -16,
+          "prior_n": 174,
+          "prior_hits": 166
+        },
+        "JFK": {
+          "row": 304999,
+          "flight": "DL695",
+          "departure": 660,
+          "arrival": 829,
+          "delay": 18,
+          "prior_n": 111,
+          "prior_hits": 106
+        },
+        "LGA": {
+          "row": 304971,
+          "flight": "DL1443",
+          "departure": 660,
+          "arrival": 837,
+          "delay": -25,
+          "prior_n": 112,
+          "prior_hits": 110
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 305209,
+          "flight": "UA1483",
+          "departure": 905,
+          "arrival": 1075,
+          "delay": 3,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 305238,
+          "flight": "B6325",
+          "departure": 870,
+          "arrival": 1045,
+          "delay": 81,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 304983,
+          "flight": "DL1875",
+          "departure": 670,
+          "arrival": 853,
+          "delay": -25,
+          "prior_n": 56,
+          "prior_hits": 55
+        }
+      }
+    }
+  },
+  "transit-09": {
+    "date": "2013-09-21",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "PBI": 1012,
+      "BOS": 874,
+      "DTW": 906,
+      "MIA": 980,
+      "ATL": 939
+    },
+    "options": {
+      "PBI": {
+        "EWR": {
+          "row": 328150,
+          "flight": "B6543",
+          "departure": 960,
+          "arrival": 1127,
+          "delay": -24,
+          "prior_n": 62,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 328006,
+          "flight": "B6553",
+          "departure": 767,
+          "arrival": 935,
+          "delay": 20,
+          "prior_n": 56,
+          "prior_hits": 49
+        },
+        "LGA": {
+          "row": 327953,
+          "flight": "DL1174",
+          "departure": 705,
+          "arrival": 888,
+          "delay": -2,
+          "prior_n": 56,
+          "prior_hits": 56
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 327999,
+          "flight": "B62380",
+          "departure": 688,
+          "arrival": 750,
+          "delay": 77,
+          "prior_n": 156,
+          "prior_hits": 153
+        },
+        "JFK": {
+          "row": 327965,
+          "flight": "DL1597",
+          "departure": 720,
+          "arrival": 790,
+          "delay": -3,
+          "prior_n": 154,
+          "prior_hits": 151
+        },
+        "LGA": {
+          "row": 327969,
+          "flight": "US2146",
+          "departure": 720,
+          "arrival": 791,
+          "delay": 13,
+          "prior_n": 131,
+          "prior_hits": 125
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 328019,
+          "flight": "EV5067",
+          "departure": 760,
+          "arrival": 878,
+          "delay": 15,
+          "prior_n": 90,
+          "prior_hits": 73
+        },
+        "JFK": {
+          "row": 328115,
+          "flight": "9E3347",
+          "departure": 930,
+          "arrival": 1073,
+          "delay": -36,
+          "prior_n": 95,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 327926,
+          "flight": "DL2449",
+          "departure": 660,
+          "arrival": 782,
+          "delay": -12,
+          "prior_n": 101,
+          "prior_hits": 99
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 327972,
+          "flight": "AA1623",
+          "departure": 705,
+          "arrival": 890,
+          "delay": -6,
+          "prior_n": 101,
+          "prior_hits": 98
+        },
+        "JFK": {
+          "row": 327996,
+          "flight": "AA1697",
+          "departure": 765,
+          "arrival": 960,
+          "delay": -19,
+          "prior_n": 56,
+          "prior_hits": 53
+        },
+        "LGA": {
+          "row": 327932,
+          "flight": "DL2098",
+          "departure": 665,
+          "arrival": 856,
+          "delay": -29,
+          "prior_n": 214,
+          "prior_hits": 211
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 327954,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 839,
+          "delay": -18,
+          "prior_n": 178,
+          "prior_hits": 169
+        },
+        "JFK": {
+          "row": 328023,
+          "flight": "DL2043",
+          "departure": 810,
+          "arrival": 951,
+          "delay": 13,
+          "prior_n": 56,
+          "prior_hits": 23
+        },
+        "LGA": {
+          "row": 327923,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 815,
+          "delay": -18,
+          "prior_n": 273,
+          "prior_hits": 268
+        }
+      }
+    }
+  },
+  "transit-10": {
+    "date": "2013-10-16",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "TPA": 934,
+      "CLE": 901,
+      "FLL": 1007,
+      "PBI": 972,
+      "BOS": 812
+    },
+    "options": {
+      "TPA": {
+        "EWR": {
+          "row": 41356,
+          "flight": "UA1131",
+          "departure": 700,
+          "arrival": 870,
+          "delay": -19,
+          "prior_n": 17,
+          "prior_hits": 17
+        },
+        "JFK": {
+          "row": 41532,
+          "flight": "MQ3070",
+          "departure": 895,
+          "arrival": 1070,
+          "delay": 9,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 41333,
+          "flight": "DL1875",
+          "departure": 670,
+          "arrival": 857,
+          "delay": -15,
+          "prior_n": 60,
+          "prior_hits": 60
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 41504,
+          "flight": "UA460",
+          "departure": 875,
+          "arrival": 969,
+          "delay": 7,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 41535,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": 5,
+          "prior_n": 69,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 41374,
+          "flight": "MQ3572",
+          "departure": 719,
+          "arrival": 824,
+          "delay": 12,
+          "prior_n": 67,
+          "prior_hits": 59
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 41436,
+          "flight": "UA436",
+          "departure": 800,
+          "arrival": 985,
+          "delay": -32,
+          "prior_n": 146,
+          "prior_hits": 125
+        },
+        "JFK": {
+          "row": 41390,
+          "flight": "B61401",
+          "departure": 752,
+          "arrival": 930,
+          "delay": -18,
+          "prior_n": 48,
+          "prior_hits": 48
+        },
+        "LGA": {
+          "row": 41448,
+          "flight": "DL1779",
+          "departure": 820,
+          "arrival": 1013,
+          "delay": -14,
+          "prior_n": 108,
+          "prior_hits": 64
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 41449,
+          "flight": "UA1143",
+          "departure": 809,
+          "arrival": 986,
+          "delay": -12,
+          "prior_n": 50,
+          "prior_hits": 31
+        },
+        "JFK": {
+          "row": 41405,
+          "flight": "B6553",
+          "departure": 767,
+          "arrival": 935,
+          "delay": -17,
+          "prior_n": 56,
+          "prior_hits": 49
+        },
+        "LGA": {
+          "row": 41353,
+          "flight": "DL1174",
+          "departure": 705,
+          "arrival": 895,
+          "delay": -22,
+          "prior_n": 56,
+          "prior_hits": 55
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 41342,
+          "flight": "B62380",
+          "departure": 688,
+          "arrival": 750,
+          "delay": -8,
+          "prior_n": 158,
+          "prior_hits": 151
+        },
+        "JFK": {
+          "row": 41362,
+          "flight": "DL2451",
+          "departure": 720,
+          "arrival": 792,
+          "delay": -23,
+          "prior_n": 162,
+          "prior_hits": 149
+        },
+        "LGA": {
+          "row": 41324,
+          "flight": "US2144",
+          "departure": 660,
+          "arrival": 735,
+          "delay": -16,
+          "prior_n": 134,
+          "prior_hits": 129
+        }
+      }
+    }
+  },
+  "transit-11": {
+    "date": "2013-11-10",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "ATL": 890,
+      "CLT": 892,
+      "MCO": 912,
+      "TPA": 927,
+      "CLE": 904
+    },
+    "options": {
+      "ATL": {
+        "EWR": {
+          "row": 64368,
+          "flight": "EV3812",
+          "departure": 689,
+          "arrival": 842,
+          "delay": -4,
+          "prior_n": 133,
+          "prior_hits": 125
+        },
+        "JFK": {
+          "row": 64442,
+          "flight": "DL2043",
+          "departure": 780,
+          "arrival": 924,
+          "delay": -13,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 64347,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 810,
+          "delay": -14,
+          "prior_n": 275,
+          "prior_hits": 274
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 64419,
+          "flight": "EV3848",
+          "departure": 751,
+          "arrival": 872,
+          "delay": -3,
+          "prior_n": 109,
+          "prior_hits": 94
+        },
+        "JFK": {
+          "row": 64391,
+          "flight": "US1973",
+          "departure": 720,
+          "arrival": 839,
+          "delay": -20,
+          "prior_n": 56,
+          "prior_hits": 54
+        },
+        "LGA": {
+          "row": 64365,
+          "flight": "US2021",
+          "departure": 690,
+          "arrival": 812,
+          "delay": -20,
+          "prior_n": 190,
+          "prior_hits": 183
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 64369,
+          "flight": "UA1180",
+          "departure": 705,
+          "arrival": 873,
+          "delay": -9,
+          "prior_n": 168,
+          "prior_hits": 165
+        },
+        "JFK": {
+          "row": 64343,
+          "flight": "DL695",
+          "departure": 660,
+          "arrival": 832,
+          "delay": -24,
+          "prior_n": 113,
+          "prior_hits": 112
+        },
+        "LGA": {
+          "row": 64420,
+          "flight": "DL1685",
+          "departure": 735,
+          "arrival": 915,
+          "delay": -16,
+          "prior_n": 56,
+          "prior_hits": 36
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 64357,
+          "flight": "UA226",
+          "departure": 674,
+          "arrival": 847,
+          "delay": 0,
+          "prior_n": 39,
+          "prior_hits": 39
+        },
+        "JFK": {
+          "row": 64571,
+          "flight": "MQ3070",
+          "departure": 895,
+          "arrival": 1070,
+          "delay": 38,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 64372,
+          "flight": "DL1875",
+          "departure": 695,
+          "arrival": 879,
+          "delay": -8,
+          "prior_n": 56,
+          "prior_hits": 56
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 64504,
+          "flight": "UA460",
+          "departure": 855,
+          "arrival": 954,
+          "delay": -9,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 64532,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": -3,
+          "prior_n": 61,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 64381,
+          "flight": "MQ3572",
+          "departure": 719,
+          "arrival": 824,
+          "delay": -19,
+          "prior_n": 62,
+          "prior_hits": 56
+        }
+      }
+    }
+  },
+  "transit-12": {
+    "date": "2013-12-05",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "BOS": 824,
+      "DTW": 869,
+      "MIA": 966,
+      "ATL": 911,
+      "CLT": 906
+    },
+    "options": {
+      "BOS": {
+        "EWR": {
+          "row": 87444,
+          "flight": "B62380",
+          "departure": 720,
+          "arrival": 784,
+          "delay": 130,
+          "prior_n": 100,
+          "prior_hits": 100
+        },
+        "JFK": {
+          "row": 87396,
+          "flight": "9E2902",
+          "departure": 730,
+          "arrival": 804,
+          "delay": 55,
+          "prior_n": 167,
+          "prior_hits": 156
+        },
+        "LGA": {
+          "row": 88045,
+          "flight": "US2144",
+          "departure": 660,
+          "arrival": 730,
+          "delay": null,
+          "prior_n": 131,
+          "prior_hits": 122
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 87364,
+          "flight": "DL309",
+          "departure": 660,
+          "arrival": 775,
+          "delay": -8,
+          "prior_n": 97,
+          "prior_hits": 91
+        },
+        "JFK": {
+          "row": 87711,
+          "flight": "9E2917",
+          "departure": 964,
+          "arrival": 1108,
+          "delay": 141,
+          "prior_n": 55,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 87647,
+          "flight": "DL1131",
+          "departure": 765,
+          "arrival": 889,
+          "delay": 290,
+          "prior_n": 111,
+          "prior_hits": 19
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 87384,
+          "flight": "AA1623",
+          "departure": 690,
+          "arrival": 875,
+          "delay": 27,
+          "prior_n": 71,
+          "prior_hits": 70
+        },
+        "JFK": {
+          "row": 87386,
+          "flight": "AA1697",
+          "departure": 745,
+          "arrival": 935,
+          "delay": -24,
+          "prior_n": 56,
+          "prior_hits": 53
+        },
+        "LGA": {
+          "row": 87453,
+          "flight": "DL2098",
+          "departure": 670,
+          "arrival": 872,
+          "delay": 157,
+          "prior_n": 211,
+          "prior_hits": 210
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 87438,
+          "flight": "DL1442",
+          "departure": 705,
+          "arrival": 848,
+          "delay": 127,
+          "prior_n": 173,
+          "prior_hits": 166
+        },
+        "JFK": {
+          "row": 87404,
+          "flight": "DL439",
+          "departure": 780,
+          "arrival": 935,
+          "delay": 4,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 87431,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 817,
+          "delay": 144,
+          "prior_n": 298,
+          "prior_hits": 296
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 87421,
+          "flight": "US802",
+          "departure": 795,
+          "arrival": 906,
+          "delay": 7,
+          "prior_n": 102,
+          "prior_hits": 67
+        },
+        "JFK": {
+          "row": 87382,
+          "flight": "US2069",
+          "departure": 720,
+          "arrival": 840,
+          "delay": -16,
+          "prior_n": 55,
+          "prior_hits": 51
+        },
+        "LGA": {
+          "row": 88001,
+          "flight": "US707",
+          "departure": 690,
+          "arrival": 812,
+          "delay": null,
+          "prior_n": 228,
+          "prior_hits": 225
+        }
+      }
+    }
+  },
+  "transit-13": {
+    "date": "2013-03-13",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "CLE": 931,
+      "FLL": 975,
+      "PBI": 959,
+      "BOS": 850,
+      "DTW": 916
+    },
+    "options": {
+      "CLE": {
+        "EWR": {
+          "row": 147866,
+          "flight": "UA1266",
+          "departure": 875,
+          "arrival": 972,
+          "delay": -9,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 147918,
+          "flight": "MQ4172",
+          "departure": 890,
+          "arrival": 1005,
+          "delay": 16,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 147723,
+          "flight": "MQ4553",
+          "departure": 695,
+          "arrival": 810,
+          "delay": -17,
+          "prior_n": 61,
+          "prior_hits": 56
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 147732,
+          "flight": "UA1601",
+          "departure": 697,
+          "arrival": 885,
+          "delay": 2,
+          "prior_n": 41,
+          "prior_hits": 40
+        },
+        "JFK": {
+          "row": 147731,
+          "flight": "B61",
+          "departure": 680,
+          "arrival": 862,
+          "delay": 12,
+          "prior_n": 78,
+          "prior_hits": 77
+        },
+        "LGA": {
+          "row": 147696,
+          "flight": "DL930",
+          "departure": 660,
+          "arrival": 854,
+          "delay": 4,
+          "prior_n": 170,
+          "prior_hits": 162
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 147701,
+          "flight": "UA1143",
+          "departure": 660,
+          "arrival": 838,
+          "delay": -2,
+          "prior_n": 78,
+          "prior_hits": 77
+        },
+        "JFK": {
+          "row": 147811,
+          "flight": "B6991",
+          "departure": 769,
+          "arrival": 939,
+          "delay": 41,
+          "prior_n": 56,
+          "prior_hits": 39
+        },
+        "LGA": {
+          "row": 147733,
+          "flight": "DL1174",
+          "departure": 705,
+          "arrival": 891,
+          "delay": 1,
+          "prior_n": 58,
+          "prior_hits": 55
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 147759,
+          "flight": "B61174",
+          "departure": 720,
+          "arrival": 783,
+          "delay": -6,
+          "prior_n": 135,
+          "prior_hits": 118
+        },
+        "JFK": {
+          "row": 147751,
+          "flight": "9E3483",
+          "departure": 720,
+          "arrival": 795,
+          "delay": -18,
+          "prior_n": 168,
+          "prior_hits": 146
+        },
+        "LGA": {
+          "row": 147697,
+          "flight": "US2124",
+          "departure": 660,
+          "arrival": 729,
+          "delay": -19,
+          "prior_n": 131,
+          "prior_hits": 113
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 147768,
+          "flight": "DL1544",
+          "departure": 758,
+          "arrival": 874,
+          "delay": -28,
+          "prior_n": 54,
+          "prior_hits": 43
+        },
+        "JFK": {
+          "row": 148008,
+          "flight": "DL1771",
+          "departure": 990,
+          "arrival": 1133,
+          "delay": -33,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 147715,
+          "flight": "DL1031",
+          "departure": 670,
+          "arrival": 795,
+          "delay": -9,
+          "prior_n": 147,
+          "prior_hits": 138
+        }
+      }
+    }
+  },
+  "transit-14": {
+    "date": "2013-04-07",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "CLT": 893,
+      "MCO": 944,
+      "TPA": 939,
+      "CLE": 908,
+      "FLL": 937
+    },
+    "options": {
+      "CLT": {
+        "EWR": {
+          "row": 171108,
+          "flight": "EV4633",
+          "departure": 756,
+          "arrival": 873,
+          "delay": -17,
+          "prior_n": 111,
+          "prior_hits": 85
+        },
+        "JFK": {
+          "row": 171387,
+          "flight": "B61085",
+          "departure": 1025,
+          "arrival": 1153,
+          "delay": -10,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 171059,
+          "flight": "US928",
+          "departure": 690,
+          "arrival": 810,
+          "delay": 0,
+          "prior_n": 162,
+          "prior_hits": 156
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 171066,
+          "flight": "UA1690",
+          "departure": 697,
+          "arrival": 869,
+          "delay": -17,
+          "prior_n": 116,
+          "prior_hits": 107
+        },
+        "JFK": {
+          "row": 171060,
+          "flight": "DL695",
+          "departure": 690,
+          "arrival": 861,
+          "delay": -22,
+          "prior_n": 112,
+          "prior_hits": 108
+        },
+        "LGA": {
+          "row": 171124,
+          "flight": "DL1685",
+          "departure": 780,
+          "arrival": 956,
+          "delay": -13,
+          "prior_n": 56,
+          "prior_hits": 19
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 171072,
+          "flight": "UA1148",
+          "departure": 690,
+          "arrival": 868,
+          "delay": -9,
+          "prior_n": 100,
+          "prior_hits": 94
+        },
+        "JFK": {
+          "row": 171140,
+          "flight": "B627",
+          "departure": 740,
+          "arrival": 905,
+          "delay": 60,
+          "prior_n": 51,
+          "prior_hits": 35
+        },
+        "LGA": {
+          "row": 171049,
+          "flight": "DL1875",
+          "departure": 675,
+          "arrival": 856,
+          "delay": 6,
+          "prior_n": 56,
+          "prior_hits": 51
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 171214,
+          "flight": "UA1204",
+          "departure": 886,
+          "arrival": 983,
+          "delay": -6,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 171220,
+          "flight": "MQ4172",
+          "departure": 895,
+          "arrival": 1000,
+          "delay": -1,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 171080,
+          "flight": "MQ4553",
+          "departure": 720,
+          "arrival": 825,
+          "delay": 14,
+          "prior_n": 57,
+          "prior_hits": 51
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 171069,
+          "flight": "UA1498",
+          "departure": 690,
+          "arrival": 878,
+          "delay": -17,
+          "prior_n": 76,
+          "prior_hits": 69
+        },
+        "JFK": {
+          "row": 171054,
+          "flight": "B61",
+          "departure": 685,
+          "arrival": 861,
+          "delay": -20,
+          "prior_n": 102,
+          "prior_hits": 94
+        },
+        "LGA": {
+          "row": 171033,
+          "flight": "DL930",
+          "departure": 660,
+          "arrival": 854,
+          "delay": -19,
+          "prior_n": 173,
+          "prior_hits": 165
+        }
+      }
+    }
+  },
+  "transit-15": {
+    "date": "2013-05-02",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "DTW": 956,
+      "MIA": 1054,
+      "ATL": 1009,
+      "CLT": 979,
+      "MCO": 998
+    },
+    "options": {
+      "DTW": {
+        "EWR": {
+          "row": 194777,
+          "flight": "EV3805",
+          "departure": 740,
+          "arrival": 855,
+          "delay": -21,
+          "prior_n": 80,
+          "prior_hits": 74
+        },
+        "JFK": {
+          "row": 194999,
+          "flight": "DL95",
+          "departure": 955,
+          "arrival": 1093,
+          "delay": -2,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 194765,
+          "flight": "DL1031",
+          "departure": 660,
+          "arrival": 787,
+          "delay": 35,
+          "prior_n": 95,
+          "prior_hits": 92
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 194760,
+          "flight": "AA977",
+          "departure": 720,
+          "arrival": 910,
+          "delay": 50,
+          "prior_n": 68,
+          "prior_hits": 66
+        },
+        "JFK": {
+          "row": 194863,
+          "flight": "AA677",
+          "departure": 839,
+          "arrival": 1034,
+          "delay": 66,
+          "prior_n": 112,
+          "prior_hits": 93
+        },
+        "LGA": {
+          "row": 194737,
+          "flight": "DL2044",
+          "departure": 691,
+          "arrival": 885,
+          "delay": -6,
+          "prior_n": 142,
+          "prior_hits": 137
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 194748,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 840,
+          "delay": -9,
+          "prior_n": 208,
+          "prior_hits": 197
+        },
+        "JFK": {
+          "row": 194872,
+          "flight": "DL2043",
+          "departure": 839,
+          "arrival": 991,
+          "delay": 2,
+          "prior_n": 56,
+          "prior_hits": 53
+        },
+        "LGA": {
+          "row": 194753,
+          "flight": "FL347",
+          "departure": 711,
+          "arrival": 854,
+          "delay": -7,
+          "prior_n": 326,
+          "prior_hits": 314
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 194780,
+          "flight": "EV4625",
+          "departure": 740,
+          "arrival": 854,
+          "delay": -2,
+          "prior_n": 90,
+          "prior_hits": 85
+        },
+        "JFK": {
+          "row": 194767,
+          "flight": "US1443",
+          "departure": 720,
+          "arrival": 834,
+          "delay": 3,
+          "prior_n": 51,
+          "prior_hits": 51
+        },
+        "LGA": {
+          "row": 194747,
+          "flight": "US1625",
+          "departure": 690,
+          "arrival": 810,
+          "delay": 4,
+          "prior_n": 137,
+          "prior_hits": 134
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 194729,
+          "flight": "B6523",
+          "departure": 674,
+          "arrival": 829,
+          "delay": -14,
+          "prior_n": 157,
+          "prior_hits": 155
+        },
+        "JFK": {
+          "row": 194724,
+          "flight": "DL695",
+          "departure": 670,
+          "arrival": 836,
+          "delay": -13,
+          "prior_n": 112,
+          "prior_hits": 110
+        },
+        "LGA": {
+          "row": 194815,
+          "flight": "DL1685",
+          "departure": 780,
+          "arrival": 950,
+          "delay": -6,
+          "prior_n": 53,
+          "prior_hits": 49
+        }
+      }
+    }
+  },
+  "transit-16": {
+    "date": "2013-05-27",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "FLL": 1023,
+      "PBI": 1064,
+      "BOS": 920,
+      "DTW": 952,
+      "MIA": 1054
+    },
+    "options": {
+      "FLL": {
+        "EWR": {
+          "row": 217720,
+          "flight": "B6505",
+          "departure": 765,
+          "arrival": 943,
+          "delay": -26,
+          "prior_n": 92,
+          "prior_hits": 86
+        },
+        "JFK": {
+          "row": 217839,
+          "flight": "B6301",
+          "departure": 866,
+          "arrival": 1049,
+          "delay": 40,
+          "prior_n": 83,
+          "prior_hits": 7
+        },
+        "LGA": {
+          "row": 217650,
+          "flight": "DL930",
+          "departure": 665,
+          "arrival": 858,
+          "delay": -22,
+          "prior_n": 169,
+          "prior_hits": 166
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 217780,
+          "flight": "UA523",
+          "departure": 835,
+          "arrival": 1003,
+          "delay": -12,
+          "prior_n": 56,
+          "prior_hits": 54
+        },
+        "JFK": {
+          "row": 217746,
+          "flight": "B6141",
+          "departure": 775,
+          "arrival": 942,
+          "delay": 8,
+          "prior_n": 56,
+          "prior_hits": 54
+        },
+        "LGA": {
+          "row": 217700,
+          "flight": "DL1174",
+          "departure": 719,
+          "arrival": 899,
+          "delay": -5,
+          "prior_n": 60,
+          "prior_hits": 59
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 217654,
+          "flight": "B61174",
+          "departure": 689,
+          "arrival": 755,
+          "delay": -25,
+          "prior_n": 153,
+          "prior_hits": 152
+        },
+        "JFK": {
+          "row": 217676,
+          "flight": "9E3381",
+          "departure": 720,
+          "arrival": 794,
+          "delay": -7,
+          "prior_n": 168,
+          "prior_hits": 167
+        },
+        "LGA": {
+          "row": 217727,
+          "flight": "US2128",
+          "departure": 780,
+          "arrival": 849,
+          "delay": -23,
+          "prior_n": 142,
+          "prior_hits": 135
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 217698,
+          "flight": "EV4118",
+          "departure": 740,
+          "arrival": 855,
+          "delay": -7,
+          "prior_n": 101,
+          "prior_hits": 94
+        },
+        "JFK": {
+          "row": 217944,
+          "flight": "DL95",
+          "departure": 955,
+          "arrival": 1093,
+          "delay": 26,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 217640,
+          "flight": "DL1031",
+          "departure": 660,
+          "arrival": 787,
+          "delay": -28,
+          "prior_n": 87,
+          "prior_hits": 85
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 217678,
+          "flight": "AA977",
+          "departure": 720,
+          "arrival": 910,
+          "delay": -29,
+          "prior_n": 70,
+          "prior_hits": 66
+        },
+        "JFK": {
+          "row": 217785,
+          "flight": "AA677",
+          "departure": 839,
+          "arrival": 1034,
+          "delay": -9,
+          "prior_n": 112,
+          "prior_hits": 94
+        },
+        "LGA": {
+          "row": 217664,
+          "flight": "DL2044",
+          "departure": 695,
+          "arrival": 889,
+          "delay": -4,
+          "prior_n": 114,
+          "prior_hits": 111
+        }
+      }
+    }
+  },
+  "transit-17": {
+    "date": "2013-06-21",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "MCO": 999,
+      "TPA": 1023,
+      "CLE": 995,
+      "FLL": 1061,
+      "PBI": 1063
+    },
+    "options": {
+      "MCO": {
+        "EWR": {
+          "row": 241379,
+          "flight": "B6127",
+          "departure": 674,
+          "arrival": 829,
+          "delay": 3,
+          "prior_n": 122,
+          "prior_hits": 122
+        },
+        "JFK": {
+          "row": 241365,
+          "flight": "DL695",
+          "departure": 660,
+          "arrival": 829,
+          "delay": -13,
+          "prior_n": 112,
+          "prior_hits": 110
+        },
+        "LGA": {
+          "row": 241364,
+          "flight": "DL2445",
+          "departure": 660,
+          "arrival": 839,
+          "delay": -16,
+          "prior_n": 62,
+          "prior_hits": 62
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 241672,
+          "flight": "UA1618",
+          "departure": 911,
+          "arrival": 1083,
+          "delay": 96,
+          "prior_n": 118,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 241527,
+          "flight": "B6325",
+          "departure": 870,
+          "arrival": 1045,
+          "delay": 0,
+          "prior_n": 64,
+          "prior_hits": 2
+        },
+        "LGA": {
+          "row": 241376,
+          "flight": "DL1875",
+          "departure": 670,
+          "arrival": 853,
+          "delay": -9,
+          "prior_n": 56,
+          "prior_hits": 54
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 241543,
+          "flight": "UA1279",
+          "departure": 885,
+          "arrival": 975,
+          "delay": -10,
+          "prior_n": 97,
+          "prior_hits": 80
+        },
+        "JFK": {
+          "row": 241557,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": -21,
+          "prior_n": 66,
+          "prior_hits": 3
+        },
+        "LGA": {
+          "row": 241404,
+          "flight": "MQ3572",
+          "departure": 720,
+          "arrival": 825,
+          "delay": -4,
+          "prior_n": 65,
+          "prior_hits": 61
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 241433,
+          "flight": "UA1164",
+          "departure": 745,
+          "arrival": 923,
+          "delay": 5,
+          "prior_n": 74,
+          "prior_hits": 71
+        },
+        "JFK": {
+          "row": 241437,
+          "flight": "B641",
+          "departure": 759,
+          "arrival": 934,
+          "delay": -1,
+          "prior_n": 55,
+          "prior_hits": 51
+        },
+        "LGA": {
+          "row": 241390,
+          "flight": "DL2215",
+          "departure": 695,
+          "arrival": 891,
+          "delay": -7,
+          "prior_n": 112,
+          "prior_hits": 108
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 241508,
+          "flight": "UA1122",
+          "departure": 809,
+          "arrival": 979,
+          "delay": 13,
+          "prior_n": 58,
+          "prior_hits": 56
+        },
+        "JFK": {
+          "row": 241478,
+          "flight": "B6553",
+          "departure": 795,
+          "arrival": 958,
+          "delay": 8,
+          "prior_n": 56,
+          "prior_hits": 53
+        },
+        "LGA": {
+          "row": 241429,
+          "flight": "DL2303",
+          "departure": 714,
+          "arrival": 893,
+          "delay": 12,
+          "prior_n": 56,
+          "prior_hits": 54
+        }
+      }
+    }
+  },
+  "transit-18": {
+    "date": "2013-07-16",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "MIA": 1046,
+      "ATL": 978,
+      "CLT": 973,
+      "MCO": 995,
+      "TPA": 1019
+    },
+    "options": {
+      "MIA": {
+        "EWR": {
+          "row": 264838,
+          "flight": "AA2147",
+          "departure": 715,
+          "arrival": 895,
+          "delay": 52,
+          "prior_n": 99,
+          "prior_hits": 97
+        },
+        "JFK": {
+          "row": 264832,
+          "flight": "AA2041",
+          "departure": 765,
+          "arrival": 950,
+          "delay": -5,
+          "prior_n": 56,
+          "prior_hits": 52
+        },
+        "LGA": {
+          "row": 264769,
+          "flight": "AA2099",
+          "departure": 685,
+          "arrival": 880,
+          "delay": 16,
+          "prior_n": 169,
+          "prior_hits": 163
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 264782,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 839,
+          "delay": -10,
+          "prior_n": 195,
+          "prior_hits": 183
+        },
+        "JFK": {
+          "row": 264979,
+          "flight": "DL2043",
+          "departure": 810,
+          "arrival": 958,
+          "delay": 127,
+          "prior_n": 56,
+          "prior_hits": 40
+        },
+        "LGA": {
+          "row": 264745,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 812,
+          "delay": 27,
+          "prior_n": 286,
+          "prior_hits": 272
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 264823,
+          "flight": "EV5796",
+          "departure": 750,
+          "arrival": 859,
+          "delay": -2,
+          "prior_n": 108,
+          "prior_hits": 104
+        },
+        "JFK": {
+          "row": 264811,
+          "flight": "US931",
+          "departure": 720,
+          "arrival": 831,
+          "delay": 6,
+          "prior_n": 56,
+          "prior_hits": 55
+        },
+        "LGA": {
+          "row": 264774,
+          "flight": "US1085",
+          "departure": 690,
+          "arrival": 807,
+          "delay": 13,
+          "prior_n": 129,
+          "prior_hits": 128
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 264758,
+          "flight": "B6127",
+          "departure": 675,
+          "arrival": 830,
+          "delay": -16,
+          "prior_n": 141,
+          "prior_hits": 141
+        },
+        "JFK": {
+          "row": 264742,
+          "flight": "DL695",
+          "departure": 660,
+          "arrival": 829,
+          "delay": -23,
+          "prior_n": 111,
+          "prior_hits": 109
+        },
+        "LGA": {
+          "row": 264750,
+          "flight": "DL2445",
+          "departure": 660,
+          "arrival": 839,
+          "delay": 8,
+          "prior_n": 92,
+          "prior_hits": 91
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 264932,
+          "flight": "UA1217",
+          "departure": 888,
+          "arrival": 1061,
+          "delay": -18,
+          "prior_n": 114,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 264989,
+          "flight": "B6325",
+          "departure": 870,
+          "arrival": 1045,
+          "delay": 88,
+          "prior_n": 89,
+          "prior_hits": 1
+        },
+        "LGA": {
+          "row": 264753,
+          "flight": "DL1875",
+          "departure": 670,
+          "arrival": 853,
+          "delay": 5,
+          "prior_n": 56,
+          "prior_hits": 54
+        }
+      }
+    }
+  },
+  "transit-19": {
+    "date": "2013-08-10",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "PBI": 985,
+      "BOS": 841,
+      "DTW": 883,
+      "MIA": 970,
+      "ATL": 904
+    },
+    "options": {
+      "PBI": {
+        "EWR": {
+          "row": 288927,
+          "flight": "UA817",
+          "departure": 724,
+          "arrival": 895,
+          "delay": -17,
+          "prior_n": 53,
+          "prior_hits": 49
+        },
+        "JFK": {
+          "row": 288986,
+          "flight": "B6553",
+          "departure": 795,
+          "arrival": 958,
+          "delay": -6,
+          "prior_n": 56,
+          "prior_hits": 32
+        },
+        "LGA": {
+          "row": 288931,
+          "flight": "DL1174",
+          "departure": 720,
+          "arrival": 897,
+          "delay": -32,
+          "prior_n": 56,
+          "prior_hits": 54
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 288952,
+          "flight": "B62380",
+          "departure": 685,
+          "arrival": 751,
+          "delay": 53,
+          "prior_n": 143,
+          "prior_hits": 138
+        },
+        "JFK": {
+          "row": 288925,
+          "flight": "DL1006",
+          "departure": 720,
+          "arrival": 794,
+          "delay": -22,
+          "prior_n": 154,
+          "prior_hits": 141
+        },
+        "LGA": {
+          "row": 288929,
+          "flight": "US2146",
+          "departure": 720,
+          "arrival": 789,
+          "delay": -23,
+          "prior_n": 130,
+          "prior_hits": 121
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 288955,
+          "flight": "9E3650",
+          "departure": 757,
+          "arrival": 872,
+          "delay": 0,
+          "prior_n": 72,
+          "prior_hits": 44
+        },
+        "JFK": {
+          "row": 289078,
+          "flight": "DL127",
+          "departure": 895,
+          "arrival": 1030,
+          "delay": 7,
+          "prior_n": 111,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 288897,
+          "flight": "DL1031",
+          "departure": 665,
+          "arrival": 793,
+          "delay": -21,
+          "prior_n": 104,
+          "prior_hits": 99
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 288924,
+          "flight": "AA2147",
+          "departure": 715,
+          "arrival": 895,
+          "delay": -14,
+          "prior_n": 114,
+          "prior_hits": 112
+        },
+        "JFK": {
+          "row": 288967,
+          "flight": "AA2041",
+          "departure": 765,
+          "arrival": 950,
+          "delay": 1,
+          "prior_n": 56,
+          "prior_hits": 45
+        },
+        "LGA": {
+          "row": 288910,
+          "flight": "AA2099",
+          "departure": 685,
+          "arrival": 880,
+          "delay": -28,
+          "prior_n": 166,
+          "prior_hits": 156
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 288922,
+          "flight": "EV5030",
+          "departure": 705,
+          "arrival": 845,
+          "delay": -9,
+          "prior_n": 203,
+          "prior_hits": 176
+        },
+        "JFK": {
+          "row": 289012,
+          "flight": "DL2043",
+          "departure": 810,
+          "arrival": 953,
+          "delay": 14,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 288893,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 814,
+          "delay": -31,
+          "prior_n": 270,
+          "prior_hits": 248
+        }
+      }
+    }
+  },
+  "transit-20": {
+    "date": "2013-09-04",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "TPA": 1102,
+      "CLE": 933,
+      "FLL": 968,
+      "PBI": 1005,
+      "BOS": 844
+    },
+    "options": {
+      "TPA": {
+        "EWR": {
+          "row": 312359,
+          "flight": "UA350",
+          "departure": 905,
+          "arrival": 1073,
+          "delay": -17,
+          "prior_n": 112,
+          "prior_hits": 82
+        },
+        "JFK": {
+          "row": 312329,
+          "flight": "MQ3070",
+          "departure": 895,
+          "arrival": 1070,
+          "delay": 58,
+          "prior_n": 112,
+          "prior_hits": 85
+        },
+        "LGA": {
+          "row": 312253,
+          "flight": "DL1935",
+          "departure": 815,
+          "arrival": 993,
+          "delay": -28,
+          "prior_n": 2,
+          "prior_hits": 2
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 312311,
+          "flight": "UA1202",
+          "departure": 872,
+          "arrival": 966,
+          "delay": -17,
+          "prior_n": 105,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 312328,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": -1,
+          "prior_n": 109,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 312184,
+          "flight": "MQ3572",
+          "departure": 719,
+          "arrival": 824,
+          "delay": -1,
+          "prior_n": 105,
+          "prior_hits": 93
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 312259,
+          "flight": "UA295",
+          "departure": 805,
+          "arrival": 990,
+          "delay": -13,
+          "prior_n": 154,
+          "prior_hits": 9
+        },
+        "JFK": {
+          "row": 312210,
+          "flight": "B61401",
+          "departure": 752,
+          "arrival": 930,
+          "delay": -5,
+          "prior_n": 48,
+          "prior_hits": 40
+        },
+        "LGA": {
+          "row": 312141,
+          "flight": "DL954",
+          "departure": 665,
+          "arrival": 859,
+          "delay": -13,
+          "prior_n": 120,
+          "prior_hits": 117
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 312264,
+          "flight": "UA464",
+          "departure": 809,
+          "arrival": 985,
+          "delay": -2,
+          "prior_n": 55,
+          "prior_hits": 46
+        },
+        "JFK": {
+          "row": 312216,
+          "flight": "B6553",
+          "departure": 767,
+          "arrival": 935,
+          "delay": -10,
+          "prior_n": 56,
+          "prior_hits": 44
+        },
+        "LGA": {
+          "row": 312168,
+          "flight": "DL1174",
+          "departure": 705,
+          "arrival": 896,
+          "delay": -27,
+          "prior_n": 56,
+          "prior_hits": 56
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 312153,
+          "flight": "B62380",
+          "departure": 688,
+          "arrival": 750,
+          "delay": -18,
+          "prior_n": 151,
+          "prior_hits": 147
+        },
+        "JFK": {
+          "row": 312190,
+          "flight": "DL1597",
+          "departure": 720,
+          "arrival": 793,
+          "delay": -19,
+          "prior_n": 150,
+          "prior_hits": 137
+        },
+        "LGA": {
+          "row": 312136,
+          "flight": "US2144",
+          "departure": 660,
+          "arrival": 735,
+          "delay": -18,
+          "prior_n": 138,
+          "prior_hits": 126
+        }
+      }
+    }
+  },
+  "transit-21": {
+    "date": "2013-09-29",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "ATL": 973,
+      "CLT": 968,
+      "MCO": 987,
+      "TPA": 1014,
+      "CLE": 968
+    },
+    "options": {
+      "ATL": {
+        "EWR": {
+          "row": 335166,
+          "flight": "DL401",
+          "departure": 707,
+          "arrival": 844,
+          "delay": -11,
+          "prior_n": 171,
+          "prior_hits": 167
+        },
+        "JFK": {
+          "row": 335257,
+          "flight": "DL2043",
+          "departure": 810,
+          "arrival": 953,
+          "delay": -12,
+          "prior_n": 56,
+          "prior_hits": 52
+        },
+        "LGA": {
+          "row": 335139,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 819,
+          "delay": -22,
+          "prior_n": 272,
+          "prior_hits": 268
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 335202,
+          "flight": "EV3848",
+          "departure": 746,
+          "arrival": 862,
+          "delay": -1,
+          "prior_n": 110,
+          "prior_hits": 107
+        },
+        "JFK": {
+          "row": 335186,
+          "flight": "US1978",
+          "departure": 720,
+          "arrival": 834,
+          "delay": -14,
+          "prior_n": 56,
+          "prior_hits": 56
+        },
+        "LGA": {
+          "row": 335168,
+          "flight": "US2021",
+          "departure": 690,
+          "arrival": 814,
+          "delay": 3,
+          "prior_n": 148,
+          "prior_hits": 145
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 335162,
+          "flight": "B6127",
+          "departure": 689,
+          "arrival": 845,
+          "delay": -10,
+          "prior_n": 171,
+          "prior_hits": 168
+        },
+        "JFK": {
+          "row": 335137,
+          "flight": "DL695",
+          "departure": 665,
+          "arrival": 833,
+          "delay": -36,
+          "prior_n": 112,
+          "prior_hits": 112
+        },
+        "LGA": {
+          "row": 335188,
+          "flight": "DL1685",
+          "departure": 735,
+          "arrival": 909,
+          "delay": -27,
+          "prior_n": 59,
+          "prior_hits": 57
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 335160,
+          "flight": "UA698",
+          "departure": 692,
+          "arrival": 860,
+          "delay": -23,
+          "prior_n": 13,
+          "prior_hits": 13
+        },
+        "JFK": {
+          "row": 335348,
+          "flight": "MQ3070",
+          "departure": 895,
+          "arrival": 1070,
+          "delay": 12,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 335158,
+          "flight": "DL1875",
+          "departure": 675,
+          "arrival": 860,
+          "delay": -10,
+          "prior_n": 57,
+          "prior_hits": 57
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 335185,
+          "flight": "EV4188",
+          "departure": 720,
+          "arrival": 814,
+          "delay": -12,
+          "prior_n": 6,
+          "prior_hits": 6
+        },
+        "JFK": {
+          "row": 335345,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": 22,
+          "prior_n": 84,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 335192,
+          "flight": "MQ3572",
+          "departure": 719,
+          "arrival": 824,
+          "delay": -8,
+          "prior_n": 81,
+          "prior_hits": 72
+        }
+      }
+    }
+  },
+  "transit-22": {
+    "date": "2013-10-24",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "BOS": 860,
+      "DTW": 891,
+      "MIA": 980,
+      "ATL": 946,
+      "CLT": 939
+    },
+    "options": {
+      "BOS": {
+        "EWR": {
+          "row": 48835,
+          "flight": "B62380",
+          "departure": 688,
+          "arrival": 750,
+          "delay": -17,
+          "prior_n": 157,
+          "prior_hits": 153
+        },
+        "JFK": {
+          "row": 48864,
+          "flight": "DL2451",
+          "departure": 720,
+          "arrival": 792,
+          "delay": -11,
+          "prior_n": 163,
+          "prior_hits": 159
+        },
+        "LGA": {
+          "row": 48839,
+          "flight": "US2144",
+          "departure": 660,
+          "arrival": 735,
+          "delay": 5,
+          "prior_n": 134,
+          "prior_hits": 128
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 48817,
+          "flight": "9E3475",
+          "departure": 660,
+          "arrival": 766,
+          "delay": -4,
+          "prior_n": 75,
+          "prior_hits": 72
+        },
+        "JFK": {
+          "row": 49107,
+          "flight": "9E3347",
+          "departure": 960,
+          "arrival": 1108,
+          "delay": -35,
+          "prior_n": 62,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 48820,
+          "flight": "DL2452",
+          "departure": 660,
+          "arrival": 789,
+          "delay": -2,
+          "prior_n": 102,
+          "prior_hits": 101
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 48849,
+          "flight": "AA1623",
+          "departure": 705,
+          "arrival": 890,
+          "delay": -12,
+          "prior_n": 93,
+          "prior_hits": 92
+        },
+        "JFK": {
+          "row": 48931,
+          "flight": "AA1697",
+          "departure": 765,
+          "arrival": 960,
+          "delay": 20,
+          "prior_n": 56,
+          "prior_hits": 54
+        },
+        "LGA": {
+          "row": 48814,
+          "flight": "DL2098",
+          "departure": 660,
+          "arrival": 855,
+          "delay": 8,
+          "prior_n": 212,
+          "prior_hits": 211
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 48848,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 843,
+          "delay": -2,
+          "prior_n": 164,
+          "prior_hits": 161
+        },
+        "JFK": {
+          "row": 48943,
+          "flight": "DL2043",
+          "departure": 810,
+          "arrival": 953,
+          "delay": 12,
+          "prior_n": 56,
+          "prior_hits": 31
+        },
+        "LGA": {
+          "row": 48822,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 821,
+          "delay": -14,
+          "prior_n": 268,
+          "prior_hits": 266
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 48888,
+          "flight": "EV3848",
+          "departure": 749,
+          "arrival": 865,
+          "delay": 7,
+          "prior_n": 112,
+          "prior_hits": 110
+        },
+        "JFK": {
+          "row": 48857,
+          "flight": "US1978",
+          "departure": 720,
+          "arrival": 834,
+          "delay": -4,
+          "prior_n": 56,
+          "prior_hits": 56
+        },
+        "LGA": {
+          "row": 48843,
+          "flight": "US2069",
+          "departure": 690,
+          "arrival": 814,
+          "delay": 9,
+          "prior_n": 159,
+          "prior_hits": 153
+        }
+      }
+    }
+  },
+  "transit-23": {
+    "date": "2013-11-18",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "CLE": 989,
+      "FLL": 1016,
+      "PBI": 1016,
+      "BOS": 895,
+      "DTW": 938
+    },
+    "options": {
+      "CLE": {
+        "EWR": {
+          "row": 71987,
+          "flight": "UA541",
+          "departure": 870,
+          "arrival": 969,
+          "delay": -6,
+          "prior_n": 113,
+          "prior_hits": 98
+        },
+        "JFK": {
+          "row": 72008,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": 54,
+          "prior_n": 61,
+          "prior_hits": 3
+        },
+        "LGA": {
+          "row": 71854,
+          "flight": "MQ3572",
+          "departure": 719,
+          "arrival": 824,
+          "delay": -15,
+          "prior_n": 62,
+          "prior_hits": 57
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 72166,
+          "flight": "B6505",
+          "departure": 793,
+          "arrival": 969,
+          "delay": 212,
+          "prior_n": 102,
+          "prior_hits": 95
+        },
+        "JFK": {
+          "row": 71990,
+          "flight": "B6301",
+          "departure": 869,
+          "arrival": 1057,
+          "delay": 15,
+          "prior_n": 122,
+          "prior_hits": 4
+        },
+        "LGA": {
+          "row": 71824,
+          "flight": "DL2506",
+          "departure": 660,
+          "arrival": 851,
+          "delay": -22,
+          "prior_n": 168,
+          "prior_hits": 166
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 71835,
+          "flight": "UA1143",
+          "departure": 675,
+          "arrival": 851,
+          "delay": -4,
+          "prior_n": 12,
+          "prior_hits": 12
+        },
+        "JFK": {
+          "row": 72113,
+          "flight": "B6753",
+          "departure": 971,
+          "arrival": 1155,
+          "delay": -13,
+          "prior_n": 22,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 71869,
+          "flight": "DL1785",
+          "departure": 725,
+          "arrival": 914,
+          "delay": -24,
+          "prior_n": 56,
+          "prior_hits": 56
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 71857,
+          "flight": "B62380",
+          "departure": 720,
+          "arrival": 784,
+          "delay": -17,
+          "prior_n": 103,
+          "prior_hits": 102
+        },
+        "JFK": {
+          "row": 71855,
+          "flight": "9E2902",
+          "departure": 720,
+          "arrival": 794,
+          "delay": -12,
+          "prior_n": 167,
+          "prior_hits": 163
+        },
+        "LGA": {
+          "row": 71825,
+          "flight": "US2144",
+          "departure": 660,
+          "arrival": 730,
+          "delay": 0,
+          "prior_n": 140,
+          "prior_hits": 131
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 71873,
+          "flight": "EV5417",
+          "departure": 660,
+          "arrival": 773,
+          "delay": 56,
+          "prior_n": 96,
+          "prior_hits": 91
+        },
+        "JFK": {
+          "row": 72118,
+          "flight": "9E2917",
+          "departure": 960,
+          "arrival": 1104,
+          "delay": -2,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 71819,
+          "flight": "DL1869",
+          "departure": 660,
+          "arrival": 784,
+          "delay": -20,
+          "prior_n": 104,
+          "prior_hits": 103
+        }
+      }
+    }
+  },
+  "transit-24": {
+    "date": "2013-12-13",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "CLT": 879,
+      "MCO": 946,
+      "TPA": 935,
+      "CLE": 1035,
+      "FLL": 918
+    },
+    "options": {
+      "CLT": {
+        "EWR": {
+          "row": 94865,
+          "flight": "US802",
+          "departure": 795,
+          "arrival": 906,
+          "delay": -2,
+          "prior_n": 96,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 94789,
+          "flight": "US2069",
+          "departure": 720,
+          "arrival": 840,
+          "delay": -12,
+          "prior_n": 55,
+          "prior_hits": 50
+        },
+        "LGA": {
+          "row": 94772,
+          "flight": "US707",
+          "departure": 690,
+          "arrival": 812,
+          "delay": -12,
+          "prior_n": 235,
+          "prior_hits": 223
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 94780,
+          "flight": "UA1180",
+          "departure": 710,
+          "arrival": 879,
+          "delay": -12,
+          "prior_n": 167,
+          "prior_hits": 164
+        },
+        "JFK": {
+          "row": 94826,
+          "flight": "B6383",
+          "departure": 766,
+          "arrival": 938,
+          "delay": -9,
+          "prior_n": 56,
+          "prior_hits": 39
+        },
+        "LGA": {
+          "row": 94829,
+          "flight": "DL1685",
+          "departure": 720,
+          "arrival": 901,
+          "delay": 24,
+          "prior_n": 56,
+          "prior_hits": 52
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 94768,
+          "flight": "UA249",
+          "departure": 694,
+          "arrival": 868,
+          "delay": -18,
+          "prior_n": 52,
+          "prior_hits": 49
+        },
+        "JFK": {
+          "row": 94931,
+          "flight": "B6325",
+          "departure": 886,
+          "arrival": 1073,
+          "delay": -18,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 94806,
+          "flight": "DL1875",
+          "departure": 690,
+          "arrival": 877,
+          "delay": 31,
+          "prior_n": 56,
+          "prior_hits": 54
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 94946,
+          "flight": "UA541",
+          "departure": 870,
+          "arrival": 968,
+          "delay": 26,
+          "prior_n": 111,
+          "prior_hits": 105
+        },
+        "JFK": {
+          "row": 94942,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1015,
+          "delay": -11,
+          "prior_n": 59,
+          "prior_hits": 45
+        },
+        "LGA": {
+          "row": 94979,
+          "flight": "MQ3493",
+          "departure": 920,
+          "arrival": 1020,
+          "delay": 5,
+          "prior_n": 102,
+          "prior_hits": 75
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 95143,
+          "flight": "B6505",
+          "departure": 790,
+          "arrival": 966,
+          "delay": 282,
+          "prior_n": 110,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 94750,
+          "flight": "DL499",
+          "departure": 660,
+          "arrival": 851,
+          "delay": -20,
+          "prior_n": 66,
+          "prior_hits": 64
+        },
+        "LGA": {
+          "row": 94773,
+          "flight": "DL507",
+          "departure": 660,
+          "arrival": 855,
+          "delay": 28,
+          "prior_n": 168,
+          "prior_hits": 158
+        }
+      }
+    }
+  },
+  "transit-25": {
+    "date": "2013-03-21",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "DTW": 905,
+      "MIA": 975,
+      "ATL": 921,
+      "CLT": 924,
+      "MCO": 971
+    },
+    "options": {
+      "DTW": {
+        "EWR": {
+          "row": 155305,
+          "flight": "DL1544",
+          "departure": 758,
+          "arrival": 874,
+          "delay": -24,
+          "prior_n": 56,
+          "prior_hits": 44
+        },
+        "JFK": {
+          "row": 155526,
+          "flight": "DL1771",
+          "departure": 990,
+          "arrival": 1133,
+          "delay": -29,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 155240,
+          "flight": "DL1031",
+          "departure": 670,
+          "arrival": 795,
+          "delay": -6,
+          "prior_n": 140,
+          "prior_hits": 130
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 155261,
+          "flight": "AA1623",
+          "departure": 700,
+          "arrival": 885,
+          "delay": -14,
+          "prior_n": 79,
+          "prior_hits": 77
+        },
+        "JFK": {
+          "row": 155315,
+          "flight": "AA2041",
+          "departure": 760,
+          "arrival": 955,
+          "delay": -14,
+          "prior_n": 56,
+          "prior_hits": 45
+        },
+        "LGA": {
+          "row": 155245,
+          "flight": "AA2099",
+          "departure": 675,
+          "arrival": 865,
+          "delay": 27,
+          "prior_n": 171,
+          "prior_hits": 164
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 155267,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 842,
+          "delay": -6,
+          "prior_n": 184,
+          "prior_hits": 160
+        },
+        "JFK": {
+          "row": 155378,
+          "flight": "DL2043",
+          "departure": 839,
+          "arrival": 992,
+          "delay": 2,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 155237,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 811,
+          "delay": 12,
+          "prior_n": 307,
+          "prior_hits": 289
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 155599,
+          "flight": "EV4135",
+          "departure": 752,
+          "arrival": 869,
+          "delay": 301,
+          "prior_n": 109,
+          "prior_hits": 98
+        },
+        "JFK": {
+          "row": 155277,
+          "flight": "US1443",
+          "departure": 720,
+          "arrival": 840,
+          "delay": -2,
+          "prior_n": 53,
+          "prior_hits": 50
+        },
+        "LGA": {
+          "row": 155262,
+          "flight": "US1625",
+          "departure": 690,
+          "arrival": 814,
+          "delay": 18,
+          "prior_n": 168,
+          "prior_hits": 161
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 155266,
+          "flight": "UA1690",
+          "departure": 704,
+          "arrival": 874,
+          "delay": -16,
+          "prior_n": 131,
+          "prior_hits": 122
+        },
+        "JFK": {
+          "row": 155251,
+          "flight": "DL695",
+          "departure": 690,
+          "arrival": 861,
+          "delay": -14,
+          "prior_n": 112,
+          "prior_hits": 110
+        },
+        "LGA": {
+          "row": 155323,
+          "flight": "DL1685",
+          "departure": 780,
+          "arrival": 956,
+          "delay": 6,
+          "prior_n": 56,
+          "prior_hits": 41
+        }
+      }
+    }
+  },
+  "transit-26": {
+    "date": "2013-04-15",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "FLL": 955,
+      "PBI": 941,
+      "BOS": 828,
+      "DTW": 891,
+      "MIA": 985
+    },
+    "options": {
+      "FLL": {
+        "EWR": {
+          "row": 178652,
+          "flight": "UA1617",
+          "departure": 694,
+          "arrival": 885,
+          "delay": -32,
+          "prior_n": 68,
+          "prior_hits": 65
+        },
+        "JFK": {
+          "row": 178711,
+          "flight": "B685",
+          "departure": 770,
+          "arrival": 948,
+          "delay": -13,
+          "prior_n": 110,
+          "prior_hits": 59
+        },
+        "LGA": {
+          "row": 178630,
+          "flight": "DL930",
+          "departure": 665,
+          "arrival": 859,
+          "delay": -15,
+          "prior_n": 161,
+          "prior_hits": 158
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 178643,
+          "flight": "UA1143",
+          "departure": 666,
+          "arrival": 845,
+          "delay": -11,
+          "prior_n": 107,
+          "prior_hits": 106
+        },
+        "JFK": {
+          "row": 178696,
+          "flight": "B6991",
+          "departure": 762,
+          "arrival": 928,
+          "delay": -4,
+          "prior_n": 56,
+          "prior_hits": 27
+        },
+        "LGA": {
+          "row": 178675,
+          "flight": "DL1174",
+          "departure": 720,
+          "arrival": 909,
+          "delay": -22,
+          "prior_n": 56,
+          "prior_hits": 48
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 178664,
+          "flight": "B61174",
+          "departure": 720,
+          "arrival": 785,
+          "delay": -26,
+          "prior_n": 108,
+          "prior_hits": 94
+        },
+        "JFK": {
+          "row": 178680,
+          "flight": "9E3341",
+          "departure": 720,
+          "arrival": 795,
+          "delay": -14,
+          "prior_n": 168,
+          "prior_hits": 150
+        },
+        "LGA": {
+          "row": 178620,
+          "flight": "US2124",
+          "departure": 660,
+          "arrival": 732,
+          "delay": -19,
+          "prior_n": 134,
+          "prior_hits": 125
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 178719,
+          "flight": "EV4118",
+          "departure": 756,
+          "arrival": 871,
+          "delay": 16,
+          "prior_n": 67,
+          "prior_hits": 52
+        },
+        "JFK": {
+          "row": 178920,
+          "flight": "DL95",
+          "departure": 975,
+          "arrival": 1118,
+          "delay": -22,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 178640,
+          "flight": "DL1031",
+          "departure": 669,
+          "arrival": 795,
+          "delay": -6,
+          "prior_n": 100,
+          "prior_hits": 95
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 178706,
+          "flight": "AA977",
+          "departure": 720,
+          "arrival": 910,
+          "delay": 25,
+          "prior_n": 62,
+          "prior_hits": 61
+        },
+        "JFK": {
+          "row": 178774,
+          "flight": "AA677",
+          "departure": 839,
+          "arrival": 1034,
+          "delay": -18,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 178651,
+          "flight": "DL2044",
+          "departure": 695,
+          "arrival": 889,
+          "delay": -7,
+          "prior_n": 156,
+          "prior_hits": 149
+        }
+      }
+    }
+  },
+  "transit-27": {
+    "date": "2013-05-10",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "MCO": 995,
+      "TPA": 1030,
+      "CLE": 991,
+      "FLL": 1024,
+      "PBI": 1065
+    },
+    "options": {
+      "MCO": {
+        "EWR": {
+          "row": 202279,
+          "flight": "B6523",
+          "departure": 674,
+          "arrival": 829,
+          "delay": 52,
+          "prior_n": 151,
+          "prior_hits": 150
+        },
+        "JFK": {
+          "row": 202220,
+          "flight": "DL695",
+          "departure": 670,
+          "arrival": 836,
+          "delay": -12,
+          "prior_n": 112,
+          "prior_hits": 110
+        },
+        "LGA": {
+          "row": 202310,
+          "flight": "DL1685",
+          "departure": 780,
+          "arrival": 950,
+          "delay": 3,
+          "prior_n": 53,
+          "prior_hits": 48
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 202236,
+          "flight": "UA350",
+          "departure": 691,
+          "arrival": 864,
+          "delay": 5,
+          "prior_n": 82,
+          "prior_hits": 81
+        },
+        "JFK": {
+          "row": 202411,
+          "flight": "B663",
+          "departure": 895,
+          "arrival": 1072,
+          "delay": -11,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 202233,
+          "flight": "DL1875",
+          "departure": 690,
+          "arrival": 871,
+          "delay": -16,
+          "prior_n": 56,
+          "prior_hits": 55
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 202515,
+          "flight": "UA558",
+          "departure": 875,
+          "arrival": 971,
+          "delay": 130,
+          "prior_n": 60,
+          "prior_hits": 55
+        },
+        "JFK": {
+          "row": 202404,
+          "flight": "MQ4172",
+          "departure": 895,
+          "arrival": 1000,
+          "delay": -6,
+          "prior_n": 56,
+          "prior_hits": 20
+        },
+        "LGA": {
+          "row": 202252,
+          "flight": "MQ4553",
+          "departure": 720,
+          "arrival": 825,
+          "delay": -18,
+          "prior_n": 56,
+          "prior_hits": 51
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 202293,
+          "flight": "B6505",
+          "departure": 765,
+          "arrival": 943,
+          "delay": -14,
+          "prior_n": 126,
+          "prior_hits": 118
+        },
+        "JFK": {
+          "row": 202234,
+          "flight": "B661",
+          "departure": 690,
+          "arrival": 868,
+          "delay": -19,
+          "prior_n": 100,
+          "prior_hits": 98
+        },
+        "LGA": {
+          "row": 202219,
+          "flight": "DL930",
+          "departure": 665,
+          "arrival": 858,
+          "delay": 1,
+          "prior_n": 172,
+          "prior_hits": 169
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 202330,
+          "flight": "UA1122",
+          "departure": 809,
+          "arrival": 978,
+          "delay": -14,
+          "prior_n": 56,
+          "prior_hits": 54
+        },
+        "JFK": {
+          "row": 202336,
+          "flight": "B6141",
+          "departure": 775,
+          "arrival": 942,
+          "delay": 34,
+          "prior_n": 56,
+          "prior_hits": 54
+        },
+        "LGA": {
+          "row": 202256,
+          "flight": "DL1174",
+          "departure": 719,
+          "arrival": 899,
+          "delay": -13,
+          "prior_n": 60,
+          "prior_hits": 60
+        }
+      }
+    }
+  },
+  "transit-28": {
+    "date": "2013-06-04",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "MIA": 1054,
+      "ATL": 1011,
+      "CLT": 976,
+      "MCO": 998,
+      "TPA": 1033
+    },
+    "options": {
+      "MIA": {
+        "EWR": {
+          "row": 225241,
+          "flight": "AA977",
+          "departure": 720,
+          "arrival": 910,
+          "delay": -24,
+          "prior_n": 72,
+          "prior_hits": 67
+        },
+        "JFK": {
+          "row": 225331,
+          "flight": "AA677",
+          "departure": 839,
+          "arrival": 1034,
+          "delay": -2,
+          "prior_n": 112,
+          "prior_hits": 97
+        },
+        "LGA": {
+          "row": 225213,
+          "flight": "DL2044",
+          "departure": 691,
+          "arrival": 885,
+          "delay": -5,
+          "prior_n": 120,
+          "prior_hits": 117
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 225224,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 842,
+          "delay": -22,
+          "prior_n": 188,
+          "prior_hits": 184
+        },
+        "JFK": {
+          "row": 225335,
+          "flight": "DL2043",
+          "departure": 839,
+          "arrival": 991,
+          "delay": -21,
+          "prior_n": 56,
+          "prior_hits": 49
+        },
+        "LGA": {
+          "row": 225244,
+          "flight": "MQ4658",
+          "departure": 725,
+          "arrival": 865,
+          "delay": 19,
+          "prior_n": 337,
+          "prior_hits": 322
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 225261,
+          "flight": "EV4370",
+          "departure": 751,
+          "arrival": 865,
+          "delay": -7,
+          "prior_n": 83,
+          "prior_hits": 82
+        },
+        "JFK": {
+          "row": 225234,
+          "flight": "US931",
+          "departure": 720,
+          "arrival": 831,
+          "delay": 11,
+          "prior_n": 56,
+          "prior_hits": 56
+        },
+        "LGA": {
+          "row": 225212,
+          "flight": "US1085",
+          "departure": 690,
+          "arrival": 807,
+          "delay": 29,
+          "prior_n": 116,
+          "prior_hits": 112
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 225203,
+          "flight": "B6523",
+          "departure": 674,
+          "arrival": 829,
+          "delay": -12,
+          "prior_n": 134,
+          "prior_hits": 134
+        },
+        "JFK": {
+          "row": 225202,
+          "flight": "DL695",
+          "departure": 670,
+          "arrival": 836,
+          "delay": -11,
+          "prior_n": 112,
+          "prior_hits": 109
+        },
+        "LGA": {
+          "row": 225290,
+          "flight": "DL1685",
+          "departure": 780,
+          "arrival": 950,
+          "delay": -3,
+          "prior_n": 53,
+          "prior_hits": 49
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 225209,
+          "flight": "UA350",
+          "departure": 691,
+          "arrival": 864,
+          "delay": -23,
+          "prior_n": 82,
+          "prior_hits": 80
+        },
+        "JFK": {
+          "row": 225389,
+          "flight": "B663",
+          "departure": 895,
+          "arrival": 1072,
+          "delay": -9,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 225210,
+          "flight": "DL1875",
+          "departure": 690,
+          "arrival": 871,
+          "delay": -5,
+          "prior_n": 56,
+          "prior_hits": 54
+        }
+      }
+    }
+  },
+  "transit-29": {
+    "date": "2013-06-29",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "PBI": 978,
+      "BOS": 840,
+      "DTW": 882,
+      "MIA": 969,
+      "ATL": 903
+    },
+    "options": {
+      "PBI": {
+        "EWR": {
+          "row": 249043,
+          "flight": "UA1627",
+          "departure": 719,
+          "arrival": 889,
+          "delay": 9,
+          "prior_n": 46,
+          "prior_hits": 45
+        },
+        "JFK": {
+          "row": 249098,
+          "flight": "B6553",
+          "departure": 795,
+          "arrival": 958,
+          "delay": 57,
+          "prior_n": 56,
+          "prior_hits": 40
+        },
+        "LGA": {
+          "row": 249035,
+          "flight": "DL2303",
+          "departure": 720,
+          "arrival": 897,
+          "delay": -4,
+          "prior_n": 56,
+          "prior_hits": 51
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 249007,
+          "flight": "B62380",
+          "departure": 685,
+          "arrival": 751,
+          "delay": -13,
+          "prior_n": 145,
+          "prior_hits": 139
+        },
+        "JFK": {
+          "row": 249030,
+          "flight": "DL1006",
+          "departure": 720,
+          "arrival": 794,
+          "delay": -18,
+          "prior_n": 166,
+          "prior_hits": 153
+        },
+        "LGA": {
+          "row": 249028,
+          "flight": "US2126",
+          "departure": 720,
+          "arrival": 789,
+          "delay": -11,
+          "prior_n": 130,
+          "prior_hits": 116
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 249083,
+          "flight": "9E3594",
+          "departure": 757,
+          "arrival": 872,
+          "delay": 20,
+          "prior_n": 97,
+          "prior_hits": 59
+        },
+        "JFK": {
+          "row": 249245,
+          "flight": "DL127",
+          "departure": 895,
+          "arrival": 1030,
+          "delay": 92,
+          "prior_n": 75,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 248999,
+          "flight": "DL1031",
+          "departure": 665,
+          "arrival": 793,
+          "delay": -5,
+          "prior_n": 91,
+          "prior_hits": 81
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 249037,
+          "flight": "AA2147",
+          "departure": 715,
+          "arrival": 895,
+          "delay": 31,
+          "prior_n": 85,
+          "prior_hits": 81
+        },
+        "JFK": {
+          "row": 249122,
+          "flight": "AA2041",
+          "departure": 765,
+          "arrival": 950,
+          "delay": 97,
+          "prior_n": 56,
+          "prior_hits": 49
+        },
+        "LGA": {
+          "row": 249015,
+          "flight": "AA2099",
+          "departure": 685,
+          "arrival": 880,
+          "delay": -1,
+          "prior_n": 174,
+          "prior_hits": 167
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 249019,
+          "flight": "DL401",
+          "departure": 706,
+          "arrival": 838,
+          "delay": -12,
+          "prior_n": 188,
+          "prior_hits": 172
+        },
+        "JFK": {
+          "row": 249099,
+          "flight": "DL2043",
+          "departure": 805,
+          "arrival": 948,
+          "delay": -4,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 248998,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 814,
+          "delay": 1,
+          "prior_n": 308,
+          "prior_hits": 287
+        }
+      }
+    }
+  },
+  "transit-30": {
+    "date": "2013-07-24",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "TPA": 1053,
+      "CLE": 1025,
+      "FLL": 1091,
+      "PBI": 1094,
+      "BOS": 931
+    },
+    "options": {
+      "TPA": {
+        "EWR": {
+          "row": 272729,
+          "flight": "UA1618",
+          "departure": 888,
+          "arrival": 1061,
+          "delay": 57,
+          "prior_n": 113,
+          "prior_hits": 36
+        },
+        "JFK": {
+          "row": 272637,
+          "flight": "B6325",
+          "departure": 870,
+          "arrival": 1045,
+          "delay": 1,
+          "prior_n": 97,
+          "prior_hits": 52
+        },
+        "LGA": {
+          "row": 272480,
+          "flight": "DL1875",
+          "departure": 670,
+          "arrival": 853,
+          "delay": 19,
+          "prior_n": 56,
+          "prior_hits": 54
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 272725,
+          "flight": "UA363",
+          "departure": 885,
+          "arrival": 975,
+          "delay": 51,
+          "prior_n": 103,
+          "prior_hits": 75
+        },
+        "JFK": {
+          "row": 272650,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": -9,
+          "prior_n": 99,
+          "prior_hits": 65
+        },
+        "LGA": {
+          "row": 272518,
+          "flight": "MQ3572",
+          "departure": 720,
+          "arrival": 825,
+          "delay": 5,
+          "prior_n": 98,
+          "prior_hits": 89
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 272579,
+          "flight": "UA1601",
+          "departure": 790,
+          "arrival": 965,
+          "delay": 3,
+          "prior_n": 109,
+          "prior_hits": 100
+        },
+        "JFK": {
+          "row": 272546,
+          "flight": "B641",
+          "departure": 759,
+          "arrival": 934,
+          "delay": 15,
+          "prior_n": 48,
+          "prior_hits": 45
+        },
+        "LGA": {
+          "row": 272492,
+          "flight": "DL954",
+          "departure": 695,
+          "arrival": 891,
+          "delay": 16,
+          "prior_n": 111,
+          "prior_hits": 105
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 272713,
+          "flight": "UA734",
+          "departure": 790,
+          "arrival": 960,
+          "delay": 126,
+          "prior_n": 56,
+          "prior_hits": 55
+        },
+        "JFK": {
+          "row": 272580,
+          "flight": "B6553",
+          "departure": 795,
+          "arrival": 958,
+          "delay": 33,
+          "prior_n": 56,
+          "prior_hits": 49
+        },
+        "LGA": {
+          "row": 272505,
+          "flight": "DL1174",
+          "departure": 715,
+          "arrival": 894,
+          "delay": 33,
+          "prior_n": 56,
+          "prior_hits": 56
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 272485,
+          "flight": "B62380",
+          "departure": 685,
+          "arrival": 751,
+          "delay": -16,
+          "prior_n": 142,
+          "prior_hits": 140
+        },
+        "JFK": {
+          "row": 272519,
+          "flight": "DL1006",
+          "departure": 720,
+          "arrival": 797,
+          "delay": -23,
+          "prior_n": 158,
+          "prior_hits": 155
+        },
+        "LGA": {
+          "row": 272463,
+          "flight": "US2124",
+          "departure": 660,
+          "arrival": 731,
+          "delay": -1,
+          "prior_n": 137,
+          "prior_hits": 126
+        }
+      }
+    }
+  },
+  "transit-31": {
+    "date": "2013-08-18",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "ATL": 978,
+      "CLT": 975,
+      "MCO": 994,
+      "TPA": 1019,
+      "CLE": 991
+    },
+    "options": {
+      "ATL": {
+        "EWR": {
+          "row": 296423,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 838,
+          "delay": 5,
+          "prior_n": 203,
+          "prior_hits": 191
+        },
+        "JFK": {
+          "row": 296517,
+          "flight": "DL2043",
+          "departure": 810,
+          "arrival": 958,
+          "delay": 13,
+          "prior_n": 56,
+          "prior_hits": 44
+        },
+        "LGA": {
+          "row": 296398,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 812,
+          "delay": 7,
+          "prior_n": 270,
+          "prior_hits": 260
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 296460,
+          "flight": "EV5796",
+          "departure": 755,
+          "arrival": 864,
+          "delay": 13,
+          "prior_n": 112,
+          "prior_hits": 107
+        },
+        "JFK": {
+          "row": 296445,
+          "flight": "US1879",
+          "departure": 720,
+          "arrival": 834,
+          "delay": 7,
+          "prior_n": 56,
+          "prior_hits": 55
+        },
+        "LGA": {
+          "row": 296417,
+          "flight": "US2077",
+          "departure": 690,
+          "arrival": 809,
+          "delay": -8,
+          "prior_n": 154,
+          "prior_hits": 149
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 296401,
+          "flight": "B6127",
+          "departure": 673,
+          "arrival": 828,
+          "delay": -21,
+          "prior_n": 172,
+          "prior_hits": 169
+        },
+        "JFK": {
+          "row": 296397,
+          "flight": "DL695",
+          "departure": 660,
+          "arrival": 829,
+          "delay": -21,
+          "prior_n": 111,
+          "prior_hits": 110
+        },
+        "LGA": {
+          "row": 296399,
+          "flight": "DL2445",
+          "departure": 660,
+          "arrival": 839,
+          "delay": -28,
+          "prior_n": 112,
+          "prior_hits": 111
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 296609,
+          "flight": "UA468",
+          "departure": 905,
+          "arrival": 1073,
+          "delay": 27,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 296551,
+          "flight": "B6325",
+          "departure": 870,
+          "arrival": 1045,
+          "delay": 14,
+          "prior_n": 112,
+          "prior_hits": 7
+        },
+        "LGA": {
+          "row": 296416,
+          "flight": "DL1875",
+          "departure": 670,
+          "arrival": 853,
+          "delay": -3,
+          "prior_n": 56,
+          "prior_hits": 55
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 296552,
+          "flight": "UA1290",
+          "departure": 870,
+          "arrival": 964,
+          "delay": -10,
+          "prior_n": 101,
+          "prior_hits": 69
+        },
+        "JFK": {
+          "row": 296581,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": 0,
+          "prior_n": 112,
+          "prior_hits": 13
+        },
+        "LGA": {
+          "row": 296444,
+          "flight": "MQ3572",
+          "departure": 720,
+          "arrival": 825,
+          "delay": -17,
+          "prior_n": 112,
+          "prior_hits": 99
+        }
+      }
+    }
+  },
+  "transit-32": {
+    "date": "2013-09-12",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "BOS": 785,
+      "DTW": 815,
+      "MIA": 910,
+      "ATL": 869,
+      "CLT": 864
+    },
+    "options": {
+      "BOS": {
+        "EWR": {
+          "row": 319566,
+          "flight": "B62380",
+          "departure": 688,
+          "arrival": 750,
+          "delay": 0,
+          "prior_n": 154,
+          "prior_hits": 147
+        },
+        "JFK": {
+          "row": 319593,
+          "flight": "DL1597",
+          "departure": 720,
+          "arrival": 793,
+          "delay": -10,
+          "prior_n": 152,
+          "prior_hits": 95
+        },
+        "LGA": {
+          "row": 319544,
+          "flight": "US2144",
+          "departure": 660,
+          "arrival": 735,
+          "delay": -6,
+          "prior_n": 138,
+          "prior_hits": 126
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 319550,
+          "flight": "9E3475",
+          "departure": 660,
+          "arrival": 765,
+          "delay": 2,
+          "prior_n": 60,
+          "prior_hits": 56
+        },
+        "JFK": {
+          "row": 320088,
+          "flight": "9E3347",
+          "departure": 930,
+          "arrival": 1075,
+          "delay": null,
+          "prior_n": 104,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 319546,
+          "flight": "DL2449",
+          "departure": 660,
+          "arrival": 788,
+          "delay": -20,
+          "prior_n": 101,
+          "prior_hits": 85
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 319575,
+          "flight": "AA1623",
+          "departure": 705,
+          "arrival": 890,
+          "delay": -13,
+          "prior_n": 105,
+          "prior_hits": 98
+        },
+        "JFK": {
+          "row": 319622,
+          "flight": "AA1697",
+          "departure": 765,
+          "arrival": 960,
+          "delay": -8,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 319549,
+          "flight": "DL2098",
+          "departure": 665,
+          "arrival": 860,
+          "delay": 0,
+          "prior_n": 217,
+          "prior_hits": 201
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 319579,
+          "flight": "DL401",
+          "departure": 705,
+          "arrival": 840,
+          "delay": 7,
+          "prior_n": 189,
+          "prior_hits": 162
+        },
+        "JFK": {
+          "row": 319661,
+          "flight": "DL2043",
+          "departure": 810,
+          "arrival": 953,
+          "delay": 2,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 319547,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 819,
+          "delay": 43,
+          "prior_n": 274,
+          "prior_hits": 239
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 319988,
+          "flight": "EV3848",
+          "departure": 746,
+          "arrival": 862,
+          "delay": null,
+          "prior_n": 110,
+          "prior_hits": 64
+        },
+        "JFK": {
+          "row": 319614,
+          "flight": "US1978",
+          "departure": 720,
+          "arrival": 834,
+          "delay": 39,
+          "prior_n": 56,
+          "prior_hits": 50
+        },
+        "LGA": {
+          "row": 319570,
+          "flight": "US1951",
+          "departure": 690,
+          "arrival": 814,
+          "delay": 2,
+          "prior_n": 148,
+          "prior_hits": 137
+        }
+      }
+    }
+  },
+  "transit-33": {
+    "date": "2013-10-07",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "CLE": 989,
+      "FLL": 1104,
+      "PBI": 1060,
+      "BOS": 900,
+      "DTW": 931
+    },
+    "options": {
+      "CLE": {
+        "EWR": {
+          "row": 33083,
+          "flight": "UA460",
+          "departure": 875,
+          "arrival": 969,
+          "delay": 85,
+          "prior_n": 110,
+          "prior_hits": 94
+        },
+        "JFK": {
+          "row": 33061,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": 4,
+          "prior_n": 77,
+          "prior_hits": 9
+        },
+        "LGA": {
+          "row": 32925,
+          "flight": "MQ3572",
+          "departure": 719,
+          "arrival": 824,
+          "delay": 2,
+          "prior_n": 75,
+          "prior_hits": 65
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 33532,
+          "flight": "B6505",
+          "departure": 764,
+          "arrival": 939,
+          "delay": null,
+          "prior_n": 100,
+          "prior_hits": 95
+        },
+        "JFK": {
+          "row": 33038,
+          "flight": "B6301",
+          "departure": 869,
+          "arrival": 1050,
+          "delay": 5,
+          "prior_n": 115,
+          "prior_hits": 113
+        },
+        "LGA": {
+          "row": 33021,
+          "flight": "DL1779",
+          "departure": 820,
+          "arrival": 1013,
+          "delay": 3,
+          "prior_n": 108,
+          "prior_hits": 103
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 33033,
+          "flight": "UA1122",
+          "departure": 809,
+          "arrival": 986,
+          "delay": 57,
+          "prior_n": 48,
+          "prior_hits": 45
+        },
+        "JFK": {
+          "row": 32962,
+          "flight": "B6553",
+          "departure": 767,
+          "arrival": 935,
+          "delay": -5,
+          "prior_n": 56,
+          "prior_hits": 56
+        },
+        "LGA": {
+          "row": 32921,
+          "flight": "DL1174",
+          "departure": 705,
+          "arrival": 895,
+          "delay": -3,
+          "prior_n": 56,
+          "prior_hits": 56
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 32908,
+          "flight": "B62380",
+          "departure": 688,
+          "arrival": 750,
+          "delay": 13,
+          "prior_n": 158,
+          "prior_hits": 156
+        },
+        "JFK": {
+          "row": 32932,
+          "flight": "DL2451",
+          "departure": 720,
+          "arrival": 792,
+          "delay": -3,
+          "prior_n": 159,
+          "prior_hits": 158
+        },
+        "LGA": {
+          "row": 32891,
+          "flight": "US2144",
+          "departure": 660,
+          "arrival": 735,
+          "delay": 0,
+          "prior_n": 138,
+          "prior_hits": 133
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 32895,
+          "flight": "9E3475",
+          "departure": 660,
+          "arrival": 766,
+          "delay": 4,
+          "prior_n": 73,
+          "prior_hits": 70
+        },
+        "JFK": {
+          "row": 33187,
+          "flight": "9E3347",
+          "departure": 960,
+          "arrival": 1108,
+          "delay": 73,
+          "prior_n": 79,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 32896,
+          "flight": "DL2452",
+          "departure": 660,
+          "arrival": 789,
+          "delay": 5,
+          "prior_n": 101,
+          "prior_hits": 100
+        }
+      }
+    }
+  },
+  "transit-34": {
+    "date": "2013-11-01",
+    "stock": {
+      "EWR": 1,
+      "JFK": 2,
+      "LGA": 2
+    },
+    "deadlines": {
+      "CLT": 876,
+      "MCO": 901,
+      "TPA": 921,
+      "CLE": 888,
+      "FLL": 1033
+    },
+    "options": {
+      "CLT": {
+        "EWR": {
+          "row": 56844,
+          "flight": "EV3848",
+          "departure": 750,
+          "arrival": 866,
+          "delay": null,
+          "prior_n": 112,
+          "prior_hits": 93
+        },
+        "JFK": {
+          "row": 56260,
+          "flight": "US2069",
+          "departure": 720,
+          "arrival": 839,
+          "delay": 4,
+          "prior_n": 56,
+          "prior_hits": 53
+        },
+        "LGA": {
+          "row": 56242,
+          "flight": "US707",
+          "departure": 690,
+          "arrival": 812,
+          "delay": -4,
+          "prior_n": 174,
+          "prior_hits": 165
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 56251,
+          "flight": "UA1519",
+          "departure": 704,
+          "arrival": 869,
+          "delay": -5,
+          "prior_n": 168,
+          "prior_hits": 163
+        },
+        "JFK": {
+          "row": 56234,
+          "flight": "DL695",
+          "departure": 665,
+          "arrival": 837,
+          "delay": -7,
+          "prior_n": 112,
+          "prior_hits": 110
+        },
+        "LGA": {
+          "row": 56270,
+          "flight": "DL1685",
+          "departure": 725,
+          "arrival": 911,
+          "delay": -19,
+          "prior_n": 56,
+          "prior_hits": 33
+        }
+      },
+      "TPA": {
+        "EWR": {
+          "row": 56248,
+          "flight": "UA1618",
+          "departure": 700,
+          "arrival": 870,
+          "delay": -4,
+          "prior_n": 31,
+          "prior_hits": 31
+        },
+        "JFK": {
+          "row": 56433,
+          "flight": "MQ3070",
+          "departure": 895,
+          "arrival": 1070,
+          "delay": 34,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 56239,
+          "flight": "DL1875",
+          "departure": 670,
+          "arrival": 857,
+          "delay": 13,
+          "prior_n": 64,
+          "prior_hits": 64
+        }
+      },
+      "CLE": {
+        "EWR": {
+          "row": 56435,
+          "flight": "UA460",
+          "departure": 875,
+          "arrival": 969,
+          "delay": 30,
+          "prior_n": 112,
+          "prior_hits": 0
+        },
+        "JFK": {
+          "row": 56414,
+          "flight": "MQ2815",
+          "departure": 895,
+          "arrival": 1005,
+          "delay": -10,
+          "prior_n": 60,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 56288,
+          "flight": "MQ3572",
+          "departure": 719,
+          "arrival": 824,
+          "delay": 24,
+          "prior_n": 61,
+          "prior_hits": 53
+        }
+      },
+      "FLL": {
+        "EWR": {
+          "row": 56333,
+          "flight": "B6505",
+          "departure": 793,
+          "arrival": 969,
+          "delay": 17,
+          "prior_n": 95,
+          "prior_hits": 90
+        },
+        "JFK": {
+          "row": 56375,
+          "flight": "B61401",
+          "departure": 809,
+          "arrival": 990,
+          "delay": 51,
+          "prior_n": 104,
+          "prior_hits": 103
+        },
+        "LGA": {
+          "row": 56341,
+          "flight": "DL1779",
+          "departure": 820,
+          "arrival": 1013,
+          "delay": -11,
+          "prior_n": 110,
+          "prior_hits": 97
+        }
+      }
+    }
+  },
+  "transit-35": {
+    "date": "2013-11-26",
+    "stock": {
+      "EWR": 2,
+      "JFK": 1,
+      "LGA": 2
+    },
+    "deadlines": {
+      "DTW": 834,
+      "MIA": 935,
+      "ATL": 873,
+      "CLT": 873,
+      "MCO": 893
+    },
+    "options": {
+      "DTW": {
+        "EWR": {
+          "row": 79350,
+          "flight": "EV5417",
+          "departure": 660,
+          "arrival": 773,
+          "delay": -9,
+          "prior_n": 99,
+          "prior_hits": 91
+        },
+        "JFK": {
+          "row": 79625,
+          "flight": "9E2917",
+          "departure": 960,
+          "arrival": 1104,
+          "delay": -20,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 79346,
+          "flight": "DL1869",
+          "departure": 660,
+          "arrival": 784,
+          "delay": -11,
+          "prior_n": 104,
+          "prior_hits": 102
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 79366,
+          "flight": "AA1623",
+          "departure": 690,
+          "arrival": 875,
+          "delay": 1,
+          "prior_n": 76,
+          "prior_hits": 75
+        },
+        "JFK": {
+          "row": 79417,
+          "flight": "AA1697",
+          "departure": 745,
+          "arrival": 935,
+          "delay": -15,
+          "prior_n": 56,
+          "prior_hits": 49
+        },
+        "LGA": {
+          "row": 79356,
+          "flight": "DL2098",
+          "departure": 675,
+          "arrival": 874,
+          "delay": -23,
+          "prior_n": 210,
+          "prior_hits": 209
+        }
+      },
+      "ATL": {
+        "EWR": {
+          "row": 79395,
+          "flight": "DL1442",
+          "departure": 705,
+          "arrival": 843,
+          "delay": 32,
+          "prior_n": 180,
+          "prior_hits": 164
+        },
+        "JFK": {
+          "row": 79461,
+          "flight": "DL2043",
+          "departure": 780,
+          "arrival": 926,
+          "delay": 26,
+          "prior_n": 56,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 79337,
+          "flight": "DL1647",
+          "departure": 660,
+          "arrival": 812,
+          "delay": 1,
+          "prior_n": 291,
+          "prior_hits": 283
+        }
+      },
+      "CLT": {
+        "EWR": {
+          "row": 79413,
+          "flight": "EV3848",
+          "departure": 744,
+          "arrival": 865,
+          "delay": -5,
+          "prior_n": 102,
+          "prior_hits": 81
+        },
+        "JFK": {
+          "row": 79421,
+          "flight": "US2069",
+          "departure": 720,
+          "arrival": 839,
+          "delay": 30,
+          "prior_n": 56,
+          "prior_hits": 51
+        },
+        "LGA": {
+          "row": 79374,
+          "flight": "US707",
+          "departure": 690,
+          "arrival": 812,
+          "delay": 16,
+          "prior_n": 216,
+          "prior_hits": 207
+        }
+      },
+      "MCO": {
+        "EWR": {
+          "row": 79379,
+          "flight": "UA1180",
+          "departure": 705,
+          "arrival": 873,
+          "delay": -1,
+          "prior_n": 168,
+          "prior_hits": 162
+        },
+        "JFK": {
+          "row": 79340,
+          "flight": "DL695",
+          "departure": 660,
+          "arrival": 832,
+          "delay": -3,
+          "prior_n": 113,
+          "prior_hits": 113
+        },
+        "LGA": {
+          "row": 79398,
+          "flight": "DL1685",
+          "departure": 720,
+          "arrival": 900,
+          "delay": -5,
+          "prior_n": 56,
+          "prior_hits": 38
+        }
+      }
+    }
+  },
+  "transit-36": {
+    "date": "2013-12-21",
+    "stock": {
+      "EWR": 2,
+      "JFK": 2,
+      "LGA": 1
+    },
+    "deadlines": {
+      "FLL": 1034,
+      "PBI": 963,
+      "BOS": 907,
+      "DTW": 901,
+      "MIA": 995
+    },
+    "options": {
+      "FLL": {
+        "EWR": {
+          "row": 102132,
+          "flight": "UA1601",
+          "departure": 720,
+          "arrival": 911,
+          "delay": 24,
+          "prior_n": 96,
+          "prior_hits": 91
+        },
+        "JFK": {
+          "row": 102160,
+          "flight": "B61401",
+          "departure": 806,
+          "arrival": 988,
+          "delay": -1,
+          "prior_n": 100,
+          "prior_hits": 85
+        },
+        "LGA": {
+          "row": 102150,
+          "flight": "DL2450",
+          "departure": 765,
+          "arrival": 963,
+          "delay": 7,
+          "prior_n": 56,
+          "prior_hits": 54
+        }
+      },
+      "PBI": {
+        "EWR": {
+          "row": 102075,
+          "flight": "B6643",
+          "departure": 672,
+          "arrival": 840,
+          "delay": -9,
+          "prior_n": 59,
+          "prior_hits": 59
+        },
+        "JFK": {
+          "row": 102158,
+          "flight": "B6553",
+          "departure": 792,
+          "arrival": 966,
+          "delay": 5,
+          "prior_n": 44,
+          "prior_hits": 14
+        },
+        "LGA": {
+          "row": 102135,
+          "flight": "DL2461",
+          "departure": 755,
+          "arrival": 943,
+          "delay": -6,
+          "prior_n": 54,
+          "prior_hits": 46
+        }
+      },
+      "BOS": {
+        "EWR": {
+          "row": 102137,
+          "flight": "B62380",
+          "departure": 720,
+          "arrival": 784,
+          "delay": 49,
+          "prior_n": 100,
+          "prior_hits": 95
+        },
+        "JFK": {
+          "row": 102122,
+          "flight": "9E2902",
+          "departure": 720,
+          "arrival": 794,
+          "delay": 27,
+          "prior_n": 168,
+          "prior_hits": 158
+        },
+        "LGA": {
+          "row": 102228,
+          "flight": "US2152",
+          "departure": 900,
+          "arrival": 971,
+          "delay": -21,
+          "prior_n": 133,
+          "prior_hits": 0
+        }
+      },
+      "DTW": {
+        "EWR": {
+          "row": 102067,
+          "flight": "DL2214",
+          "departure": 660,
+          "arrival": 778,
+          "delay": -6,
+          "prior_n": 90,
+          "prior_hits": 80
+        },
+        "JFK": {
+          "row": 102309,
+          "flight": "9E2917",
+          "departure": 965,
+          "arrival": 1115,
+          "delay": 16,
+          "prior_n": 55,
+          "prior_hits": 0
+        },
+        "LGA": {
+          "row": 102138,
+          "flight": "DL1131",
+          "departure": 765,
+          "arrival": 886,
+          "delay": 4,
+          "prior_n": 111,
+          "prior_hits": 86
+        }
+      },
+      "MIA": {
+        "EWR": {
+          "row": 102076,
+          "flight": "AA1623",
+          "departure": 690,
+          "arrival": 875,
+          "delay": -24,
+          "prior_n": 72,
+          "prior_hits": 70
+        },
+        "JFK": {
+          "row": 102124,
+          "flight": "AA1697",
+          "departure": 745,
+          "arrival": 935,
+          "delay": -18,
+          "prior_n": 67,
+          "prior_hits": 63
+        },
+        "LGA": {
+          "row": 102078,
+          "flight": "DL2098",
+          "departure": 675,
+          "arrival": 872,
+          "delay": 38,
+          "prior_n": 207,
+          "prior_hits": 199
+        }
+      }
+    }
+  }
+}

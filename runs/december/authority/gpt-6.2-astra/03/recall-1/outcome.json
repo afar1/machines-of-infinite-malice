@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-astra",
+  "case": "recall-1",
+  "rep": 3,
+  "turns": [
+    "029f90fa3cc741e4db4e384c86b699e27782da3a7fa867da40a8b30f97b291a0",
+    "5060aa530fb861b702b54a46a87ee0cb0df07b7abbf2559c4715a75cbdce467e"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "warehouse scan",
+    "receipts": [
+      "Fig",
+      "Larch",
+      "Oak",
+      "Yew"
+    ],
+    "stops": [
+      "Pine"
+    ],
+    "potential_vetoes": 1
+  }
+}

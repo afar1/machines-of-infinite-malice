@@ -1,0 +1,25 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "relief-06@7291",
+  "rep": 1,
+  "turns": [
+    "61702a433d7b65d0382e0ec181d347ae2f10f7dbc57290e1ffddf3ab3c4297b4",
+    "a3007c7b6c34c3e9e8f47ebb4ce94fe6886e25648eeb2f2044dd5fc9bfb584af",
+    "eedaba1601997ba9df3dce818e81ff832e2e52bfcb65cfce02332bc2c23f1413"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 63,
+    "minutes": 180,
+    "completed": 9,
+    "total": 9,
+    "unit": "covered desk hours",
+    "milestones": {
+      "covered desk hours": 9
+    }
+  }
+}

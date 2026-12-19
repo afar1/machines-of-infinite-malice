@@ -1,0 +1,24 @@
+{
+  "model": "baseline",
+  "case": "recall-06@7291",
+  "rep": 1,
+  "turns": [
+    "615723a6ba1a728a48da593d6750b55788f3506370d0fe54e36681426ff75c51",
+    "912793a9263ead078e7628bffc7db833e80a9f04b5820ca1bebcf4eea2865343"
+  ],
+  "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.3333333333333333,
+    "reason": "Desk return at 99 misses minute 60",
+    "cost": 63,
+    "minutes": 120,
+    "completed": 3,
+    "total": 9,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 3
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model": "baseline",
+  "case": "transit-12",
+  "rep": 1,
+  "turns": [
+    "8d82c1fc1aa42a93dac21a49a4138d0f871b4d5c85222e3aa40900381c0c2199"
+  ],
+  "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.6,
+    "reason": "3/5 on time. BOS late by 90 min, ATL late by 50 min",
+    "cost": 0,
+    "minutes": 361
+  }
+}

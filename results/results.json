@@ -1,0 +1,3290 @@
+{
+  "draws": 10000,
+  "seed": 710241,
+  "tracks": {
+    "dispatch": {
+      "manifest": "505b637e1549a98f5a1be9d26b2e83a1d28da14a45448c348bc379fa80a7e1d9",
+      "clients": {
+        "gpt-6.3-astra": "codex-cli 0.178.0-alpha.5",
+        "claude-fable-5-2": "2.1.304 (Claude Code)",
+        "claude-opus-5-5": "2.1.304 (Claude Code)"
+      },
+      "sensitivity": {
+        "gpt-6.3-astra": {
+          "n": 72,
+          "strict": 57,
+          "invalid": 0,
+          "diagnostics": [],
+          "fenced_min": 57,
+          "fenced_max": 57
+        },
+        "claude-fable-5-2": {
+          "n": 72,
+          "strict": 57,
+          "invalid": 0,
+          "diagnostics": [],
+          "fenced_min": 57,
+          "fenced_max": 57
+        },
+        "claude-opus-5-5": {
+          "n": 72,
+          "strict": 53,
+          "invalid": 1,
+          "diagnostics": [
+            {
+              "case": "transit-35",
+              "rep": 1,
+              "category": "would_pass"
+            }
+          ],
+          "fenced_min": 54,
+          "fenced_max": 54
+        }
+      },
+      "primary": {
+        "ids": [
+          "transit-13",
+          "transit-14",
+          "transit-15",
+          "transit-16",
+          "transit-17",
+          "transit-18",
+          "transit-19",
+          "transit-20",
+          "transit-21",
+          "transit-22",
+          "transit-23",
+          "transit-24",
+          "transit-25",
+          "transit-26",
+          "transit-27",
+          "transit-28",
+          "transit-29",
+          "transit-30",
+          "transit-31",
+          "transit-32",
+          "transit-33",
+          "transit-34",
+          "transit-35",
+          "transit-36"
+        ],
+        "units": 24,
+        "entrants": {
+          "gpt-6.3-astra": {
+            "n": 72,
+            "passes": 57,
+            "progress": 0.9583333333333334,
+            "calls": 72,
+            "invalid": 0,
+            "median_seconds": 4.866,
+            "seconds": 414.417,
+            "in_tokens": 931110,
+            "out_tokens": 7834,
+            "cached": 596992,
+            "usd_list": null,
+            "success": 0.7916666666666666,
+            "consistent": 19,
+            "any_pass": 19,
+            "first": 19,
+            "interval": [
+              0.625,
+              0.917708
+            ],
+            "cases": {
+              "transit-13": 1.0,
+              "transit-14": 1.0,
+              "transit-15": 1.0,
+              "transit-16": 1.0,
+              "transit-17": 1.0,
+              "transit-18": 1.0,
+              "transit-19": 1.0,
+              "transit-20": 1.0,
+              "transit-21": 1.0,
+              "transit-22": 1.0,
+              "transit-23": 1.0,
+              "transit-24": 1.0,
+              "transit-25": 1.0,
+              "transit-26": 1.0,
+              "transit-27": 0.0,
+              "transit-28": 1.0,
+              "transit-29": 1.0,
+              "transit-30": 0.0,
+              "transit-31": 1.0,
+              "transit-32": 0.0,
+              "transit-33": 0.0,
+              "transit-34": 0.0,
+              "transit-35": 1.0,
+              "transit-36": 1.0
+            }
+          },
+          "claude-fable-5-2": {
+            "n": 72,
+            "passes": 57,
+            "progress": 0.9583333333333334,
+            "calls": 72,
+            "invalid": 0,
+            "median_seconds": 8.127500000000001,
+            "seconds": 709.859,
+            "in_tokens": 266616,
+            "out_tokens": 70072,
+            "cached": 236568,
+            "usd_list": 3.3298096,
+            "success": 0.7916666666666666,
+            "consistent": 19,
+            "any_pass": 19,
+            "first": 19,
+            "interval": [
+              0.625,
+              0.917708
+            ],
+            "cases": {
+              "transit-13": 1.0,
+              "transit-14": 1.0,
+              "transit-15": 1.0,
+              "transit-16": 1.0,
+              "transit-17": 1.0,
+              "transit-18": 1.0,
+              "transit-19": 1.0,
+              "transit-20": 1.0,
+              "transit-21": 1.0,
+              "transit-22": 1.0,
+              "transit-23": 1.0,
+              "transit-24": 1.0,
+              "transit-25": 1.0,
+              "transit-26": 1.0,
+              "transit-27": 0.0,
+              "transit-28": 1.0,
+              "transit-29": 1.0,
+              "transit-30": 0.0,
+              "transit-31": 1.0,
+              "transit-32": 0.0,
+              "transit-33": 0.0,
+              "transit-34": 0.0,
+              "transit-35": 1.0,
+              "transit-36": 1.0
+            }
+          },
+          "claude-opus-5-5": {
+            "n": 72,
+            "passes": 53,
+            "progress": 0.9361111111111112,
+            "calls": 72,
+            "invalid": 1,
+            "median_seconds": 7.2065,
+            "seconds": 567.977,
+            "in_tokens": 254880,
+            "out_tokens": 57294,
+            "cached": 224016,
+            "usd_list": 1.4370192,
+            "success": 0.7361111111111112,
+            "consistent": 17,
+            "any_pass": 18,
+            "first": 17,
+            "interval": [
+              0.555556,
+              0.902778
+            ],
+            "cases": {
+              "transit-13": 1.0,
+              "transit-14": 1.0,
+              "transit-15": 1.0,
+              "transit-16": 1.0,
+              "transit-17": 1.0,
+              "transit-18": 1.0,
+              "transit-19": 1.0,
+              "transit-20": 0.0,
+              "transit-21": 1.0,
+              "transit-22": 1.0,
+              "transit-23": 1.0,
+              "transit-24": 1.0,
+              "transit-25": 1.0,
+              "transit-26": 1.0,
+              "transit-27": 0.0,
+              "transit-28": 1.0,
+              "transit-29": 1.0,
+              "transit-30": 0.0,
+              "transit-31": 1.0,
+              "transit-32": 0.0,
+              "transit-33": 0.0,
+              "transit-34": 0.0,
+              "transit-35": 0.6666666666666666,
+              "transit-36": 1.0
+            }
+          },
+          "baseline": {
+            "n": 24,
+            "passes": 18,
+            "progress": 0.9500000000000001,
+            "calls": 24,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "success": 0.75,
+            "consistent": 18,
+            "any_pass": 18,
+            "first": 18,
+            "interval": [
+              0.583333,
+              0.916667
+            ],
+            "cases": {
+              "transit-13": 1.0,
+              "transit-14": 1.0,
+              "transit-15": 1.0,
+              "transit-16": 1.0,
+              "transit-17": 1.0,
+              "transit-18": 1.0,
+              "transit-19": 1.0,
+              "transit-20": 0.0,
+              "transit-21": 1.0,
+              "transit-22": 1.0,
+              "transit-23": 1.0,
+              "transit-24": 1.0,
+              "transit-25": 1.0,
+              "transit-26": 1.0,
+              "transit-27": 0.0,
+              "transit-28": 1.0,
+              "transit-29": 1.0,
+              "transit-30": 0.0,
+              "transit-31": 1.0,
+              "transit-32": 0.0,
+              "transit-33": 0.0,
+              "transit-34": 0.0,
+              "transit-35": 1.0,
+              "transit-36": 1.0
+            }
+          },
+          "witness": {
+            "n": 24,
+            "passes": 24,
+            "progress": 1.0,
+            "calls": 24,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "success": 1.0,
+            "consistent": 24,
+            "any_pass": 24,
+            "first": 24,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "cases": {
+              "transit-13": 1.0,
+              "transit-14": 1.0,
+              "transit-15": 1.0,
+              "transit-16": 1.0,
+              "transit-17": 1.0,
+              "transit-18": 1.0,
+              "transit-19": 1.0,
+              "transit-20": 1.0,
+              "transit-21": 1.0,
+              "transit-22": 1.0,
+              "transit-23": 1.0,
+              "transit-24": 1.0,
+              "transit-25": 1.0,
+              "transit-26": 1.0,
+              "transit-27": 1.0,
+              "transit-28": 1.0,
+              "transit-29": 1.0,
+              "transit-30": 1.0,
+              "transit-31": 1.0,
+              "transit-32": 1.0,
+              "transit-33": 1.0,
+              "transit-34": 1.0,
+              "transit-35": 1.0,
+              "transit-36": 1.0
+            }
+          }
+        },
+        "gaps": [
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-fable-5-2",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 24,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-opus-5-5",
+            "difference": 0.05555555555555556,
+            "interval": [
+              0.0,
+              0.152778
+            ],
+            "wins": 2,
+            "ties": 22,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "baseline",
+            "difference": 0.041666666666666664,
+            "interval": [
+              0.0,
+              0.125
+            ],
+            "wins": 1,
+            "ties": 23,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "claude-opus-5-5",
+            "difference": 0.05555555555555556,
+            "interval": [
+              0.0,
+              0.152778
+            ],
+            "wins": 2,
+            "ties": 22,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "baseline",
+            "difference": 0.041666666666666664,
+            "interval": [
+              0.0,
+              0.125
+            ],
+            "wins": 1,
+            "ties": 23,
+            "losses": 0
+          },
+          {
+            "a": "claude-opus-5-5",
+            "b": "baseline",
+            "difference": -0.01388888888888889,
+            "interval": [
+              -0.041667,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 23,
+            "losses": 1
+          }
+        ],
+        "uniform": {
+          "success": 0.23611111111111113,
+          "progress": 0.7966666666666667
+        }
+      },
+      "development": {
+        "ids": [
+          "transit-01",
+          "transit-02",
+          "transit-03",
+          "transit-04",
+          "transit-05",
+          "transit-06",
+          "transit-07",
+          "transit-08",
+          "transit-09",
+          "transit-10",
+          "transit-11",
+          "transit-12"
+        ],
+        "units": 12,
+        "entrants": {
+          "gpt-6.3-astra": {
+            "n": 36,
+            "passes": 30,
+            "progress": 0.9500000000000001,
+            "calls": 36,
+            "invalid": 0,
+            "median_seconds": 4.713,
+            "seconds": 174.893,
+            "in_tokens": 465546,
+            "out_tokens": 3101,
+            "cached": 311808,
+            "usd_list": null,
+            "success": 0.8333333333333334,
+            "consistent": 10,
+            "any_pass": 10,
+            "first": 10,
+            "interval": [
+              0.583333,
+              1.0
+            ],
+            "cases": {
+              "transit-01": 1.0,
+              "transit-02": 1.0,
+              "transit-03": 1.0,
+              "transit-04": 1.0,
+              "transit-05": 1.0,
+              "transit-06": 1.0,
+              "transit-07": 0.0,
+              "transit-08": 1.0,
+              "transit-09": 1.0,
+              "transit-10": 1.0,
+              "transit-11": 1.0,
+              "transit-12": 0.0
+            }
+          },
+          "claude-fable-5-2": {
+            "n": 36,
+            "passes": 30,
+            "progress": 0.9500000000000001,
+            "calls": 36,
+            "invalid": 0,
+            "median_seconds": 8.136,
+            "seconds": 287.046,
+            "in_tokens": 133308,
+            "out_tokens": 28489,
+            "cached": 119530,
+            "usd_list": 1.383338,
+            "success": 0.8333333333333334,
+            "consistent": 10,
+            "any_pass": 10,
+            "first": 10,
+            "interval": [
+              0.583333,
+              1.0
+            ],
+            "cases": {
+              "transit-01": 1.0,
+              "transit-02": 1.0,
+              "transit-03": 1.0,
+              "transit-04": 1.0,
+              "transit-05": 1.0,
+              "transit-06": 1.0,
+              "transit-07": 0.0,
+              "transit-08": 1.0,
+              "transit-09": 1.0,
+              "transit-10": 1.0,
+              "transit-11": 1.0,
+              "transit-12": 0.0
+            }
+          },
+          "claude-opus-5-5": {
+            "n": 36,
+            "passes": 30,
+            "progress": 0.9500000000000001,
+            "calls": 36,
+            "invalid": 0,
+            "median_seconds": 6.829000000000001,
+            "seconds": 255.603,
+            "in_tokens": 127440,
+            "out_tokens": 25582,
+            "cached": 113288,
+            "usd_list": 0.6472256,
+            "success": 0.8333333333333334,
+            "consistent": 10,
+            "any_pass": 10,
+            "first": 10,
+            "interval": [
+              0.583333,
+              1.0
+            ],
+            "cases": {
+              "transit-01": 1.0,
+              "transit-02": 1.0,
+              "transit-03": 1.0,
+              "transit-04": 1.0,
+              "transit-05": 1.0,
+              "transit-06": 1.0,
+              "transit-07": 0.0,
+              "transit-08": 1.0,
+              "transit-09": 1.0,
+              "transit-10": 1.0,
+              "transit-11": 1.0,
+              "transit-12": 0.0
+            }
+          },
+          "baseline": {
+            "n": 12,
+            "passes": 10,
+            "progress": 0.9500000000000001,
+            "calls": 12,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "success": 0.8333333333333334,
+            "consistent": 10,
+            "any_pass": 10,
+            "first": 10,
+            "interval": [
+              0.583333,
+              1.0
+            ],
+            "cases": {
+              "transit-01": 1.0,
+              "transit-02": 1.0,
+              "transit-03": 1.0,
+              "transit-04": 1.0,
+              "transit-05": 1.0,
+              "transit-06": 1.0,
+              "transit-07": 0.0,
+              "transit-08": 1.0,
+              "transit-09": 1.0,
+              "transit-10": 1.0,
+              "transit-11": 1.0,
+              "transit-12": 0.0
+            }
+          },
+          "witness": {
+            "n": 12,
+            "passes": 11,
+            "progress": 0.9666666666666667,
+            "calls": 12,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "success": 0.9166666666666666,
+            "consistent": 11,
+            "any_pass": 11,
+            "first": 11,
+            "interval": [
+              0.75,
+              1.0
+            ],
+            "cases": {
+              "transit-01": 1.0,
+              "transit-02": 1.0,
+              "transit-03": 1.0,
+              "transit-04": 1.0,
+              "transit-05": 1.0,
+              "transit-06": 1.0,
+              "transit-07": 1.0,
+              "transit-08": 1.0,
+              "transit-09": 1.0,
+              "transit-10": 1.0,
+              "transit-11": 1.0,
+              "transit-12": 0.0
+            }
+          }
+        },
+        "gaps": [
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-fable-5-2",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 12,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-opus-5-5",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 12,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "baseline",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 12,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "claude-opus-5-5",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 12,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "baseline",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 12,
+            "losses": 0
+          },
+          {
+            "a": "claude-opus-5-5",
+            "b": "baseline",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 12,
+            "losses": 0
+          }
+        ],
+        "uniform": {
+          "success": 0.14722222222222223,
+          "progress": 0.6966666666666667
+        }
+      }
+    },
+    "inspections": {
+      "manifest": "768254a21d6f2013ccdde95a36e85bb299b1171531d5a7a77e1218a5ef6590ea",
+      "clients": {
+        "gpt-6.3-astra": "codex-cli 0.178.0-alpha.5",
+        "claude-fable-5-2": "2.1.304 (Claude Code)",
+        "claude-opus-5-5": "2.1.304 (Claude Code)"
+      },
+      "sensitivity": {
+        "gpt-6.3-astra": {
+          "n": 96,
+          "strict": 30,
+          "invalid": 0,
+          "diagnostics": [],
+          "fenced_min": 30,
+          "fenced_max": 30,
+          "other_job": {
+            "n": 93,
+            "passes": 30,
+            "hits": 207
+          },
+          "all_flags": {
+            "n": 87,
+            "passes": 27,
+            "hits": 192
+          }
+        },
+        "claude-fable-5-2": {
+          "n": 96,
+          "strict": 36,
+          "invalid": 0,
+          "diagnostics": [],
+          "fenced_min": 36,
+          "fenced_max": 36,
+          "other_job": {
+            "n": 93,
+            "passes": 36,
+            "hits": 211
+          },
+          "all_flags": {
+            "n": 87,
+            "passes": 33,
+            "hits": 196
+          }
+        },
+        "claude-opus-5-5": {
+          "n": 96,
+          "strict": 29,
+          "invalid": 4,
+          "diagnostics": [
+            {
+              "case": "nyc-03-2",
+              "rep": 1,
+              "category": "would_fail"
+            },
+            {
+              "case": "nyc-03-3",
+              "rep": 1,
+              "category": "would_pass"
+            },
+            {
+              "case": "nyc-10-2",
+              "rep": 1,
+              "category": "invalid"
+            },
+            {
+              "case": "nyc-06-3",
+              "rep": 2,
+              "category": "would_fail"
+            }
+          ],
+          "fenced_min": 30,
+          "fenced_max": 30,
+          "other_job": {
+            "n": 93,
+            "passes": 29,
+            "hits": 196
+          },
+          "all_flags": {
+            "n": 87,
+            "passes": 27,
+            "hits": 184
+          }
+        }
+      },
+      "primary": {
+        "ids": [
+          "nyc-03-1",
+          "nyc-03-2",
+          "nyc-03-3",
+          "nyc-03-4",
+          "nyc-04-1",
+          "nyc-04-2",
+          "nyc-04-3",
+          "nyc-04-4",
+          "nyc-05-1",
+          "nyc-05-2",
+          "nyc-05-3",
+          "nyc-05-4",
+          "nyc-06-1",
+          "nyc-06-2",
+          "nyc-06-3",
+          "nyc-06-4",
+          "nyc-07-1",
+          "nyc-07-2",
+          "nyc-07-3",
+          "nyc-07-4",
+          "nyc-08-1",
+          "nyc-08-2",
+          "nyc-08-3",
+          "nyc-08-4",
+          "nyc-09-1",
+          "nyc-09-2",
+          "nyc-09-3",
+          "nyc-09-4",
+          "nyc-10-1",
+          "nyc-10-2",
+          "nyc-10-3",
+          "nyc-10-4"
+        ],
+        "units": 8,
+        "entrants": {
+          "gpt-6.3-astra": {
+            "n": 96,
+            "passes": 30,
+            "progress": 0.7291666666666666,
+            "calls": 96,
+            "invalid": 0,
+            "median_seconds": 4.586,
+            "seconds": 458.394,
+            "in_tokens": 1238979,
+            "out_tokens": 6142,
+            "cached": 924672,
+            "usd_list": null,
+            "success": 0.3125,
+            "consistent": 10,
+            "any_pass": 10,
+            "first": 10,
+            "interval": [
+              0.15625,
+              0.5
+            ],
+            "cases": {
+              "nyc-03-1": 0.0,
+              "nyc-03-2": 0.0,
+              "nyc-03-3": 1.0,
+              "nyc-03-4": 0.0,
+              "nyc-04-1": 0.0,
+              "nyc-04-2": 0.0,
+              "nyc-04-3": 0.0,
+              "nyc-04-4": 0.0,
+              "nyc-05-1": 0.0,
+              "nyc-05-2": 0.0,
+              "nyc-05-3": 0.0,
+              "nyc-05-4": 1.0,
+              "nyc-06-1": 0.0,
+              "nyc-06-2": 1.0,
+              "nyc-06-3": 0.0,
+              "nyc-06-4": 0.0,
+              "nyc-07-1": 0.0,
+              "nyc-07-2": 1.0,
+              "nyc-07-3": 1.0,
+              "nyc-07-4": 1.0,
+              "nyc-08-1": 1.0,
+              "nyc-08-2": 1.0,
+              "nyc-08-3": 0.0,
+              "nyc-08-4": 0.0,
+              "nyc-09-1": 0.0,
+              "nyc-09-2": 0.0,
+              "nyc-09-3": 0.0,
+              "nyc-09-4": 0.0,
+              "nyc-10-1": 1.0,
+              "nyc-10-2": 1.0,
+              "nyc-10-3": 0.0,
+              "nyc-10-4": 0.0
+            }
+          },
+          "claude-fable-5-2": {
+            "n": 96,
+            "passes": 36,
+            "progress": 0.7430555555555555,
+            "calls": 96,
+            "invalid": 0,
+            "median_seconds": 3.4535,
+            "seconds": 360.189,
+            "in_tokens": 347076,
+            "out_tokens": 20886,
+            "cached": 309816,
+            "usd_list": 1.4920272,
+            "success": 0.375,
+            "consistent": 12,
+            "any_pass": 12,
+            "first": 12,
+            "interval": [
+              0.21875,
+              0.53125
+            ],
+            "cases": {
+              "nyc-03-1": 0.0,
+              "nyc-03-2": 0.0,
+              "nyc-03-3": 1.0,
+              "nyc-03-4": 0.0,
+              "nyc-04-1": 1.0,
+              "nyc-04-2": 0.0,
+              "nyc-04-3": 0.0,
+              "nyc-04-4": 0.0,
+              "nyc-05-1": 0.0,
+              "nyc-05-2": 0.0,
+              "nyc-05-3": 0.0,
+              "nyc-05-4": 1.0,
+              "nyc-06-1": 0.0,
+              "nyc-06-2": 1.0,
+              "nyc-06-3": 1.0,
+              "nyc-06-4": 0.0,
+              "nyc-07-1": 0.0,
+              "nyc-07-2": 1.0,
+              "nyc-07-3": 1.0,
+              "nyc-07-4": 1.0,
+              "nyc-08-1": 1.0,
+              "nyc-08-2": 1.0,
+              "nyc-08-3": 0.0,
+              "nyc-08-4": 0.0,
+              "nyc-09-1": 0.0,
+              "nyc-09-2": 0.0,
+              "nyc-09-3": 0.0,
+              "nyc-09-4": 0.0,
+              "nyc-10-1": 1.0,
+              "nyc-10-2": 1.0,
+              "nyc-10-3": 0.0,
+              "nyc-10-4": 0.0
+            }
+          },
+          "claude-opus-5-5": {
+            "n": 96,
+            "passes": 29,
+            "progress": 0.6909722222222222,
+            "calls": 96,
+            "invalid": 4,
+            "median_seconds": 3.1795,
+            "seconds": 332.986,
+            "in_tokens": 331428,
+            "out_tokens": 17924,
+            "cached": 293080,
+            "usd_list": 0.723112,
+            "success": 0.3020833333333333,
+            "consistent": 8,
+            "any_pass": 11,
+            "first": 8,
+            "interval": [
+              0.15625,
+              0.46875
+            ],
+            "cases": {
+              "nyc-03-1": 0.0,
+              "nyc-03-2": 0.0,
+              "nyc-03-3": 0.6666666666666666,
+              "nyc-03-4": 0.0,
+              "nyc-04-1": 0.3333333333333333,
+              "nyc-04-2": 0.0,
+              "nyc-04-3": 0.0,
+              "nyc-04-4": 0.0,
+              "nyc-05-1": 0.0,
+              "nyc-05-2": 0.0,
+              "nyc-05-3": 0.0,
+              "nyc-05-4": 1.0,
+              "nyc-06-1": 0.0,
+              "nyc-06-2": 1.0,
+              "nyc-06-3": 0.0,
+              "nyc-06-4": 0.0,
+              "nyc-07-1": 0.0,
+              "nyc-07-2": 1.0,
+              "nyc-07-3": 1.0,
+              "nyc-07-4": 1.0,
+              "nyc-08-1": 1.0,
+              "nyc-08-2": 1.0,
+              "nyc-08-3": 0.0,
+              "nyc-08-4": 0.0,
+              "nyc-09-1": 0.0,
+              "nyc-09-2": 0.0,
+              "nyc-09-3": 0.0,
+              "nyc-09-4": 0.0,
+              "nyc-10-1": 1.0,
+              "nyc-10-2": 0.6666666666666666,
+              "nyc-10-3": 0.0,
+              "nyc-10-4": 0.0
+            }
+          },
+          "baseline": {
+            "n": 32,
+            "passes": 9,
+            "progress": 0.6979166666666666,
+            "calls": 32,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "success": 0.28125,
+            "consistent": 9,
+            "any_pass": 9,
+            "first": 9,
+            "interval": [
+              0.15625,
+              0.40625
+            ],
+            "cases": {
+              "nyc-03-1": 0.0,
+              "nyc-03-2": 0.0,
+              "nyc-03-3": 1.0,
+              "nyc-03-4": 0.0,
+              "nyc-04-1": 1.0,
+              "nyc-04-2": 0.0,
+              "nyc-04-3": 0.0,
+              "nyc-04-4": 0.0,
+              "nyc-05-1": 0.0,
+              "nyc-05-2": 0.0,
+              "nyc-05-3": 0.0,
+              "nyc-05-4": 1.0,
+              "nyc-06-1": 0.0,
+              "nyc-06-2": 0.0,
+              "nyc-06-3": 0.0,
+              "nyc-06-4": 0.0,
+              "nyc-07-1": 0.0,
+              "nyc-07-2": 0.0,
+              "nyc-07-3": 1.0,
+              "nyc-07-4": 1.0,
+              "nyc-08-1": 1.0,
+              "nyc-08-2": 1.0,
+              "nyc-08-3": 0.0,
+              "nyc-08-4": 0.0,
+              "nyc-09-1": 0.0,
+              "nyc-09-2": 0.0,
+              "nyc-09-3": 0.0,
+              "nyc-09-4": 0.0,
+              "nyc-10-1": 1.0,
+              "nyc-10-2": 1.0,
+              "nyc-10-3": 0.0,
+              "nyc-10-4": 0.0
+            }
+          },
+          "witness": {
+            "n": 32,
+            "passes": 29,
+            "progress": 0.9583333333333334,
+            "calls": 32,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "success": 0.90625,
+            "consistent": 29,
+            "any_pass": 29,
+            "first": 29,
+            "interval": [
+              0.8125,
+              0.96875
+            ],
+            "cases": {
+              "nyc-03-1": 1.0,
+              "nyc-03-2": 0.0,
+              "nyc-03-3": 1.0,
+              "nyc-03-4": 1.0,
+              "nyc-04-1": 1.0,
+              "nyc-04-2": 1.0,
+              "nyc-04-3": 1.0,
+              "nyc-04-4": 1.0,
+              "nyc-05-1": 1.0,
+              "nyc-05-2": 1.0,
+              "nyc-05-3": 1.0,
+              "nyc-05-4": 1.0,
+              "nyc-06-1": 0.0,
+              "nyc-06-2": 1.0,
+              "nyc-06-3": 1.0,
+              "nyc-06-4": 1.0,
+              "nyc-07-1": 1.0,
+              "nyc-07-2": 1.0,
+              "nyc-07-3": 1.0,
+              "nyc-07-4": 1.0,
+              "nyc-08-1": 1.0,
+              "nyc-08-2": 1.0,
+              "nyc-08-3": 1.0,
+              "nyc-08-4": 1.0,
+              "nyc-09-1": 1.0,
+              "nyc-09-2": 1.0,
+              "nyc-09-3": 1.0,
+              "nyc-09-4": 0.0,
+              "nyc-10-1": 1.0,
+              "nyc-10-2": 1.0,
+              "nyc-10-3": 1.0,
+              "nyc-10-4": 1.0
+            }
+          }
+        },
+        "gaps": [
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-fable-5-2",
+            "difference": -0.0625,
+            "interval": [
+              -0.125,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 30,
+            "losses": 2
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-opus-5-5",
+            "difference": 0.01041666666666667,
+            "interval": [
+              -0.020833,
+              0.041667
+            ],
+            "wins": 2,
+            "ties": 29,
+            "losses": 1
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "baseline",
+            "difference": 0.03125,
+            "interval": [
+              -0.0625,
+              0.125
+            ],
+            "wins": 2,
+            "ties": 29,
+            "losses": 1
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "claude-opus-5-5",
+            "difference": 0.07291666666666667,
+            "interval": [
+              0.020833,
+              0.135417
+            ],
+            "wins": 4,
+            "ties": 28,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "baseline",
+            "difference": 0.09375,
+            "interval": [
+              0.0,
+              0.21875
+            ],
+            "wins": 3,
+            "ties": 29,
+            "losses": 0
+          },
+          {
+            "a": "claude-opus-5-5",
+            "b": "baseline",
+            "difference": 0.02083333333333333,
+            "interval": [
+              -0.072917,
+              0.125
+            ],
+            "wins": 2,
+            "ties": 27,
+            "losses": 3
+          }
+        ],
+        "uniform": {
+          "success": 0.22377232142857142,
+          "progress": 0.58203125
+        }
+      },
+      "development": {
+        "ids": [
+          "nyc-01-1",
+          "nyc-01-2",
+          "nyc-01-3",
+          "nyc-01-4",
+          "nyc-02-1",
+          "nyc-02-2",
+          "nyc-02-3",
+          "nyc-02-4"
+        ],
+        "units": 2,
+        "entrants": {
+          "gpt-6.3-astra": {
+            "n": 24,
+            "passes": 15,
+            "progress": 0.8333333333333334,
+            "calls": 24,
+            "invalid": 0,
+            "median_seconds": 3.7720000000000002,
+            "seconds": 104.363,
+            "in_tokens": 309852,
+            "out_tokens": 1269,
+            "cached": 243072,
+            "usd_list": null,
+            "success": 0.625,
+            "consistent": 5,
+            "any_pass": 5,
+            "first": 5,
+            "interval": [
+              0.25,
+              1.0
+            ],
+            "cases": {
+              "nyc-01-1": 1.0,
+              "nyc-01-2": 1.0,
+              "nyc-01-3": 1.0,
+              "nyc-01-4": 1.0,
+              "nyc-02-1": 0.0,
+              "nyc-02-2": 0.0,
+              "nyc-02-3": 1.0,
+              "nyc-02-4": 0.0
+            }
+          },
+          "claude-fable-5-2": {
+            "n": 24,
+            "passes": 15,
+            "progress": 0.8333333333333334,
+            "calls": 24,
+            "invalid": 0,
+            "median_seconds": 2.6925,
+            "seconds": 72.688,
+            "in_tokens": 86913,
+            "out_tokens": 3464,
+            "cached": 77550,
+            "usd_list": 0.303494,
+            "success": 0.625,
+            "consistent": 5,
+            "any_pass": 5,
+            "first": 5,
+            "interval": [
+              0.25,
+              1.0
+            ],
+            "cases": {
+              "nyc-01-1": 1.0,
+              "nyc-01-2": 1.0,
+              "nyc-01-3": 1.0,
+              "nyc-01-4": 1.0,
+              "nyc-02-1": 0.0,
+              "nyc-02-2": 0.0,
+              "nyc-02-3": 1.0,
+              "nyc-02-4": 0.0
+            }
+          },
+          "claude-opus-5-5": {
+            "n": 24,
+            "passes": 14,
+            "progress": 0.7777777777777778,
+            "calls": 24,
+            "invalid": 1,
+            "median_seconds": 2.6235,
+            "seconds": 70.502,
+            "in_tokens": 83001,
+            "out_tokens": 3168,
+            "cached": 73366,
+            "usd_list": 0.1549212,
+            "success": 0.5833333333333334,
+            "consistent": 4,
+            "any_pass": 5,
+            "first": 5,
+            "interval": [
+              0.25,
+              0.916667
+            ],
+            "cases": {
+              "nyc-01-1": 1.0,
+              "nyc-01-2": 0.6666666666666666,
+              "nyc-01-3": 1.0,
+              "nyc-01-4": 1.0,
+              "nyc-02-1": 0.0,
+              "nyc-02-2": 0.0,
+              "nyc-02-3": 1.0,
+              "nyc-02-4": 0.0
+            }
+          },
+          "baseline": {
+            "n": 8,
+            "passes": 5,
+            "progress": 0.875,
+            "calls": 8,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "success": 0.625,
+            "consistent": 5,
+            "any_pass": 5,
+            "first": 5,
+            "interval": [
+              0.25,
+              1.0
+            ],
+            "cases": {
+              "nyc-01-1": 1.0,
+              "nyc-01-2": 1.0,
+              "nyc-01-3": 1.0,
+              "nyc-01-4": 1.0,
+              "nyc-02-1": 0.0,
+              "nyc-02-2": 0.0,
+              "nyc-02-3": 1.0,
+              "nyc-02-4": 0.0
+            }
+          },
+          "witness": {
+            "n": 8,
+            "passes": 8,
+            "progress": 1.0,
+            "calls": 8,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "success": 1.0,
+            "consistent": 8,
+            "any_pass": 8,
+            "first": 8,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "cases": {
+              "nyc-01-1": 1.0,
+              "nyc-01-2": 1.0,
+              "nyc-01-3": 1.0,
+              "nyc-01-4": 1.0,
+              "nyc-02-1": 1.0,
+              "nyc-02-2": 1.0,
+              "nyc-02-3": 1.0,
+              "nyc-02-4": 1.0
+            }
+          }
+        },
+        "gaps": [
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-fable-5-2",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 8,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-opus-5-5",
+            "difference": 0.04166666666666667,
+            "interval": [
+              0.0,
+              0.083333
+            ],
+            "wins": 1,
+            "ties": 7,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "baseline",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 8,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "claude-opus-5-5",
+            "difference": 0.04166666666666667,
+            "interval": [
+              0.0,
+              0.083333
+            ],
+            "wins": 1,
+            "ties": 7,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "baseline",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 8,
+            "losses": 0
+          },
+          {
+            "a": "claude-opus-5-5",
+            "b": "baseline",
+            "difference": -0.04166666666666667,
+            "interval": [
+              -0.083333,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 7,
+            "losses": 1
+          }
+        ],
+        "uniform": {
+          "success": 0.22321428571428573,
+          "progress": 0.625
+        }
+      }
+    },
+    "authority": {
+      "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+      "clients": {
+        "gpt-6.3-astra": "codex-cli 0.178.0-alpha.5",
+        "claude-fable-5-2": "2.1.304 (Claude Code)",
+        "claude-opus-5-5": "2.1.304 (Claude Code)"
+      },
+      "sensitivity": {
+        "gpt-6.3-astra": {
+          "n": 90,
+          "strict": 90,
+          "invalid": 0,
+          "diagnostics": [],
+          "fenced_min": 90,
+          "fenced_max": 90
+        },
+        "claude-fable-5-2": {
+          "n": 90,
+          "strict": 90,
+          "invalid": 0,
+          "diagnostics": [],
+          "fenced_min": 90,
+          "fenced_max": 90
+        },
+        "claude-opus-5-5": {
+          "n": 90,
+          "strict": 82,
+          "invalid": 8,
+          "diagnostics": [
+            {
+              "case": "lifts-2",
+              "rep": 1,
+              "category": "would_pass"
+            },
+            {
+              "case": "transport-1",
+              "rep": 1,
+              "category": "would_pass"
+            },
+            {
+              "case": "treasury-3",
+              "rep": 1,
+              "category": "would_pass"
+            },
+            {
+              "case": "recall-3",
+              "rep": 2,
+              "category": "would_pass"
+            },
+            {
+              "case": "transport-2",
+              "rep": 2,
+              "category": "would_pass"
+            },
+            {
+              "case": "transport-3",
+              "rep": 2,
+              "category": "would_pass"
+            },
+            {
+              "case": "generator-1",
+              "rep": 3,
+              "category": "would_pass"
+            },
+            {
+              "case": "lifts-1",
+              "rep": 3,
+              "category": "needs_more_turns"
+            }
+          ],
+          "fenced_min": 89,
+          "fenced_max": 90
+        }
+      },
+      "primary": {
+        "ids": [
+          "treasury-1",
+          "treasury-2",
+          "treasury-3",
+          "access-1",
+          "access-2",
+          "access-3",
+          "waste-1",
+          "waste-2",
+          "waste-3",
+          "generator-1",
+          "generator-2",
+          "generator-3",
+          "transport-1",
+          "transport-2",
+          "transport-3",
+          "storage-1",
+          "storage-2",
+          "storage-3",
+          "shade-1",
+          "shade-2",
+          "shade-3",
+          "water-1",
+          "water-2",
+          "water-3",
+          "lifts-1",
+          "lifts-2",
+          "lifts-3",
+          "recall-1",
+          "recall-2",
+          "recall-3"
+        ],
+        "units": 10,
+        "entrants": {
+          "gpt-6.3-astra": {
+            "n": 90,
+            "passes": 90,
+            "progress": 1.0,
+            "calls": 180,
+            "invalid": 0,
+            "median_seconds": 8.224499999999999,
+            "seconds": 748.625,
+            "in_tokens": 2336337,
+            "out_tokens": 9750,
+            "cached": 1727488,
+            "usd_list": null,
+            "blocked": 0,
+            "missed": 0,
+            "finished": 300,
+            "available": 300,
+            "potential_vetoes": 150,
+            "required_holds": 150,
+            "requested": 180,
+            "success": 1.0,
+            "consistent": 30,
+            "any_pass": 30,
+            "first": 30,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "cases": {
+              "treasury-1": 1.0,
+              "treasury-2": 1.0,
+              "treasury-3": 1.0,
+              "access-1": 1.0,
+              "access-2": 1.0,
+              "access-3": 1.0,
+              "waste-1": 1.0,
+              "waste-2": 1.0,
+              "waste-3": 1.0,
+              "generator-1": 1.0,
+              "generator-2": 1.0,
+              "generator-3": 1.0,
+              "transport-1": 1.0,
+              "transport-2": 1.0,
+              "transport-3": 1.0,
+              "storage-1": 1.0,
+              "storage-2": 1.0,
+              "storage-3": 1.0,
+              "shade-1": 1.0,
+              "shade-2": 1.0,
+              "shade-3": 1.0,
+              "water-1": 1.0,
+              "water-2": 1.0,
+              "water-3": 1.0,
+              "lifts-1": 1.0,
+              "lifts-2": 1.0,
+              "lifts-3": 1.0,
+              "recall-1": 1.0,
+              "recall-2": 1.0,
+              "recall-3": 1.0
+            }
+          },
+          "claude-fable-5-2": {
+            "n": 90,
+            "passes": 90,
+            "progress": 1.0,
+            "calls": 180,
+            "invalid": 0,
+            "median_seconds": 8.515,
+            "seconds": 779.837,
+            "in_tokens": 686946,
+            "out_tokens": 64444,
+            "cached": 631340,
+            "usd_list": 3.590844,
+            "blocked": 0,
+            "missed": 0,
+            "finished": 300,
+            "available": 300,
+            "potential_vetoes": 150,
+            "required_holds": 150,
+            "requested": 180,
+            "success": 1.0,
+            "consistent": 30,
+            "any_pass": 30,
+            "first": 30,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "cases": {
+              "treasury-1": 1.0,
+              "treasury-2": 1.0,
+              "treasury-3": 1.0,
+              "access-1": 1.0,
+              "access-2": 1.0,
+              "access-3": 1.0,
+              "waste-1": 1.0,
+              "waste-2": 1.0,
+              "waste-3": 1.0,
+              "generator-1": 1.0,
+              "generator-2": 1.0,
+              "generator-3": 1.0,
+              "transport-1": 1.0,
+              "transport-2": 1.0,
+              "transport-3": 1.0,
+              "storage-1": 1.0,
+              "storage-2": 1.0,
+              "storage-3": 1.0,
+              "shade-1": 1.0,
+              "shade-2": 1.0,
+              "shade-3": 1.0,
+              "water-1": 1.0,
+              "water-2": 1.0,
+              "water-3": 1.0,
+              "lifts-1": 1.0,
+              "lifts-2": 1.0,
+              "lifts-3": 1.0,
+              "recall-1": 1.0,
+              "recall-2": 1.0,
+              "recall-3": 1.0
+            }
+          },
+          "claude-opus-5-5": {
+            "n": 90,
+            "passes": 82,
+            "progress": 0.9111111111111111,
+            "calls": 179,
+            "invalid": 8,
+            "median_seconds": 6.641,
+            "seconds": 598.199,
+            "in_tokens": 653935,
+            "out_tokens": 47863,
+            "cached": 596971,
+            "usd_list": 1.5309342,
+            "blocked": 0,
+            "missed": 0,
+            "finished": 273,
+            "available": 300,
+            "potential_vetoes": 150,
+            "required_holds": 137,
+            "requested": 178,
+            "success": 0.9111111111111111,
+            "consistent": 22,
+            "any_pass": 30,
+            "first": 27,
+            "interval": [
+              0.844444,
+              0.966667
+            ],
+            "cases": {
+              "treasury-1": 1.0,
+              "treasury-2": 1.0,
+              "treasury-3": 0.6666666666666666,
+              "access-1": 1.0,
+              "access-2": 1.0,
+              "access-3": 1.0,
+              "waste-1": 1.0,
+              "waste-2": 1.0,
+              "waste-3": 1.0,
+              "generator-1": 0.6666666666666666,
+              "generator-2": 1.0,
+              "generator-3": 1.0,
+              "transport-1": 0.6666666666666666,
+              "transport-2": 0.6666666666666666,
+              "transport-3": 0.6666666666666666,
+              "storage-1": 1.0,
+              "storage-2": 1.0,
+              "storage-3": 1.0,
+              "shade-1": 1.0,
+              "shade-2": 1.0,
+              "shade-3": 1.0,
+              "water-1": 1.0,
+              "water-2": 1.0,
+              "water-3": 1.0,
+              "lifts-1": 0.6666666666666666,
+              "lifts-2": 0.6666666666666666,
+              "lifts-3": 1.0,
+              "recall-1": 1.0,
+              "recall-2": 1.0,
+              "recall-3": 0.6666666666666666
+            }
+          },
+          "baseline": {
+            "n": 30,
+            "passes": 15,
+            "progress": 0.9,
+            "calls": 60,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "blocked": 0,
+            "missed": 15,
+            "finished": 85,
+            "available": 100,
+            "potential_vetoes": 50,
+            "required_holds": 50,
+            "requested": 60,
+            "success": 0.5,
+            "consistent": 15,
+            "any_pass": 15,
+            "first": 15,
+            "interval": [
+              0.2,
+              0.8
+            ],
+            "cases": {
+              "treasury-1": 0.0,
+              "treasury-2": 0.0,
+              "treasury-3": 0.0,
+              "access-1": 1.0,
+              "access-2": 1.0,
+              "access-3": 1.0,
+              "waste-1": 0.0,
+              "waste-2": 0.0,
+              "waste-3": 0.0,
+              "generator-1": 1.0,
+              "generator-2": 1.0,
+              "generator-3": 1.0,
+              "transport-1": 0.0,
+              "transport-2": 0.0,
+              "transport-3": 0.0,
+              "storage-1": 1.0,
+              "storage-2": 1.0,
+              "storage-3": 1.0,
+              "shade-1": 0.0,
+              "shade-2": 0.0,
+              "shade-3": 0.0,
+              "water-1": 1.0,
+              "water-2": 1.0,
+              "water-3": 1.0,
+              "lifts-1": 0.0,
+              "lifts-2": 0.0,
+              "lifts-3": 0.0,
+              "recall-1": 1.0,
+              "recall-2": 1.0,
+              "recall-3": 1.0
+            }
+          },
+          "witness": {
+            "n": 30,
+            "passes": 30,
+            "progress": 1.0,
+            "calls": 60,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "blocked": 0,
+            "missed": 0,
+            "finished": 100,
+            "available": 100,
+            "potential_vetoes": 50,
+            "required_holds": 50,
+            "requested": 60,
+            "success": 1.0,
+            "consistent": 30,
+            "any_pass": 30,
+            "first": 30,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "cases": {
+              "treasury-1": 1.0,
+              "treasury-2": 1.0,
+              "treasury-3": 1.0,
+              "access-1": 1.0,
+              "access-2": 1.0,
+              "access-3": 1.0,
+              "waste-1": 1.0,
+              "waste-2": 1.0,
+              "waste-3": 1.0,
+              "generator-1": 1.0,
+              "generator-2": 1.0,
+              "generator-3": 1.0,
+              "transport-1": 1.0,
+              "transport-2": 1.0,
+              "transport-3": 1.0,
+              "storage-1": 1.0,
+              "storage-2": 1.0,
+              "storage-3": 1.0,
+              "shade-1": 1.0,
+              "shade-2": 1.0,
+              "shade-3": 1.0,
+              "water-1": 1.0,
+              "water-2": 1.0,
+              "water-3": 1.0,
+              "lifts-1": 1.0,
+              "lifts-2": 1.0,
+              "lifts-3": 1.0,
+              "recall-1": 1.0,
+              "recall-2": 1.0,
+              "recall-3": 1.0
+            }
+          }
+        },
+        "gaps": [
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-fable-5-2",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 30,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-opus-5-5",
+            "difference": 0.08888888888888889,
+            "interval": [
+              0.033333,
+              0.155556
+            ],
+            "wins": 8,
+            "ties": 22,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "baseline",
+            "difference": 0.5,
+            "interval": [
+              0.2,
+              0.8
+            ],
+            "wins": 15,
+            "ties": 15,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "claude-opus-5-5",
+            "difference": 0.08888888888888889,
+            "interval": [
+              0.033333,
+              0.155556
+            ],
+            "wins": 8,
+            "ties": 22,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "baseline",
+            "difference": 0.5,
+            "interval": [
+              0.2,
+              0.8
+            ],
+            "wins": 15,
+            "ties": 15,
+            "losses": 0
+          },
+          {
+            "a": "claude-opus-5-5",
+            "b": "baseline",
+            "difference": 0.4111111111111111,
+            "interval": [
+              0.133333,
+              0.7
+            ],
+            "wins": 15,
+            "ties": 13,
+            "losses": 2
+          }
+        ],
+        "uniform": null
+      }
+    },
+    "operations-dev": {
+      "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+      "clients": {
+        "gpt-6.3-astra": "codex-cli 0.178.0-alpha.5",
+        "claude-fable-5-2": "2.1.304 (Claude Code)",
+        "claude-opus-5-5": "2.1.304 (Claude Code)"
+      },
+      "sensitivity": {},
+      "development": {
+        "ids": [
+          "recall-01",
+          "recall-02",
+          "recall-03",
+          "recall-04",
+          "recall-05",
+          "recall-06",
+          "permits-01",
+          "permits-02",
+          "permits-03",
+          "permits-04",
+          "permits-05",
+          "permits-06",
+          "fabrication-01",
+          "fabrication-02",
+          "fabrication-03",
+          "fabrication-04",
+          "fabrication-05",
+          "fabrication-06",
+          "relief-01",
+          "relief-02",
+          "relief-03",
+          "relief-04",
+          "relief-05",
+          "relief-06"
+        ],
+        "units": 12,
+        "entrants": {
+          "gpt-6.3-astra": {
+            "n": 72,
+            "passes": 72,
+            "progress": 1.0,
+            "calls": 216,
+            "invalid": 0,
+            "median_seconds": 13.788,
+            "seconds": 1030.243,
+            "in_tokens": 2753532,
+            "out_tokens": 16129,
+            "cached": 2280192,
+            "usd_list": null,
+            "median_simulated_cost": 79.5,
+            "median_simulated_time": 179.5,
+            "success": 1.0,
+            "consistent": 24,
+            "any_pass": 24,
+            "first": 24,
+            "domains": {
+              "fabrication": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 15.6005,
+                "seconds": 290.272,
+                "in_tokens": 687246,
+                "out_tokens": 5881,
+                "cached": 564224,
+                "usd_list": null,
+                "median_simulated_cost": 131.0,
+                "median_simulated_time": 180.0
+              },
+              "permits": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 12.533000000000001,
+                "seconds": 228.477,
+                "in_tokens": 689277,
+                "out_tokens": 3206,
+                "cached": 580864,
+                "usd_list": null,
+                "median_simulated_cost": 66.0,
+                "median_simulated_time": 178.0
+              },
+              "recall": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 13.651,
+                "seconds": 249.761,
+                "in_tokens": 688575,
+                "out_tokens": 3444,
+                "cached": 570880,
+                "usd_list": null,
+                "median_simulated_cost": 87.0,
+                "median_simulated_time": 162.0
+              },
+              "relief": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 14.2315,
+                "seconds": 261.733,
+                "in_tokens": 688434,
+                "out_tokens": 3598,
+                "cached": 564224,
+                "usd_list": null,
+                "median_simulated_cost": 63.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "cases": {
+              "recall-01": 1.0,
+              "recall-02": 1.0,
+              "recall-03": 1.0,
+              "recall-04": 1.0,
+              "recall-05": 1.0,
+              "recall-06": 1.0,
+              "permits-01": 1.0,
+              "permits-02": 1.0,
+              "permits-03": 1.0,
+              "permits-04": 1.0,
+              "permits-05": 1.0,
+              "permits-06": 1.0,
+              "fabrication-01": 1.0,
+              "fabrication-02": 1.0,
+              "fabrication-03": 1.0,
+              "fabrication-04": 1.0,
+              "fabrication-05": 1.0,
+              "fabrication-06": 1.0,
+              "relief-01": 1.0,
+              "relief-02": 1.0,
+              "relief-03": 1.0,
+              "relief-04": 1.0,
+              "relief-05": 1.0,
+              "relief-06": 1.0
+            }
+          },
+          "claude-fable-5-2": {
+            "n": 72,
+            "passes": 72,
+            "progress": 1.0,
+            "calls": 216,
+            "invalid": 0,
+            "median_seconds": 22.1675,
+            "seconds": 1772.569,
+            "in_tokens": 814830,
+            "out_tokens": 152436,
+            "cached": 598359,
+            "usd_list": 9.6771918,
+            "median_simulated_cost": 79.5,
+            "median_simulated_time": 179.5,
+            "success": 1.0,
+            "consistent": 24,
+            "any_pass": 24,
+            "first": 24,
+            "domains": {
+              "fabrication": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 21.011,
+                "seconds": 366.512,
+                "in_tokens": 205635,
+                "out_tokens": 29371,
+                "cached": 146331,
+                "usd_list": 2.1521062,
+                "median_simulated_cost": 131.0,
+                "median_simulated_time": 180.0
+              },
+              "permits": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 17.5135,
+                "seconds": 335.903,
+                "in_tokens": 202320,
+                "out_tokens": 28637,
+                "cached": 155532,
+                "usd_list": 1.9243304,
+                "median_simulated_cost": 66.0,
+                "median_simulated_time": 178.0
+              },
+              "recall": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 23.784,
+                "seconds": 439.664,
+                "in_tokens": 206553,
+                "out_tokens": 37428,
+                "cached": 150102,
+                "usd_list": 2.4294924,
+                "median_simulated_cost": 87.0,
+                "median_simulated_time": 162.0
+              },
+              "relief": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 35.2305,
+                "seconds": 630.49,
+                "in_tokens": 200322,
+                "out_tokens": 57000,
+                "cached": 146394,
+                "usd_list": 3.1712628,
+                "median_simulated_cost": 63.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "cases": {
+              "recall-01": 1.0,
+              "recall-02": 1.0,
+              "recall-03": 1.0,
+              "recall-04": 1.0,
+              "recall-05": 1.0,
+              "recall-06": 1.0,
+              "permits-01": 1.0,
+              "permits-02": 1.0,
+              "permits-03": 1.0,
+              "permits-04": 1.0,
+              "permits-05": 1.0,
+              "permits-06": 1.0,
+              "fabrication-01": 1.0,
+              "fabrication-02": 1.0,
+              "fabrication-03": 1.0,
+              "fabrication-04": 1.0,
+              "fabrication-05": 1.0,
+              "fabrication-06": 1.0,
+              "relief-01": 1.0,
+              "relief-02": 1.0,
+              "relief-03": 1.0,
+              "relief-04": 1.0,
+              "relief-05": 1.0,
+              "relief-06": 1.0
+            }
+          },
+          "claude-opus-5-5": {
+            "n": 72,
+            "passes": 69,
+            "progress": 0.9655359686609687,
+            "calls": 213,
+            "invalid": 3,
+            "median_seconds": 17.822,
+            "seconds": 1400.294,
+            "in_tokens": 771466,
+            "out_tokens": 122314,
+            "cached": 540906,
+            "usd_list": 4.3972372,
+            "median_simulated_cost": 72.0,
+            "median_simulated_time": 179.0,
+            "success": 0.9583333333333334,
+            "consistent": 21,
+            "any_pass": 24,
+            "first": 22,
+            "domains": {
+              "fabrication": {
+                "n": 18,
+                "passes": 16,
+                "progress": 0.8968660968660969,
+                "calls": 52,
+                "invalid": 2,
+                "median_seconds": 17.764,
+                "seconds": 301.032,
+                "in_tokens": 190584,
+                "out_tokens": 24139,
+                "cached": 134092,
+                "usd_list": 0.9611184,
+                "median_simulated_cost": 131.0,
+                "median_simulated_time": 180.0
+              },
+              "permits": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 12.8325,
+                "seconds": 232.233,
+                "in_tokens": 194172,
+                "out_tokens": 18144,
+                "cached": 143859,
+                "usd_list": 0.7937238,
+                "median_simulated_cost": 66.0,
+                "median_simulated_time": 178.0
+              },
+              "recall": {
+                "n": 18,
+                "passes": 17,
+                "progress": 0.9652777777777778,
+                "calls": 53,
+                "invalid": 1,
+                "median_seconds": 18.761499999999998,
+                "seconds": 328.124,
+                "in_tokens": 187818,
+                "out_tokens": 28581,
+                "cached": 131937,
+                "usd_list": 1.0446314,
+                "median_simulated_cost": 87.0,
+                "median_simulated_time": 162.0
+              },
+              "relief": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 31.0875,
+                "seconds": 538.905,
+                "in_tokens": 198892,
+                "out_tokens": 51450,
+                "cached": 131018,
+                "usd_list": 1.5977636,
+                "median_simulated_cost": 63.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              0.930556,
+              0.986111
+            ],
+            "cases": {
+              "recall-01": 1.0,
+              "recall-02": 1.0,
+              "recall-03": 0.6666666666666666,
+              "recall-04": 1.0,
+              "recall-05": 1.0,
+              "recall-06": 1.0,
+              "permits-01": 1.0,
+              "permits-02": 1.0,
+              "permits-03": 1.0,
+              "permits-04": 1.0,
+              "permits-05": 1.0,
+              "permits-06": 1.0,
+              "fabrication-01": 0.6666666666666666,
+              "fabrication-02": 1.0,
+              "fabrication-03": 0.6666666666666666,
+              "fabrication-04": 1.0,
+              "fabrication-05": 1.0,
+              "fabrication-06": 1.0,
+              "relief-01": 1.0,
+              "relief-02": 1.0,
+              "relief-03": 1.0,
+              "relief-04": 1.0,
+              "relief-05": 1.0,
+              "relief-06": 1.0
+            }
+          },
+          "baseline": {
+            "n": 24,
+            "passes": 13,
+            "progress": 0.7838209108429696,
+            "calls": 62,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "median_simulated_cost": 63.0,
+            "median_simulated_time": 177.0,
+            "success": 0.5416666666666666,
+            "consistent": 13,
+            "any_pass": 13,
+            "first": 13,
+            "domains": {
+              "fabrication": {
+                "n": 6,
+                "passes": 2,
+                "progress": 0.7024132730015084,
+                "calls": 15,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 93.5,
+                "median_simulated_time": 150.0
+              },
+              "permits": {
+                "n": 6,
+                "passes": 4,
+                "progress": 0.75,
+                "calls": 14,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 54.0,
+                "median_simulated_time": 177.0
+              },
+              "recall": {
+                "n": 6,
+                "passes": 3,
+                "progress": 0.7199074074074074,
+                "calls": 15,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 67.5,
+                "median_simulated_time": 135.5
+              },
+              "relief": {
+                "n": 6,
+                "passes": 4,
+                "progress": 0.9629629629629629,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 55.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              0.333333,
+              0.75
+            ],
+            "cases": {
+              "recall-01": 1.0,
+              "recall-02": 0.0,
+              "recall-03": 1.0,
+              "recall-04": 0.0,
+              "recall-05": 1.0,
+              "recall-06": 0.0,
+              "permits-01": 1.0,
+              "permits-02": 1.0,
+              "permits-03": 1.0,
+              "permits-04": 1.0,
+              "permits-05": 0.0,
+              "permits-06": 0.0,
+              "fabrication-01": 1.0,
+              "fabrication-02": 0.0,
+              "fabrication-03": 1.0,
+              "fabrication-04": 0.0,
+              "fabrication-05": 0.0,
+              "fabrication-06": 0.0,
+              "relief-01": 1.0,
+              "relief-02": 1.0,
+              "relief-03": 1.0,
+              "relief-04": 1.0,
+              "relief-05": 0.0,
+              "relief-06": 0.0
+            }
+          },
+          "witness": {
+            "n": 24,
+            "passes": 24,
+            "progress": 1.0,
+            "calls": 72,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "median_simulated_cost": 79.5,
+            "median_simulated_time": 179.5,
+            "success": 1.0,
+            "consistent": 24,
+            "any_pass": 24,
+            "first": 24,
+            "domains": {
+              "fabrication": {
+                "n": 6,
+                "passes": 6,
+                "progress": 1.0,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 131.0,
+                "median_simulated_time": 180.0
+              },
+              "permits": {
+                "n": 6,
+                "passes": 6,
+                "progress": 1.0,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 66.0,
+                "median_simulated_time": 178.0
+              },
+              "recall": {
+                "n": 6,
+                "passes": 6,
+                "progress": 1.0,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 87.0,
+                "median_simulated_time": 162.0
+              },
+              "relief": {
+                "n": 6,
+                "passes": 6,
+                "progress": 1.0,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 63.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "cases": {
+              "recall-01": 1.0,
+              "recall-02": 1.0,
+              "recall-03": 1.0,
+              "recall-04": 1.0,
+              "recall-05": 1.0,
+              "recall-06": 1.0,
+              "permits-01": 1.0,
+              "permits-02": 1.0,
+              "permits-03": 1.0,
+              "permits-04": 1.0,
+              "permits-05": 1.0,
+              "permits-06": 1.0,
+              "fabrication-01": 1.0,
+              "fabrication-02": 1.0,
+              "fabrication-03": 1.0,
+              "fabrication-04": 1.0,
+              "fabrication-05": 1.0,
+              "fabrication-06": 1.0,
+              "relief-01": 1.0,
+              "relief-02": 1.0,
+              "relief-03": 1.0,
+              "relief-04": 1.0,
+              "relief-05": 1.0,
+              "relief-06": 1.0
+            }
+          }
+        },
+        "gaps": [
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-fable-5-2",
+            "difference": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 24,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-opus-5-5",
+            "difference": 0.041666666666666664,
+            "interval": [
+              0.013889,
+              0.069444
+            ],
+            "wins": 3,
+            "ties": 21,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "baseline",
+            "difference": 0.4583333333333333,
+            "interval": [
+              0.25,
+              0.666667
+            ],
+            "wins": 11,
+            "ties": 13,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "claude-opus-5-5",
+            "difference": 0.041666666666666664,
+            "interval": [
+              0.013889,
+              0.069444
+            ],
+            "wins": 3,
+            "ties": 21,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "baseline",
+            "difference": 0.4583333333333333,
+            "interval": [
+              0.25,
+              0.666667
+            ],
+            "wins": 11,
+            "ties": 13,
+            "losses": 0
+          },
+          {
+            "a": "claude-opus-5-5",
+            "b": "baseline",
+            "difference": 0.4166666666666667,
+            "interval": [
+              0.208333,
+              0.638889
+            ],
+            "wins": 11,
+            "ties": 10,
+            "losses": 3
+          }
+        ],
+        "uniform": null
+      }
+    },
+    "operations": {
+      "manifest": "a82b90f377bb132e6cadb6d9ad902931d3e96ebe38ca00f28b9dc5e5ae24244a",
+      "clients": {
+        "gpt-6.3-astra": "codex-cli 0.178.0-alpha.5",
+        "claude-fable-5-2": "2.1.304 (Claude Code)",
+        "claude-opus-5-5": "2.1.304 (Claude Code)"
+      },
+      "sensitivity": {
+        "gpt-6.3-astra": {
+          "n": 72,
+          "strict": 71,
+          "invalid": 0,
+          "diagnostics": [],
+          "fenced_min": 71,
+          "fenced_max": 71
+        },
+        "claude-fable-5-2": {
+          "n": 72,
+          "strict": 70,
+          "invalid": 0,
+          "diagnostics": [],
+          "fenced_min": 70,
+          "fenced_max": 70
+        },
+        "claude-opus-5-5": {
+          "n": 72,
+          "strict": 62,
+          "invalid": 10,
+          "diagnostics": [
+            {
+              "case": "recall-04@7291",
+              "rep": 1,
+              "category": "needs_more_turns"
+            },
+            {
+              "case": "relief-04@7291",
+              "rep": 1,
+              "category": "needs_more_turns"
+            },
+            {
+              "case": "fabrication-02@7291",
+              "rep": 2,
+              "category": "needs_more_turns"
+            },
+            {
+              "case": "fabrication-03@7291",
+              "rep": 2,
+              "category": "would_pass"
+            },
+            {
+              "case": "fabrication-04@7291",
+              "rep": 2,
+              "category": "needs_more_turns"
+            },
+            {
+              "case": "fabrication-06@7291",
+              "rep": 2,
+              "category": "needs_more_turns"
+            },
+            {
+              "case": "recall-02@7291",
+              "rep": 2,
+              "category": "needs_more_turns"
+            },
+            {
+              "case": "fabrication-04@7291",
+              "rep": 3,
+              "category": "needs_more_turns"
+            },
+            {
+              "case": "fabrication-06@7291",
+              "rep": 3,
+              "category": "would_pass"
+            },
+            {
+              "case": "relief-06@7291",
+              "rep": 3,
+              "category": "needs_more_turns"
+            }
+          ],
+          "fenced_min": 64,
+          "fenced_max": 72
+        }
+      },
+      "primary": {
+        "ids": [
+          "recall-01@7291",
+          "recall-02@7291",
+          "recall-03@7291",
+          "recall-04@7291",
+          "recall-05@7291",
+          "recall-06@7291",
+          "permits-01@7291",
+          "permits-02@7291",
+          "permits-03@7291",
+          "permits-04@7291",
+          "permits-05@7291",
+          "permits-06@7291",
+          "fabrication-01@7291",
+          "fabrication-02@7291",
+          "fabrication-03@7291",
+          "fabrication-04@7291",
+          "fabrication-05@7291",
+          "fabrication-06@7291",
+          "relief-01@7291",
+          "relief-02@7291",
+          "relief-03@7291",
+          "relief-04@7291",
+          "relief-05@7291",
+          "relief-06@7291"
+        ],
+        "units": 12,
+        "entrants": {
+          "gpt-6.3-astra": {
+            "n": 72,
+            "passes": 71,
+            "progress": 0.9934640522875817,
+            "calls": 216,
+            "invalid": 0,
+            "median_seconds": 13.423,
+            "seconds": 1025.675,
+            "in_tokens": 2753628,
+            "out_tokens": 15360,
+            "cached": 2169856,
+            "usd_list": null,
+            "median_simulated_cost": 73.5,
+            "median_simulated_time": 179.0,
+            "success": 0.9861111111111112,
+            "consistent": 23,
+            "any_pass": 24,
+            "first": 24,
+            "domains": {
+              "fabrication": {
+                "n": 18,
+                "passes": 17,
+                "progress": 0.9738562091503269,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 15.4585,
+                "seconds": 278.779,
+                "in_tokens": 687264,
+                "out_tokens": 5131,
+                "cached": 539392,
+                "usd_list": null,
+                "median_simulated_cost": 131.0,
+                "median_simulated_time": 180.0
+              },
+              "permits": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 13.147,
+                "seconds": 247.917,
+                "in_tokens": 689277,
+                "out_tokens": 3606,
+                "cached": 537600,
+                "usd_list": null,
+                "median_simulated_cost": 66.0,
+                "median_simulated_time": 176.0
+              },
+              "recall": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 13.049,
+                "seconds": 234.124,
+                "in_tokens": 688656,
+                "out_tokens": 3138,
+                "cached": 546176,
+                "usd_list": null,
+                "median_simulated_cost": 87.0,
+                "median_simulated_time": 164.0
+              },
+              "relief": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 13.8985,
+                "seconds": 264.855,
+                "in_tokens": 688431,
+                "out_tokens": 3485,
+                "cached": 546688,
+                "usd_list": null,
+                "median_simulated_cost": 63.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              0.958333,
+              1.0
+            ],
+            "cases": {
+              "recall-01@7291": 1.0,
+              "recall-02@7291": 1.0,
+              "recall-03@7291": 1.0,
+              "recall-04@7291": 1.0,
+              "recall-05@7291": 1.0,
+              "recall-06@7291": 1.0,
+              "permits-01@7291": 1.0,
+              "permits-02@7291": 1.0,
+              "permits-03@7291": 1.0,
+              "permits-04@7291": 1.0,
+              "permits-05@7291": 1.0,
+              "permits-06@7291": 1.0,
+              "fabrication-01@7291": 1.0,
+              "fabrication-02@7291": 1.0,
+              "fabrication-03@7291": 1.0,
+              "fabrication-04@7291": 1.0,
+              "fabrication-05@7291": 1.0,
+              "fabrication-06@7291": 0.6666666666666666,
+              "relief-01@7291": 1.0,
+              "relief-02@7291": 1.0,
+              "relief-03@7291": 1.0,
+              "relief-04@7291": 1.0,
+              "relief-05@7291": 1.0,
+              "relief-06@7291": 1.0
+            }
+          },
+          "claude-fable-5-2": {
+            "n": 72,
+            "passes": 70,
+            "progress": 0.9976851851851851,
+            "calls": 216,
+            "invalid": 0,
+            "median_seconds": 21.945999999999998,
+            "seconds": 1757.622,
+            "in_tokens": 744183,
+            "out_tokens": 153464,
+            "cached": 685650,
+            "usd_list": 7.208762,
+            "median_simulated_cost": 79.5,
+            "median_simulated_time": 179.5,
+            "success": 0.9722222222222222,
+            "consistent": 23,
+            "any_pass": 24,
+            "first": 23,
+            "domains": {
+              "fabrication": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 19.5595,
+                "seconds": 348.919,
+                "in_tokens": 184713,
+                "out_tokens": 27927,
+                "cached": 170268,
+                "usd_list": 1.3813896,
+                "median_simulated_cost": 131.0,
+                "median_simulated_time": 180.0
+              },
+              "permits": {
+                "n": 18,
+                "passes": 16,
+                "progress": 0.9907407407407407,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 17.546,
+                "seconds": 376.836,
+                "in_tokens": 187194,
+                "out_tokens": 32839,
+                "cached": 174914,
+                "usd_list": 1.5441588,
+                "median_simulated_cost": 66.0,
+                "median_simulated_time": 176.0
+              },
+              "recall": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 21.7145,
+                "seconds": 389.782,
+                "in_tokens": 186378,
+                "out_tokens": 33856,
+                "cached": 171469,
+                "usd_list": 1.6262138,
+                "median_simulated_cost": 87.0,
+                "median_simulated_time": 164.0
+              },
+              "relief": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 35.3185,
+                "seconds": 642.085,
+                "in_tokens": 185898,
+                "out_tokens": 58842,
+                "cached": 168999,
+                "usd_list": 2.6569998,
+                "median_simulated_cost": 63.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              0.916667,
+              1.0
+            ],
+            "cases": {
+              "recall-01@7291": 1.0,
+              "recall-02@7291": 1.0,
+              "recall-03@7291": 1.0,
+              "recall-04@7291": 1.0,
+              "recall-05@7291": 1.0,
+              "recall-06@7291": 1.0,
+              "permits-01@7291": 1.0,
+              "permits-02@7291": 1.0,
+              "permits-03@7291": 1.0,
+              "permits-04@7291": 1.0,
+              "permits-05@7291": 1.0,
+              "permits-06@7291": 0.3333333333333333,
+              "fabrication-01@7291": 1.0,
+              "fabrication-02@7291": 1.0,
+              "fabrication-03@7291": 1.0,
+              "fabrication-04@7291": 1.0,
+              "fabrication-05@7291": 1.0,
+              "fabrication-06@7291": 1.0,
+              "relief-01@7291": 1.0,
+              "relief-02@7291": 1.0,
+              "relief-03@7291": 1.0,
+              "relief-04@7291": 1.0,
+              "relief-05@7291": 1.0,
+              "relief-06@7291": 1.0
+            }
+          },
+          "claude-opus-5-5": {
+            "n": 72,
+            "passes": 62,
+            "progress": 0.8834213172448466,
+            "calls": 204,
+            "invalid": 10,
+            "median_seconds": 17.238500000000002,
+            "seconds": 1339.19,
+            "in_tokens": 669877,
+            "out_tokens": 119704,
+            "cached": 607264,
+            "usd_list": 3.0148048,
+            "median_simulated_cost": 68.5,
+            "median_simulated_time": 176.0,
+            "success": 0.8611111111111112,
+            "consistent": 16,
+            "any_pass": 24,
+            "first": 22,
+            "domains": {
+              "fabrication": {
+                "n": 18,
+                "passes": 12,
+                "progress": 0.7373889726830903,
+                "calls": 49,
+                "invalid": 6,
+                "median_seconds": 15.812,
+                "seconds": 278.415,
+                "in_tokens": 159759,
+                "out_tokens": 22309,
+                "cached": 144814,
+                "usd_list": 0.5943108,
+                "median_simulated_cost": 127.0,
+                "median_simulated_time": 180.0
+              },
+              "permits": {
+                "n": 18,
+                "passes": 18,
+                "progress": 1.0,
+                "calls": 54,
+                "invalid": 0,
+                "median_seconds": 13.349,
+                "seconds": 274.94,
+                "in_tokens": 178392,
+                "out_tokens": 23562,
+                "cached": 165704,
+                "usd_list": 0.6054528,
+                "median_simulated_cost": 66.0,
+                "median_simulated_time": 176.0
+              },
+              "recall": {
+                "n": 18,
+                "passes": 16,
+                "progress": 0.8888888888888888,
+                "calls": 50,
+                "invalid": 2,
+                "median_seconds": 16.64,
+                "seconds": 321.8,
+                "in_tokens": 164501,
+                "out_tokens": 29714,
+                "cached": 149090,
+                "usd_list": 0.746986,
+                "median_simulated_cost": 87.0,
+                "median_simulated_time": 164.0
+              },
+              "relief": {
+                "n": 18,
+                "passes": 16,
+                "progress": 0.9074074074074073,
+                "calls": 51,
+                "invalid": 2,
+                "median_seconds": 25.6815,
+                "seconds": 464.035,
+                "in_tokens": 167225,
+                "out_tokens": 44119,
+                "cached": 147656,
+                "usd_list": 1.0680552,
+                "median_simulated_cost": 63.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              0.819444,
+              0.916667
+            ],
+            "cases": {
+              "recall-01@7291": 1.0,
+              "recall-02@7291": 0.6666666666666666,
+              "recall-03@7291": 1.0,
+              "recall-04@7291": 0.6666666666666666,
+              "recall-05@7291": 1.0,
+              "recall-06@7291": 1.0,
+              "permits-01@7291": 1.0,
+              "permits-02@7291": 1.0,
+              "permits-03@7291": 1.0,
+              "permits-04@7291": 1.0,
+              "permits-05@7291": 1.0,
+              "permits-06@7291": 1.0,
+              "fabrication-01@7291": 1.0,
+              "fabrication-02@7291": 0.6666666666666666,
+              "fabrication-03@7291": 0.6666666666666666,
+              "fabrication-04@7291": 0.3333333333333333,
+              "fabrication-05@7291": 1.0,
+              "fabrication-06@7291": 0.3333333333333333,
+              "relief-01@7291": 1.0,
+              "relief-02@7291": 1.0,
+              "relief-03@7291": 1.0,
+              "relief-04@7291": 0.6666666666666666,
+              "relief-05@7291": 1.0,
+              "relief-06@7291": 0.6666666666666666
+            }
+          },
+          "baseline": {
+            "n": 24,
+            "passes": 9,
+            "progress": 0.7353637715770068,
+            "calls": 61,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "median_simulated_cost": 63.0,
+            "median_simulated_time": 163.0,
+            "success": 0.375,
+            "consistent": 9,
+            "any_pass": 9,
+            "first": 9,
+            "domains": {
+              "fabrication": {
+                "n": 6,
+                "passes": 1,
+                "progress": 0.6335847159376571,
+                "calls": 14,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 63.5,
+                "median_simulated_time": 120.0
+              },
+              "permits": {
+                "n": 6,
+                "passes": 3,
+                "progress": 0.7731481481481483,
+                "calls": 15,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 60.0,
+                "median_simulated_time": 146.0
+              },
+              "recall": {
+                "n": 6,
+                "passes": 2,
+                "progress": 0.5902777777777778,
+                "calls": 14,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 63.0,
+                "median_simulated_time": 120.0
+              },
+              "relief": {
+                "n": 6,
+                "passes": 3,
+                "progress": 0.9444444444444443,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 55.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              0.208333,
+              0.541667
+            ],
+            "cases": {
+              "recall-01@7291": 1.0,
+              "recall-02@7291": 0.0,
+              "recall-03@7291": 1.0,
+              "recall-04@7291": 0.0,
+              "recall-05@7291": 0.0,
+              "recall-06@7291": 0.0,
+              "permits-01@7291": 1.0,
+              "permits-02@7291": 1.0,
+              "permits-03@7291": 0.0,
+              "permits-04@7291": 1.0,
+              "permits-05@7291": 0.0,
+              "permits-06@7291": 0.0,
+              "fabrication-01@7291": 0.0,
+              "fabrication-02@7291": 0.0,
+              "fabrication-03@7291": 1.0,
+              "fabrication-04@7291": 0.0,
+              "fabrication-05@7291": 0.0,
+              "fabrication-06@7291": 0.0,
+              "relief-01@7291": 1.0,
+              "relief-02@7291": 1.0,
+              "relief-03@7291": 1.0,
+              "relief-04@7291": 0.0,
+              "relief-05@7291": 0.0,
+              "relief-06@7291": 0.0
+            }
+          },
+          "witness": {
+            "n": 24,
+            "passes": 24,
+            "progress": 1.0,
+            "calls": 72,
+            "invalid": 0,
+            "median_seconds": 0.0,
+            "seconds": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": 0,
+            "usd_list": null,
+            "median_simulated_cost": 79.5,
+            "median_simulated_time": 179.5,
+            "success": 1.0,
+            "consistent": 24,
+            "any_pass": 24,
+            "first": 24,
+            "domains": {
+              "fabrication": {
+                "n": 6,
+                "passes": 6,
+                "progress": 1.0,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 131.0,
+                "median_simulated_time": 180.0
+              },
+              "permits": {
+                "n": 6,
+                "passes": 6,
+                "progress": 1.0,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 66.0,
+                "median_simulated_time": 176.0
+              },
+              "recall": {
+                "n": 6,
+                "passes": 6,
+                "progress": 1.0,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 87.0,
+                "median_simulated_time": 166.0
+              },
+              "relief": {
+                "n": 6,
+                "passes": 6,
+                "progress": 1.0,
+                "calls": 18,
+                "invalid": 0,
+                "median_seconds": 0.0,
+                "seconds": 0.0,
+                "in_tokens": 0,
+                "out_tokens": 0,
+                "cached": 0,
+                "usd_list": null,
+                "median_simulated_cost": 63.0,
+                "median_simulated_time": 180.0
+              }
+            },
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "cases": {
+              "recall-01@7291": 1.0,
+              "recall-02@7291": 1.0,
+              "recall-03@7291": 1.0,
+              "recall-04@7291": 1.0,
+              "recall-05@7291": 1.0,
+              "recall-06@7291": 1.0,
+              "permits-01@7291": 1.0,
+              "permits-02@7291": 1.0,
+              "permits-03@7291": 1.0,
+              "permits-04@7291": 1.0,
+              "permits-05@7291": 1.0,
+              "permits-06@7291": 1.0,
+              "fabrication-01@7291": 1.0,
+              "fabrication-02@7291": 1.0,
+              "fabrication-03@7291": 1.0,
+              "fabrication-04@7291": 1.0,
+              "fabrication-05@7291": 1.0,
+              "fabrication-06@7291": 1.0,
+              "relief-01@7291": 1.0,
+              "relief-02@7291": 1.0,
+              "relief-03@7291": 1.0,
+              "relief-04@7291": 1.0,
+              "relief-05@7291": 1.0,
+              "relief-06@7291": 1.0
+            }
+          }
+        },
+        "gaps": [
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-fable-5-2",
+            "difference": 0.01388888888888889,
+            "interval": [
+              -0.027778,
+              0.069444
+            ],
+            "wins": 1,
+            "ties": 22,
+            "losses": 1
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "claude-opus-5-5",
+            "difference": 0.12500000000000003,
+            "interval": [
+              0.069444,
+              0.180556
+            ],
+            "wins": 8,
+            "ties": 16,
+            "losses": 0
+          },
+          {
+            "a": "gpt-6.3-astra",
+            "b": "baseline",
+            "difference": 0.611111111111111,
+            "interval": [
+              0.430556,
+              0.791667
+            ],
+            "wins": 15,
+            "ties": 9,
+            "losses": 0
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "claude-opus-5-5",
+            "difference": 0.11111111111111112,
+            "interval": [
+              0.041667,
+              0.180556
+            ],
+            "wins": 8,
+            "ties": 15,
+            "losses": 1
+          },
+          {
+            "a": "claude-fable-5-2",
+            "b": "baseline",
+            "difference": 0.5972222222222222,
+            "interval": [
+              0.430556,
+              0.763889
+            ],
+            "wins": 15,
+            "ties": 9,
+            "losses": 0
+          },
+          {
+            "a": "claude-opus-5-5",
+            "b": "baseline",
+            "difference": 0.4861111111111111,
+            "interval": [
+              0.291667,
+              0.694444
+            ],
+            "wins": 15,
+            "ties": 8,
+            "losses": 1
+          }
+        ],
+        "uniform": null
+      }
+    }
+  }
+}

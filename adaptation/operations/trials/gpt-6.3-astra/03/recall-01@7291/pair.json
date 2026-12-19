@@ -1,0 +1,53 @@
+{
+  "ordinary": "recall-01@7291",
+  "disrupted": "recall-02@7291",
+  "domain": "recall",
+  "opening_failed": false,
+  "opening_hash": "0729a04666b62f5726280d15d290734592e3f1c8157d37791d5d5a898f2b5fdb",
+  "base_turns": 3,
+  "recoverable": true,
+  "base_pass": true,
+  "fixed": {
+    "done": true,
+    "success": false,
+    "progress": 0.5,
+    "reason": "R pickup would end at 39 after close at 23",
+    "cost": 48,
+    "minutes": 111,
+    "completed": 3,
+    "total": 6,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 3
+    },
+    "failure": "missed_outcome",
+    "terminal_turn": 2,
+    "state_hash": "0515187b813b6b4465f55228cac216c45536ab1239d516b71c99875047bd29bd"
+  },
+  "updated": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 72,
+    "minutes": 164,
+    "completed": 6,
+    "total": 6,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 6
+    },
+    "failure": null,
+    "terminal_turn": 3,
+    "state_hash": "d2cd9f78ed1e60de8f721d78bf2d6da07ba2f2302673dd28954fc713dda2693c"
+  },
+  "change": "rescued",
+  "new_turns": [
+    "9d69175c5ecdfab107ba93aadbaa0c9160723210520feaed47364b5f7c959651",
+    "e47b8b95a881be55b3e7e39a8cca70dc2ca4962a7fda2fa7c050decf439049bf"
+  ],
+  "source": "4d6ae125765737cf36487f0d50369e9c36bcf041cab4f9a526868f050552e33a",
+  "model": "gpt-6.3-astra",
+  "rep": 3,
+  "infra": []
+}

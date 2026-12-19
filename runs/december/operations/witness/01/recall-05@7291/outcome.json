@@ -1,0 +1,25 @@
+{
+  "model": "witness",
+  "case": "recall-05@7291",
+  "rep": 1,
+  "turns": [
+    "ce8cdc263e53b7ba96a389984ed80c689541b7f873169504394d01487ef11701",
+    "ac6589c3fc8ee197cde02344e31668240406a01288ddb33bea376c9a7b2d7234",
+    "9638557b0ea92a5b0e5e6e1897e650853c31785f2102bd0818c8918881f836c5"
+  ],
+  "manifest": "a14db0647c7f806a9e4c38cb9ead038ca9cce3b269ee73a3f7c531b06123c192",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 87,
+    "minutes": 172,
+    "completed": 9,
+    "total": 9,
+    "unit": "desk scans",
+    "milestones": {
+      "desk scans": 9
+    }
+  }
+}

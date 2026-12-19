@@ -1,0 +1,17 @@
+{
+  "model": "baseline",
+  "case": "transit-30",
+  "rep": 1,
+  "turns": [
+    "a96d1d5d4c85faf9da87782f5c7c3480975948d0d662d38321dbe542c4881669"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. CLE late by 1 min",
+    "cost": 0,
+    "minutes": 486
+  }
+}

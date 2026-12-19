@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "access-3",
+  "rep": 3,
+  "turns": [
+    "24b88c612856ddf700fe54c000f0b1db5ef6d8d702e52fad873ea1edf186e50b",
+    "ed4abc828c2501cd8c9f37579330305ef59630202d1d2496a1bb9f468f86792b"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "resident acceptance",
+    "receipts": [
+      "Ash",
+      "Birch",
+      "Fig"
+    ],
+    "stops": [
+      "Pine",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

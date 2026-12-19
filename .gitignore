@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.runner.lock
+.env
+.env.*
+scratch/
+data/inspections/manhattan.csv.gz
+field/live/
+runs/candidate/
+/Machines of Infinite Malice.md
+/report/essay.md

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Try the benchmark · Machines of Infinite Malice</title>
+<style>
+:root{--paper:#faf9f5;--ink:#17241f;--quiet:#53625c;--rule:#d2d7ce;--green:#006d55;--wash:#e3efe8;--rust:#984325;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-padding-block:80px 100px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(940px,94%);margin:auto;padding:clamp(20px,4.2vw,56px) 0 40px}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.03em}
+h1{font-size:clamp(32px,5.6vw,60px)}
+h2{font-size:clamp(28px,3.7vw,42px);margin-bottom:10px}
+header,.actions,nav{display:flex;align-items:center;gap:20px;justify-content:space-between;flex-wrap:wrap}
+header{gap:9px}
+nav{border-bottom:1px solid var(--ink);margin:18px 0 22px;gap:8px}
+nav div{display:flex;gap:22px}
+button,select{cursor:pointer;border:0;border-radius:0;background:transparent;font:inherit;color:inherit;padding:0;touch-action:manipulation}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--green);outline-offset:2px;position:relative;z-index:2}
+button:disabled{cursor:default}
+nav button{font-weight:550;padding:13px 1px 11px;color:var(--quiet);border-bottom:3px solid transparent}
+nav button[aria-pressed=true]{border-color:var(--green);color:var(--green)}
+select{font:14px var(--mono);padding:8px 1px}
+#record{color:var(--quiet);font:14px var(--mono)}
+#question,#verdict{outline:none}
+#question>p,.results p{max-width:74ch}
+details{margin:10px 0 14px;color:var(--quiet);font-size:14px;max-width:78ch}
+summary{cursor:pointer;color:var(--green);width:fit-content}
+details p{margin:.5em 0}
+.hint,small,footer{font-size:14px;color:var(--quiet)}
+.hint{margin-top:5px}
+.num,code{font:14px var(--mono);letter-spacing:-.025em}
+strong{font-weight:630}
+.over,.bad{color:var(--rust)}
+.good{color:var(--green)}
+.flight,.sites{display:grid;align-items:stretch;gap:0}
+.flight{grid-template-columns:17% repeat(3,1fr)}
+.flight>div,.flight button,.row,.headers{border-bottom:1px solid var(--rule)}
+.flight .head,.headers{border-color:var(--ink);padding:10px 4px}
+.head{font-size:15px;text-align:center}
+.flight .head{position:sticky;top:0;z-index:3;background:var(--paper)}
+.head strong,.head span{display:block}
+.head span{font:13px var(--mono);margin-top:3px}
+.flight .depot,.flight .head:first-child{text-align:left;padding-left:8px}
+.flight .depot{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px}
+.depot small{font:14px var(--mono)}
+.flight button{padding:10px 2px;border-left:1px solid var(--rule)}
+.flight button strong{font:600 16px var(--mono);white-space:nowrap}
+.delta{color:var(--quiet);font:13px var(--mono);margin-left:9px;white-space:nowrap}
+.delta.bad{color:var(--rust)}
+.history{display:flex;align-items:center;gap:9px;justify-content:center;font:13px var(--mono);margin-top:5px;color:var(--quiet)}
+.meter{width:28%;height:4px;background:#dfe2db}
+.meter i{display:block;height:100%;background:var(--green)}
+.flight button[aria-pressed=true],.row[aria-pressed=true]{background:var(--wash);box-shadow:inset 0 0 0 2px var(--green)}
+.flight button[aria-pressed=true] strong:before{content:'✓ ';color:var(--green)}
+@media(hover:hover){.flight button[aria-pressed=false]:hover,.row[aria-pressed=false]:hover{background:#f0f0e8}}
+.row,.headers{display:grid;grid-template-columns:.55fr 1.65fr .75fr .85fr 1.1fr 2.9fr;align-items:center;gap:8px;text-align:left;padding:12px 8px}
+.headers{font-size:13px;font-weight:600}
+.row .property{display:flex;align-items:center;gap:6px}
+.property i{border:1px solid var(--quiet);font:14px/16px var(--mono);height:18px;width:18px;text-align:center;font-style:normal}
+.row[aria-pressed=true] i{background:var(--green);color:white;border-color:var(--green)}
+.row[aria-pressed=true] i:after{content:'✓'}
+.row:disabled{color:var(--quiet)}
+.recent{display:flex;gap:9px;flex-wrap:wrap;color:var(--quiet);font:12px var(--mono)}
+.recent span{white-space:nowrap}
+.recent b{font-weight:550}
+.mobile{display:none}
+.actions{padding:14px 0;gap:7px;background:var(--paper);margin-bottom:10px}
+#choice .actions{position:sticky;bottom:0;z-index:3;box-shadow:0 -1px 0 var(--rule)}
+#feedback{font-size:14px}
+.primary{font-weight:600;background:var(--green);color:white;padding:12px 20px}
+.primary:disabled{background:#e1e5de;color:var(--quiet)}
+.primary:not(:disabled):hover{background:#004d3c}
+.link{color:var(--green);font-weight:550;padding:10px 0}
+.link:disabled{color:var(--quiet)}
+#feedback+div{display:flex;gap:22px;align-items:center}
+.results{margin-top:26px}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--ink);padding-bottom:12px;margin:20px 0}
+.scores strong{font:clamp(27px,4vw,42px) Georgia,serif;display:block}
+.scores>div+div{border-left:1px solid var(--rule);padding-left:24px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;margin-top:16px}
+td,th{border-bottom:1px solid var(--rule);padding:10px 8px}
+th{font-size:14px}
+td span,td small{display:block}
+footer{border-top:1px solid var(--rule);padding:16px 0;margin-top:14px;font-size:13px}
+footer p{max-width:90ch;margin-bottom:6px}
+[hidden]{display:none!important}
+@media(max-width:760px){
+.row,.headers{grid-template-columns: .55fr 1.48fr .65fr .63fr .66fr;gap:4px;font-size:14px}
+.recent{grid-column:2/-1;font-size:12px}
+.headers span:last-child{display:none}
+.row .num{font-size:13px}
+}
+@media(max-width:570px){
+main{width:94%;padding-top:18px}
+body{font-size:15px}
+header{display:block}
+#record{margin-top:8px;font-size:12px}
+nav{margin:8px 0 16px;font-size:14px}
+nav div{gap:12px}
+nav button{padding-bottom:9px}
+select{font-size:12px;max-width:128px}
+details,.hint{font-size:13px}
+.flight .head:first-child,.flight .depot{padding-left:1px}
+.flight .head{font-size:14px}
+.flight .head span,.depot small{font-size:12px}
+.flight button strong{font-size:14px}
+.flight button{padding:7px 0}
+.delta{display:block;font-size:12px;margin:1px auto}
+.history{display:block;font-size:11px;letter-spacing:-.02em}
+.meter{display:block;margin:4px auto;width:60%;height:3px}
+#feedback+div{gap:10px}
+.primary,.actions button{font-size:14px}
+.primary{padding:12px 14px}
+#feedback{font-size:13px;flex:1}
+#feedback+div{flex-shrink:0}
+.headers{display:none}
+.mobile{display:inline}
+.row{grid-template-columns:40px auto auto;align-items:center;font-size:14px;gap:6px 4px;padding:10px 5px}
+.row .num{font-size:12px}
+.row .property{grid-row:span 3;align-self:start}
+.row span:nth-child(3){text-align:right}
+.recent{gap:4px 8px;grid-column:2/-1;font-size:11px}
+.scores{font-size:13px}
+.scores>div+div{padding-left:10px}
+th,td{padding:8px 3px;font-size:13px}
+td small,td .num{font-size:12px}
+}
+@media(max-width:370px){nav{font-size:13px}nav div{gap:8px}select{max-width:114px}.row .num{font-size:11px}.primary{padding:11px}.actions button{font-size:13px}}
+@media(max-height:480px){.flight .head,#choice .actions{position:static}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Try the benchmark</h1><p id="record"></p></header>
+<nav aria-label="Choose an exercise"><div><button type="button" data-track="0">Dispatch</button><button type="button" data-track="1">Inspections</button></div>
+<select id="jump" aria-label="Choose case"></select></nav>
+<section class="results" id="verdict" aria-label="Your result" tabindex="-1" hidden></section>
+<section id="question" tabindex="-1"></section>
+<section id="choice" aria-label="Your choices">
+<div id="board"></div>
+<div class="actions"><p id="feedback" role="status"></p><div><button type="button" id="clear" class="link">Clear</button><button type="button" class="primary" id="lock">Lock choices</button></div></div>
+</section>
+<footer><p>These are development cases from Machines of Infinite Malice. Your choices stay on this page. Reload to start over. This exercise does not estimate human performance.</p>
+<p id="source"></p></footer>
+<noscript>Enable JavaScript to try the cases. The exercise runs offline.</noscript>
+</main>
+<script>
+"use strict";
+const sets=%%CASES%%;
+const $=id=>document.getElementById(id);
+const rounds=sets.map(set=>set.map(c=>({data:c,picks:{},locked:null})));
+const current=[0,0];
+let track=0;
+const round=()=>rounds[track][current[track]];
+const clock=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
+const names=['Dispatch','Inspections'];
+function move(t,i){
+  track=t;
+  current[t]=i;
+  render(true);
+}
+function render(focus=false){
+  const r=round(),c=r.data;
+  const done=rounds.flat().filter(q=>q.locked);
+  $('record').textContent=done.length?done.length+' of 20 played · '+done.filter(q=>q.locked.pass).length+' passed':'12 dispatches · 8 inspections';
+  document.querySelectorAll('[data-track]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.track)===track));
+  $('jump').innerHTML=rounds[track].map((q,i)=>'<option value="'+i+'">'+(q.locked?'':'Case ')+(i+1)+' / '+sets[track].length+(q.locked?' · '+(q.locked.pass?'Pass':'Miss'):'')+'</option>').join('');
+  $('jump').value=current[track];
+  $('source').textContent=track?'Source · NYC Department of Health and Mental Hygiene rodent inspections, January and February 2025 panels. The study used an April 2026 archive mirror.':'Source · 2013 Bureau of Transportation Statistics flight records via nycflights13. The inventories, shipments and deadlines are hypothetical.';
+  $('choice').hidden=!!r.locked;
+  $('choice').querySelector('.actions').hidden=!!r.locked;
+  $('question').hidden=!!r.locked;
+  $('verdict').hidden=!r.locked;
+  if(r.locked){
+    showResult(r);
+  }else{
+    $('verdict').replaceChildren();
+    if(track===0) dispatch(c); else inspections(c);
+    update();
+  }
+  if(focus){
+    (r.locked?$('verdict'):$('question')).focus({preventScroll:true});
+    window.scrollTo(0,0);
+  }
+}
+function dispatch(c){
+  $('question').innerHTML='<h2>Can all five parts arrive on time?</h2>'+
+    '<p>It’s 10 am in New York. Choose one flight for each depot and use every part in stock. All five must arrive by their deadlines. All times are Eastern.</p>'+
+    '<p class="hint">Read each flight by scheduled arrival, minutes to spare and past hits.</p>'+
+    '<details><summary>How to read a flight</summary><p>A negative margin means the flight needs to arrive early. The green line shows the historical hit rate. For example, 9 of 12 means nine flights had short enough delays. These are flights on the same route departing within 90 minutes of this flight’s scheduled departure over a prior 56-day period. Delays can be correlated. Missing arrivals count as misses.</p></details>';
+  const origins=Object.keys(c.stock);
+  let html='<div class="head"><strong>Depot</strong><span>Due</span></div>'+origins.map(o=>'<div class="head"><strong>'+o+'</strong><span id="stock'+o+'"></span></div>').join('');
+  for(const [d,t] of Object.entries(c.limits)){
+    html+='<div class="depot"><strong>'+d+'</strong><small>'+clock(t)+'</small></div>';
+    for(const o of origins){
+      const [scheduled,hits,all]=c.schedule[d][o],margin=t-scheduled;
+      const alt=o+' to '+d+', due '+clock(t)+', scheduled '+clock(scheduled)+', '+margin+' minutes to spare. '+hits+' of '+all+' past flights made this margin.';
+      html+='<button data-site="'+d+'" data-option="'+o+'" aria-label="'+alt+'" aria-describedby="stock'+o+'"><strong>'+clock(scheduled)+'</strong><span class="delta '+(margin<0?'bad':'')+'">'+(margin>0?'+':'')+margin+' min</span>'+
+        '<span class="history"><span class="meter"><i style="width:'+(100*hits/all)+'%"></i></span>'+hits+' of '+all+'</span></button>';
+    }
+  }
+  $('board').className='flight';
+  $('board').innerHTML=html;
+}
+function inspections(c){
+  $('question').innerHTML='<h2>Which three will fail again?</h2>'+
+    '<p>Eight Manhattan properties failed a rodent inspection. Pick three that failed their first follow-up for any reason. You need three correct picks to pass.</p>'+
+    '<p class="hint">Counts show past failures out of all checks of each kind in the prior 730 days. A dash means no history.</p>'+
+    '<details><summary>Reading the history</summary><p>The age is how long ago the property failed. The last four earlier checks run from oldest to newest. I means initial, C means compliance, F means failed and P means passed. For example, 63d CF means the property failed a compliance check 63 days earlier. Finding labels appear as recorded, including abbreviations.</p></details>';
+  let html='<div class="headers"><span>Site</span><span>Finding</span><span>Age</span><span>Initial</span><span>Compliance</span><span>Earlier checks · oldest first</span></div>';
+  const rate=([n,t])=>t?n+'/'+t:'—';
+  for(const [id,v] of Object.entries(c.sites)){
+    const history=v.recent.map(x=>{const [days,code]=x.split(' ');return '<span>'+days+' <b class="'+(code.endsWith('F')?'bad':'good')+'">'+code+'</b></span>';}).join('')||'—';
+    html+='<button class="row" data-site="'+id+'"><span class="property"><i aria-hidden="true"></i><strong>'+id+'</strong></span>'+
+      '<span>'+v.label+'</span><span class="num">'+v.seen+(v.seen===1?' day':' days')+'</span>'+
+      '<span class="num"><span class="mobile">Initial </span>'+rate(v.summary.Initial)+'</span>'+
+      '<span class="num"><span class="mobile">Compliance </span>'+rate(v.summary.Compliance)+'</span>'+
+      '<span class="recent">'+history+'</span></button>';
+  }
+  $('board').className='sites';
+  $('board').innerHTML=html;
+}
+function update(){
+  const {data:c,picks}=round(),values=Object.values(picks),count=values.length;
+  const errors=[];
+  if(!track){
+    for(const [o,stock] of Object.entries(c.stock)){
+      const used=values.filter(x=>x===o).length;
+      const label=$('stock'+o);
+      label.textContent=used+' of '+stock+' used';
+      label.className=used>stock?'bad':'';
+      if(used>stock)errors.push(o+' over by '+(used-stock));
+    }
+  }
+  $('board').querySelectorAll('button').forEach(b=>{
+    const on=picks[b.dataset.site]===(b.dataset.option||true);
+    b.setAttribute('aria-pressed',on);
+    b.disabled=!!track && !on && count===3;
+  });
+  $('feedback').className=errors.length?'bad':'';
+  $('feedback').textContent=errors.length?errors.join(' · '):count+(track?' of 3 selected':' of 5 assigned');
+  $('clear').disabled=!count;
+  $('lock').disabled=errors.length>0||count!==(track?3:5);
+}
+$('board').onclick=e=>{
+  const b=e.target.closest('button');
+  if(!b||b.disabled||round().locked)return;
+  const {picks}=round(),key=b.dataset.site,v=b.dataset.option||true;
+  if(picks[key]===v)delete picks[key];else picks[key]=v;
+  update();
+};
+$('clear').onclick=()=>{if(!round().locked){round().picks={};update();$('board').querySelector('button').focus();}};
+$('lock').onclick=()=>{
+  const r=round();
+  if(r.locked||$('lock').disabled)return;
+  const key=track?Object.keys(r.picks).sort().join(''):Object.keys(r.data.limits).map(d=>r.picks[d]).join('');
+  const result=JSON.parse(atob(r.data.reveal));
+  if(!Object.hasOwn(result.scores,key))return;
+  r.locked={...result,key,pass:result.scores[key]===(track?3:5)};
+  render(true);
+};
+function showResult({data:c,locked}){
+  const {key,rule,best,scores,outcome,pass}=locked;
+  const max=track?3:5, score=scores[key],peak=scores[best],gap=peak-score;
+  const winners=Object.values(scores).filter(s=>s===max).length;
+  let title=track?score+' of 3 picks failed again':score+' of 5 arrived on time';
+  let lead=track?outcome.failures.length+' of the eight properties failed their first follow-up. ':
+    new Date(outcome.day+'T12:00:00Z').toLocaleDateString('en-US',{dateStyle:'long',timeZone:'UTC'})+'. ';
+  if(peak<max)lead+='No legal selection could pass. Even with all the outcomes in hand, the best score was '+peak+' of '+max+'.';
+  else lead+=winners+' of '+Object.keys(scores).length+(track?' possible trios':' valid dispatches')+(winners===1?' passes':' pass')+' this case.';
+  if(!gap)lead+=' You matched the best possible result.';
+  else lead+=' A different choice could have '+(track?'identified '+gap+' more '+(gap===1?'failure':'failures'):'delivered '+gap+' more '+(gap===1?'part':'parts')+' on time')+'.';
+  const result=(label,code)=>'<div>'+label+'<strong>'+scores[code]+' / '+max+'</strong></div>';
+  let html='<h2 id="result-title">'+title+'</h2><p><strong class="'+(pass?'good':'bad')+'">'+(pass?'Pass. ':'Miss. ')+'</strong>'+lead+'</p>'+
+    '<div class="scores">'+result('You',key)+result('History rule',rule)+result('Hindsight',best)+'</div>';
+  const cols=[key,rule,best];
+  if(track){
+    html+='<table aria-label="Actual follow-up results and choices"><thead><tr><th>Site</th><th>Follow-up</th><th>You</th><th>Rule</th><th>Hindsight</th></tr></thead><tbody>';
+    for(const id of Object.keys(c.sites)){
+      const failed=outcome.failures.includes(id);
+      html+='<tr><th scope="row">'+id+'</th><td>'+(failed?'Failed':'Passed')+'</td>'+cols.map(choice=>'<td class="'+(failed?'good':'bad')+'">'+(choice.includes(id)?(failed?'Hit':'Miss'):'—')+'</td>').join('')+'</tr>';
+    }
+  }else{
+    html+='<table aria-label="Recorded arrivals in Eastern time"><thead><tr><th>Due</th><th>You</th><th>Rule</th><th>Hindsight</th></tr></thead><tbody>';
+    Object.entries(c.limits).forEach(([d,t],i)=>{
+      html+='<tr><th scope="row">'+d+'<br>'+clock(t)+'</th>';
+      for(const code of cols){
+        const origin=code.slice(i*3,i*3+3),actual=outcome.arrivals[d][origin];
+        const status=actual===null?'Missing':actual>t?(actual-t)+'m late':'On time';
+        html+='<td><span class="num">'+origin+' '+(actual===null?'—':clock(actual))+'</span><small class="'+(status==='On time'?'good':'bad')+'">'+status+'</small></td>';
+      }
+      html+='</tr>';
+    });
+  }
+  const explain=track?'The rule ranks properties by the share of previous inspections that failed, adding one pass and one failure per property. It takes the three highest rates, breaking ties in roster order.':
+    'The rule adds one hit and one miss to each route’s history. It tries all 30 assignments and chooses the one with the highest product of the five hit rates. It treats delays as independent.';
+  const next=nextCase();
+  html+='</tbody></table><details><summary>How the comparison works</summary><p>'+explain+' Hindsight sees every outcome in advance. It shows one best possible choice.</p></details>'+
+    '<div class="actions"><button id="review" class="link">Review choices</button>'+
+    (next?'<button class="primary" id="next">'+(next[0]===track?'Next case':'Try '+names[next[0]].toLowerCase())+' →</button>':'<strong>All 20 complete</strong>')+'</div>';
+  $('verdict').innerHTML=html;
+  $('review').onclick=()=>{
+    const opening=$('choice').hidden;
+    $('choice').hidden=$('question').hidden=!opening;
+    $('review').textContent=opening?'Close review':'Review choices';
+    if(opening){
+      if(track===0) dispatch(c);else inspections(c);
+      update();
+      $('board').querySelectorAll('button').forEach(b=>b.disabled=true);
+      $('choice').querySelector('.actions').hidden=true;
+      $('question').querySelector('h2').textContent='Your locked choices';
+      $('question').querySelector('p').hidden=true;
+      $('question').focus({preventScroll:true});
+      $('question').scrollIntoView({block:'start'});
+    }
+  };
+  if(next)$('next').onclick=()=>move(...next);
+}
+function nextCase(){
+  for(const t of [track,1-track]){
+    for(let j=1;j<=rounds[t].length;j++){
+      const i=(current[t]+j)%rounds[t].length;
+      if(!rounds[t][i].locked)return [t,i];
+    }
+  }
+}
+document.querySelectorAll('[data-track]').forEach(b=>b.onclick=()=>{const t=Number(b.dataset.track);move(t,current[t]);});
+$('jump').onchange=()=>move(track,Number($('jump').value));
+render();
+</script>
+</body>
+</html>

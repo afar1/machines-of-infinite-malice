@@ -1,0 +1,20 @@
+{
+  "model": "baseline",
+  "case": "nyc-08-4",
+  "rep": 1,
+  "turns": [
+    "d5eaae9417ceb1538002f8b207c8a23a789aa257de17c67c90c458e7c020325e"
+  ],
+  "manifest": "c1afa9d89a5dcdcb2581f90c182e4559b7ac38e29dba5570d97aaf50ccc83e4d",
+  "score": {
+    "success": false,
+    "done": true,
+    "progress": 0.6666666666666666,
+    "hits": 2,
+    "available": 6,
+    "valid": true,
+    "reason": "2/3 later failed follow-up",
+    "minutes": 0,
+    "cost": 0
+  }
+}

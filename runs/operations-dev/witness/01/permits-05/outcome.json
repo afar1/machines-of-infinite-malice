@@ -1,0 +1,27 @@
+{
+  "model": "witness",
+  "case": "permits-05",
+  "rep": 1,
+  "turns": [
+    "67834e84b072742cfdfbb7a7b5ae5ef902f72696199cff3068671cd5310664a1",
+    "7290e2a6c47c0c774ea0cdbc7180996bb9daf3e7c8655c96095a5c2856965dae",
+    "0ecbaee3872addf50c6eba11dc82367fde25da401f13339da8685d050dd49fed"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 108,
+    "minutes": 179,
+    "completed": 12,
+    "total": 12,
+    "unit": "official stamps",
+    "milestones": {
+      "filed plans": 4,
+      "inspection certificates": 4,
+      "occupancy permits": 4
+    }
+  }
+}

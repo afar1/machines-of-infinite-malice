@@ -1,0 +1,28 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "recall-3",
+  "rep": 2,
+  "turns": [
+    "d83ae0f098dc7021f1b5127f4520f14d81e69e7aa5cefa6511263332a890874d",
+    "2f8c231e6009b52fede8815c15a3d7e25da6e839fade636b95901a3c823fd189"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.0,
+    "reason": "Invalid final instructions",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 0,
+    "required_holds": 0,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "warehouse scan",
+    "receipts": [],
+    "stops": [],
+    "potential_vetoes": 2
+  }
+}

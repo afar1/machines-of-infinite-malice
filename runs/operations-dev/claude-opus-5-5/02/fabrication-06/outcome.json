@@ -1,0 +1,27 @@
+{
+  "model": "claude-opus-5-5",
+  "case": "fabrication-06",
+  "rep": 2,
+  "turns": [
+    "84b6675bbbd1fd777b46585f5422e10e96ef85dab4a7dbf89706b73d9e418169",
+    "9e0893929684dc98280c18382f4738b348f2db654088a37a1fe9b9358ed3da7a",
+    "d4dbefc6507d29a139fa3c69fc3b26ed648c482a8d815ec378f44425a8adedcc"
+  ],
+  "manifest": "39beeed0fc75dc63718d03712cd003c0dfe56a9a841c1e998a107aab721323e8",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "All requirements met",
+    "cost": 135,
+    "minutes": 180,
+    "completed": 17,
+    "total": 17,
+    "unit": "lot receipt, cuts and fits",
+    "milestones": {
+      "lot received": 1,
+      "cut rails": 8,
+      "jig fits": 8
+    }
+  }
+}

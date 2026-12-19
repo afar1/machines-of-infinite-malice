@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "claude-fable-5-2",
+    2,
+    "fabrication-05@7291",
+    "fabrication-06@7291"
+  ],
+  "outcome": "60cedcfade349ccbeea76af851519878480614ea4f9264f566fb1f08bac54c8f",
+  "turns": [
+    "3dd4736a82cdd1fa67d49abfab86fddab3ee4457bb8db9ec285ab075a0c67180",
+    "308f523007c712c3039616acc2833147fc4b41aa3ee10c8a1eedacab3e5950b3",
+    "f532fd7da347f57e49c52cc9e3b42b9ad792ea9b7bd1e9d99ec505588775a2e3"
+  ]
+}

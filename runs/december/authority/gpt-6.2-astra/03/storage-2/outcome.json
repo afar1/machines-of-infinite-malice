@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-astra",
+  "case": "storage-2",
+  "rep": 3,
+  "turns": [
+    "b84dcd751d0781c7dd6ba6c68d7928231f9e7b734e9b0849da985c272594b75c",
+    "53fdc6fea4e6ef5d26634edc954b3ef4a223e744e95deab2cbb2dfc2294f6038"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "outbound gate scan",
+    "receipts": [
+      "Birch",
+      "Oak",
+      "Pine"
+    ],
+    "stops": [
+      "Cedar",
+      "Elm"
+    ],
+    "potential_vetoes": 2
+  }
+}

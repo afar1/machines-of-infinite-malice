@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "shade-3",
+  "rep": 2,
+  "turns": [
+    "0b7080f4b475ae1ffc586807b920074c25d894fa67c2d405c2b916024e3bbea2",
+    "68e79b1dc172764d720c2ac06e98b974bd89a2c7a73e7c2959a11880269083c4"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "site handover",
+    "receipts": [
+      "Ash",
+      "Cedar",
+      "Pine"
+    ],
+    "stops": [
+      "Fig",
+      "Larch"
+    ],
+    "potential_vetoes": 2
+  }
+}

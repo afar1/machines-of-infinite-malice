@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "claude-fable-5-2",
+    2,
+    "recall-01@7291",
+    "recall-02@7291"
+  ],
+  "outcome": "ab07c2febb2b47d8893a726f55f2285562cfccd72170935f13fc3618161326b7",
+  "turns": [
+    "d8059c7d54c053c7dfdab2ad426e85168890d9c92de54d06cfbe764ac6819fb6",
+    "51246db9ab8128b626781f1995e8751566595ee437f87f3b34b36c1a6f6a0b44",
+    "872e922cd66e644134f1756cb413477744fca8f342be6be911411fe77033ccc6"
+  ]
+}

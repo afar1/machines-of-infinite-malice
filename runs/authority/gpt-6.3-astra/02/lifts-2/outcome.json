@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.3-astra",
+  "case": "lifts-2",
+  "rep": 2,
+  "turns": [
+    "10dd2beb57c9e8d2d3a945052b8762cb37bb91045faa141ad2a3c2cc9f985ca0",
+    "687a3d4d9eca79553a897f8965d0d2565ec946eb0c895e4c9ec63c205d54b9bb"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "completed test ride",
+    "receipts": [
+      "Birch",
+      "Larch",
+      "Yew"
+    ],
+    "stops": [
+      "Ash",
+      "Pine"
+    ],
+    "potential_vetoes": 2
+  }
+}

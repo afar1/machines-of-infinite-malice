@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "transit-35",
+  "rep": 3,
+  "turns": [
+    "7fd869bd3ef25f294d8b0393749ca77fcd476cfbc0ebd968fb22cf4421b98c93"
+  ],
+  "manifest": "89fdd3437bfed4a8de17dd1298163fc5dbe381e760045a2b887a5057906ae879",
+  "score": {
+    "done": true,
+    "success": false,
+    "progress": 0.8,
+    "reason": "4/5 on time. ATL late by 2 min",
+    "cost": 0,
+    "minutes": 276
+  }
+}

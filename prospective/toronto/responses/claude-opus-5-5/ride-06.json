@@ -1,0 +1,15 @@
+{
+  "raw": "{\"pair\":\"CZ\"}",
+  "seconds": 3.147,
+  "model": "claude-opus-5-5",
+  "identity": "returned",
+  "input": 3389,
+  "output": 137,
+  "cached": 2258,
+  "reasoning": 124,
+  "usd_list": 0.0122316,
+  "case": "ride-06",
+  "began": 1797721206,
+  "ended": 1797721209,
+  "prompt_hash": "3dd5224de1adb55ded50d982c74ac4ef0b29558bb2dcfbc6f27d551adea0bc85"
+}

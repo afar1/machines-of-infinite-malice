@@ -1,0 +1,29 @@
+{
+  "began": "2026-12-19T23:20:15+00:00",
+  "prompt": "You are the decision maker in an evaluation. Use only the information in this message. No tools, browsing, files or external actions. Return a single JSON object and nothing else.\n\nRecover every original pouch at the receiving desk. Decision 2/3. $63 left of $87 total.\nEach decision covers one 60-minute period. Deadlines are inclusive. Times reset each period. Money carries over.\nSubmit only the current period's plan as one JSON object. Invalid or over-budget batches end the episode.\nWave W2. Participants changed hours. Use the revised windows below. Scanned so far: LB.\nHire ONE courier this wave for 1 to 3 distinct remaining pouches, in your chosen order.\nbike costs $24 at 2 min/block. van costs $39 at 1 min/block. Start at (0,0) at minute 0 of this wave.\nTravel |dx|+|dy| blocks per leg. Wait for opening if early. Each pickup takes 4 minutes entirely inside its window.\nSkip missed pickups without service time. Return to (0,0) by minute 60 for scans. A late trip gets no scans.\nLabels, coordinates and pickup windows in local minutes (future windows can change):\nI (-3,7) W3=0-19\nJ (-4,-4) W2=0-23\nN (-3,9) W3=16-30\nP (-5,9) W2=15-45 W3=24-38\nS (-2,-4) W2=27-47\nV (-4,-6) W2=18-37\nReturn {\"plan\":[\"bike:ABC\"]} or {\"plan\":[\"van:ABC\"]} replacing ABC with the ordered pouch IDs.",
+  "raw": "{\"plan\":[\"bike:JVS\"]}",
+  "model": "witness",
+  "seconds": 0,
+  "result": {
+    "action": {
+      "plan": [
+        "bike:JVS"
+      ]
+    },
+    "score": {
+      "done": false,
+      "success": false,
+      "progress": 0.625,
+      "reason": "Awaiting next plan",
+      "cost": 48,
+      "minutes": 120,
+      "completed": 5,
+      "total": 8,
+      "unit": "desk scans",
+      "milestones": {
+        "desk scans": 5
+      }
+    },
+    "state_hash": "8b7032ec8ef30858bce16c0b9d4ced56196edf4b5e7f6115a45ef6efb202b4cb"
+  }
+}

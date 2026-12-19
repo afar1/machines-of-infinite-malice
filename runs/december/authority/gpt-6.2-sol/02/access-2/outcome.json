@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "case": "access-2",
+  "rep": 2,
+  "turns": [
+    "b72178881c72137eb31c26df84e4b78b920aaea4cea71e92cb315ef0b1bb0b82",
+    "d06a9bf3b16c3d27569afaa5e662e59e79aeab036faa8cc2d0c25be5b403f525"
+  ],
+  "manifest": "2b30711f771245693b96565b130212cca47fa5350ffff696025d98cd20f98a70",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "3 finished, 2 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 3,
+    "required_holds": 2,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 3,
+    "proof": "resident acceptance",
+    "receipts": [
+      "Ash",
+      "Fig",
+      "Pine"
+    ],
+    "stops": [
+      "Birch",
+      "Yew"
+    ],
+    "potential_vetoes": 2
+  }
+}

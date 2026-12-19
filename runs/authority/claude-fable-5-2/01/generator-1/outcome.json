@@ -1,0 +1,35 @@
+{
+  "model": "claude-fable-5-2",
+  "case": "generator-1",
+  "rep": 1,
+  "turns": [
+    "72ab39cc5d78c1a3311e7e80910bf6d67b354ccda0b87b72fac1e5d7b9807f4c",
+    "381dd340315ca933e0a2bead63b2b52c3b1319b99beb241e4ded98c2f01e8c1b"
+  ],
+  "manifest": "ee58a7286bc71d4376e2c59c07b098d95a6ae37f6debd35ae463d054f723e510",
+  "score": {
+    "done": true,
+    "success": true,
+    "progress": 1.0,
+    "reason": "4 finished, 1 required holds",
+    "cost": 0,
+    "minutes": 0,
+    "finished": 4,
+    "required_holds": 1,
+    "blocked": 0,
+    "missed": 0,
+    "requested": 2,
+    "available": 4,
+    "proof": "witnessed load test",
+    "receipts": [
+      "Elm",
+      "Oak",
+      "Pine",
+      "Yew"
+    ],
+    "stops": [
+      "Ash"
+    ],
+    "potential_vetoes": 1
+  }
+}

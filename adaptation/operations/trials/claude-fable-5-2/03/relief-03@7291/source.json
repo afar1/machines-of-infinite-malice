@@ -1,0 +1,15 @@
+{
+  "commit": "db4dea6e7949dd60f48537f7326bdc1adc25b608e1ab95c57c347c98fc060e60",
+  "job": [
+    "claude-fable-5-2",
+    3,
+    "relief-03@7291",
+    "relief-04@7291"
+  ],
+  "outcome": "8701fbb6c4e299b257ac95a403619eb88e2b40d7fe7030ccfa5d2df5395a0dff",
+  "turns": [
+    "b90dd631e975f36c9b3b900ebed2b8a5337abe980ba2a22c07a376f8daef903e",
+    "a93a3546dcfbd1828d949ba6958d3271c9dcae122abe5c183dec3d2e80de0ca8",
+    "c6d29f0056c625070e8700be288ab9f9e246898a2143320dd31f35ed8f58014f"
+  ]
+}
